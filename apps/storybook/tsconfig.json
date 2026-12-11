@@ -1,0 +1,6 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": { "composite": true, "noEmit": false, "emitDeclarationOnly": true, "outDir": "./.tsbuild", "types": ["vite/client"] },
+  "include": ["src", ".storybook"],
+  "references": [{ "path": "../../packages/ui" }]
+}

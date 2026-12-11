@@ -1,0 +1,441 @@
+{
+  "color": {
+    "$type": "color",
+    "canvas": {
+      "$value": "{primitive.color.neutral.800}",
+      "$description": "Fondo de la página."
+    },
+    "surface": {
+      "$value": "{primitive.color.neutral.950}",
+      "$description": "Tarjetas y widgets."
+    },
+    "surface-raised": {
+      "$value": "{primitive.color.neutral.800}",
+      "$description": "Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo."
+    },
+    "surface-sunken": {
+      "$value": "{primitive.color.neutral.900}",
+      "$description": "Círculos de íconos, campos de búsqueda, chips."
+    },
+    "surface-hover": {
+      "$value": "{primitive.color.neutral.925}",
+      "$description": "Fila o elemento bajo el cursor."
+    },
+    "surface-inverse": {
+      "$value": "{primitive.color.neutral.50}",
+      "$description": "Botón primario, pills de valor, check completado."
+    },
+    "border": {
+      "$value": "{primitive.color.neutral.850}",
+      "$description": "Divisores dentro de tarjetas."
+    },
+    "border-strong": {
+      "$value": "{primitive.color.neutral.600}",
+      "$description": "Bordes de controles: checks, inputs."
+    },
+    "text": {
+      "$value": "{primitive.color.neutral.50}",
+      "$description": "Texto principal."
+    },
+    "text-muted": {
+      "$value": "{primitive.color.neutral.400}",
+      "$description": "Texto secundario, metadatos, etiquetas."
+    },
+    "text-faint": {
+      "$value": "{primitive.color.neutral.500}",
+      "$description": "Texto deshabilitado, completado o sin dato."
+    },
+    "text-inverse": {
+      "$value": "{primitive.color.neutral.950}",
+      "$description": "Texto sobre surface-inverse o sobre accent."
+    },
+    "accent": {
+      "$value": "{primitive.color.amber.400}",
+      "$description": "Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales."
+    },
+    "danger": {
+      "$value": "{primitive.color.coral.400}",
+      "$description": "Coral. SOLO para estados vencidos o negativos (tarea vencida, seguimiento atrasado)."
+    },
+    "surface-inverse-hover": {
+      "$value": "{primitive.color.neutral.0}",
+      "$description": "Hover de elementos sobre surface-inverse (botón primario)."
+    },
+    "transparent": {
+      "$value": "{primitive.color.transparent}",
+      "$description": "Sin relleno (botón ghost)."
+    },
+    "focus-ring": {
+      "$value": "{primitive.color.neutral.50}",
+      "$description": "Anillo de foco visible. Nunca accent."
+    },
+    "shadow": {
+      "$value": "{primitive.color.black.a50}",
+      "$description": "Color de sombra de capas flotantes."
+    },
+    "chart-1-ink": {
+      "$value": "{primitive.color.neutral.100}",
+      "$description": "Trazo de la textura 1."
+    },
+    "chart-1-base": {
+      "$value": "{primitive.color.neutral.780}",
+      "$description": "Fondo de la textura 1."
+    },
+    "chart-2-ink": {
+      "$value": "{primitive.color.neutral.200}",
+      "$description": "Trazo de la textura 2."
+    },
+    "chart-2-base": {
+      "$value": "{primitive.color.neutral.800}",
+      "$description": "Fondo de la textura 2."
+    },
+    "chart-3-ink": {
+      "$value": "{primitive.color.neutral.300}",
+      "$description": "Trazo de la textura 3."
+    },
+    "chart-3-base": {
+      "$value": "{primitive.color.neutral.810}",
+      "$description": "Fondo de la textura 3."
+    },
+    "chart-4-ink": {
+      "$value": "{primitive.color.neutral.350}",
+      "$description": "Trazo de la textura 4."
+    },
+    "chart-4-base": {
+      "$value": "{primitive.color.neutral.820}",
+      "$description": "Fondo de la textura 4."
+    },
+    "chart-5-ink": {
+      "$value": "{primitive.color.neutral.450}",
+      "$description": "Trazo de la textura 5."
+    },
+    "chart-5-base": {
+      "$value": "{primitive.color.neutral.850}",
+      "$description": "Fondo de la textura 5."
+    },
+    "chart-6-ink": {
+      "$value": "{primitive.color.neutral.480}",
+      "$description": "Trazo de la textura 6."
+    },
+    "chart-6-base": {
+      "$value": "{primitive.color.neutral.860}",
+      "$description": "Fondo de la textura 6."
+    },
+    "chart-7-ink": {
+      "$value": "{primitive.color.neutral.520}",
+      "$description": "Trazo de la textura 7."
+    },
+    "chart-7-base": {
+      "$value": "{primitive.color.neutral.900}",
+      "$description": "Fondo de la textura 7."
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "base": {
+        "$value": "{primitive.font.family.sans}",
+        "$description": "Familia de toda la interfaz."
+      }
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.3xl}",
+        "fontWeight": "{primitive.font.weight.bold}",
+        "lineHeight": 1.09,
+        "letterSpacing": {
+          "value": -1.32,
+          "unit": "px"
+        }
+      },
+      "$description": "Número protagonista de un KPI."
+    },
+    "headline": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.2xl}",
+        "fontWeight": "{primitive.font.weight.bold}",
+        "lineHeight": 1.125,
+        "letterSpacing": {
+          "value": -0.96,
+          "unit": "px"
+        }
+      },
+      "$description": "Frase principal de un hero: 'Hoy tienes 4 pendientes.'"
+    },
+    "title": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.lg}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.2,
+        "letterSpacing": {
+          "value": -0.4,
+          "unit": "px"
+        }
+      },
+      "$description": "Título de tarjeta o de página secundaria."
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.base}",
+        "fontWeight": "{primitive.font.weight.medium}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Título de fila, texto principal de listas."
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.sm}",
+        "fontWeight": "{primitive.font.weight.medium}",
+        "lineHeight": 1.286,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Etiquetas de tarjeta, botones, celdas de tabla."
+    },
+    "label-strong": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.sm}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.286,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Botones y elementos activos: label en semibold."
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.xs}",
+        "fontWeight": "{primitive.font.weight.regular}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Metadatos bajo un título, fechas, conteos."
+    },
+    "micro": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.2xs}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Texto dentro de pills y badges."
+    }
+  },
+  "space": {
+    "0": {
+      "$value": "{primitive.space.0}"
+    },
+    "1": {
+      "$value": "{primitive.space.1}"
+    },
+    "2": {
+      "$value": "{primitive.space.2}"
+    },
+    "3": {
+      "$value": "{primitive.space.3}"
+    },
+    "4": {
+      "$value": "{primitive.space.4}"
+    },
+    "5": {
+      "$value": "{primitive.space.5}"
+    },
+    "6": {
+      "$value": "{primitive.space.6}"
+    },
+    "8": {
+      "$value": "{primitive.space.8}"
+    },
+    "10": {
+      "$value": "{primitive.space.10}"
+    },
+    "12": {
+      "$value": "{primitive.space.12}"
+    },
+    "$type": "dimension",
+    "4-5": {
+      "$value": "{primitive.space.4-5}"
+    },
+    "card-padding": {
+      "$value": "{primitive.space.2}",
+      "$description": "Padding interno de tarjetas."
+    },
+    "control-padding-x": {
+      "$value": "{primitive.space.4-5}",
+      "$description": "Padding horizontal de controles de 44."
+    },
+    "control-padding-x-sm": {
+      "$value": "{primitive.space.4}",
+      "$description": "Padding horizontal de controles pequeños."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": {
+      "$value": "{primitive.radius.none}"
+    },
+    "checkbox": {
+      "$value": "{primitive.radius.sm}",
+      "$description": "Checkbox cuadrado."
+    },
+    "row": {
+      "$value": "{primitive.radius.md}",
+      "$description": "Filas con hover."
+    },
+    "panel": {
+      "$value": "{primitive.radius.lg}",
+      "$description": "Bloque destacado dentro de una tarjeta."
+    },
+    "card": {
+      "$value": "{primitive.radius.xl}",
+      "$description": "Tarjetas y widgets."
+    },
+    "pill": {
+      "$value": "{primitive.radius.full}",
+      "$description": "Pills, botones, avatares, íconos circulares."
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "control": {
+      "$value": "{primitive.size.44}",
+      "$description": "Altura de inputs y botones; objetivo táctil mínimo."
+    },
+    "control-sm": {
+      "$value": "{primitive.size.36}",
+      "$description": "Segmentos, tabs, botones de ícono."
+    },
+    "icon-circle": {
+      "$value": "{primitive.size.38}",
+      "$description": "Círculo de ícono en filas de tareas."
+    },
+    "check": {
+      "$value": "{primitive.size.22}",
+      "$description": "Check circular de tarea."
+    },
+    "widget": {
+      "$value": "{primitive.size.480}",
+      "$description": "Ancho base de un widget de una columna."
+    },
+    "icon": {
+      "$value": "{primitive.size.16}",
+      "$description": "Ícono dentro de controles."
+    },
+    "icon-sm": {
+      "$value": "{primitive.size.14}",
+      "$description": "Ícono pequeño (metadatos, controles sm)."
+    }
+  },
+  "border": {
+    "width": {
+      "$type": "dimension",
+      "default": {
+        "$value": "{primitive.border.1}",
+        "$description": "Bordes y divisores."
+      },
+      "focus": {
+        "$value": "{primitive.border.2}",
+        "$description": "Grosor del anillo de foco."
+      }
+    },
+    "focus-offset": {
+      "$type": "dimension",
+      "$value": "{primitive.border.2}",
+      "$description": "Separación del anillo de foco."
+    }
+  },
+  "opacity": {
+    "$type": "number",
+    "track": {
+      "$value": "{primitive.opacity.0-1}",
+      "$description": "Pista de barras de progreso sobre fondo oscuro."
+    },
+    "disabled": {
+      "$value": "{primitive.opacity.0-4}",
+      "$description": "Controles deshabilitados."
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": "{primitive.duration.120}",
+      "$description": "Hover, foco, cambios de color."
+    },
+    "base": {
+      "$value": "{primitive.duration.200}",
+      "$description": "Aparición de elementos pequeños."
+    },
+    "slow": {
+      "$value": "{primitive.duration.320}",
+      "$description": "Drawers y paneles."
+    },
+    "spin": {
+      "$value": "{primitive.duration.1000}",
+      "$description": "Una vuelta del indicador de carga."
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": "{primitive.easing.standard}"
+    },
+    "emphasized": {
+      "$value": "{primitive.easing.emphasized}"
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "card": {
+      "$value": {
+        "color": "{color.transparent}",
+        "offsetX": "{primitive.space.0}",
+        "offsetY": "{primitive.space.0}",
+        "blur": "{primitive.space.0}",
+        "spread": "{primitive.space.0}"
+      },
+      "$description": "Tarjetas: sin sombra en este tema."
+    },
+    "overlay": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": "{primitive.space.0}",
+        "offsetY": "{primitive.space.4}",
+        "blur": "{primitive.space.12}",
+        "spread": "{primitive.space.0}"
+      },
+      "$description": "Drawer, Toast y menús."
+    }
+  },
+  "icon": {
+    "stroke-width": {
+      "$type": "number",
+      "$value": "{primitive.stroke.1-5}",
+      "$description": "Grosor de trazo de los íconos (lucide)."
+    }
+  }
+}

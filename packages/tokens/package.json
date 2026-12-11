@@ -2,12 +2,21 @@
   "name": "@dashces/tokens",
   "version": "0.0.0",
   "type": "module",
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "exports": {
     "./theme.css": "./dist/theme.css",
     "./themes/*.css": "./dist/themes/*.css",
-    ".": { "types": "./dist/tokens.d.ts", "default": "./dist/tokens.js" }
+    ".": {
+      "types": "./dist/tokens.d.ts",
+      "default": "./dist/tokens.js"
+    }
   },
-  "scripts": { "build": "node ../../scripts/build-tokens.mjs" },
-  "devDependencies": { "style-dictionary": "^5.8.0" }
+  "scripts": {
+    "build": "node ../../scripts/build-tokens.mjs"
+  },
+  "devDependencies": {
+    "style-dictionary": "^5.8.0"
+  }
 }

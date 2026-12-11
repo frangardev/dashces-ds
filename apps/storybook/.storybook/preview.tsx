@@ -1,0 +1,46 @@
+import type { Preview } from '@storybook/react-vite';
+import { defaultTheme, themes } from '@dashces/tokens';
+import '@fontsource/inter-tight/400.css';
+import '@fontsource/inter-tight/500.css';
+import '@fontsource/inter-tight/600.css';
+import '@fontsource/inter-tight/700.css';
+import '../src/styles.css';
+
+// En las pruebas, cada proyecto de Vitest fija un tema (ver vitest.config.ts).
+declare const __DS_TEST_THEME__: string | undefined;
+const testTheme = typeof __DS_TEST_THEME__ === 'string' ? __DS_TEST_THEME__ : undefined;
+
+const preview: Preview = {
+  globalTypes: {
+    theme: {
+      description: 'Tema',
+      toolbar: {
+        title: 'Tema',
+        icon: 'paintbrush',
+        items: themes.map((t) => ({ value: t, title: t })),
+        dynamicTitle: true,
+      },
+    },
+  },
+  initialGlobals: { theme: testTheme ?? defaultTheme },
+  decorators: [
+    (Story, context) => {
+      const theme = testTheme ?? (context.globals.theme as string) ?? defaultTheme;
+      document.documentElement.setAttribute('data-theme', theme);
+      return (
+        <div className="min-h-full bg-canvas p-6 font-base text-text">
+          <Story />
+        </div>
+      );
+    },
+  ],
+  parameters: {
+    layout: 'fullscreen',
+    a11y: { test: 'error' },
+    controls: { expanded: true },
+    backgrounds: { disable: true },
+    options: { storySort: { order: ['Introducción', 'Fundamentos', 'Base', 'Compuestos', 'Gráficas', 'Estructura', 'Patrones'] } },
+  },
+};
+
+export default preview;

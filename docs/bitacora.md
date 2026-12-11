@@ -12,3 +12,29 @@
 - Node 26.15 / npm 11.21. Stack subido a lo último de npm: Storybook 11, Vitest 5, Tailwind 4.3, React 19.3, ESLint 10, jest-dom 8.
 - TypeScript se queda en 6.0.3: typescript-eslint 8.75 exige TS <6.1 y TS 7.0.2 rompe la resolución. Revisar al salir una versión compatible.
 - Se eliminó el aviso EBADENGINE de tsup.
+
+## Paso 1: base — fin (2026-12-11 12:45)
+
+**Hecho**
+- Tokens en 3 capas (`packages/tokens/src`): `primitives/` (color, escalas), `themes/dashces-dark/semantic.json`, `components/` (button, chart). `crm.tokens.json` pasó a `referencias/` como origen.
+- Pipeline `scripts/build-tokens.mjs` → `dist/themes/<tema>.css` (solo variables `--ds-*` bajo `[data-theme]`; el tema por defecto también en `:root`), `dist/theme.css` (variables de todos los temas + `@theme inline` de Tailwind) y `dist/tokens.js`/`.d.ts`.
+- Lint interno: regla ESLint `dashces/no-raw-values` (componentes) + `scripts/lint-tokens.mjs` (capas, nombres por función, temas iguales).
+- `ComponentMeta` y `docs:generate` / `docs:check`.
+- Storybook 11 con selector de tema, fundamentos (colores, tipografía, espaciado, radios, texturas) leídos de los tokens, addon-a11y, addon-vitest y addon-mcp (manifiesto de componentes activo).
+- Vitest: proyectos `ui` (navegador), `tokens` (node) y `storybook:<tema>` (uno por tema). CI en `.github/workflows/ci.yml`.
+- `Button` con sus 6 archivos.
+
+**Decisiones**
+- Style Dictionary 5.8 en vez de script propio: un spike confirmó que lee colores DTCG 2025.10 (`colorSpace`/`components`) y dimensiones `{ value, unit }` y resuelve referencias. Los formatos de salida son propios (bloque por tema, `var()` de componente a semántico, mapeo a namespaces de Tailwind).
+- Los grises de las texturas entraron a la escala `primitive.color.neutral` como pasos intermedios (100…860), sin cambiar valores; su geometría pasó de `$extensions` a tokens de componente.
+- Tokens nuevos (aprobados por el usuario: "los que veas convenientes"): `typography.label-strong`, `color.surface-inverse-hover`, `color.transparent`, `color.focus-ring`, `color.shadow`, `space.0`, `space.4-5` (18, padding de controles de la referencia), `space.card-padding`, `space.control-padding-x(-sm)`, `radius.none`, `size.icon(-sm)`, `border.width.*`, `border.focus-offset`, `opacity.disabled`, `duration.*`, `easing.*`, `shadow.*`, `icon.stroke-width`.
+- `@theme inline` vacía los namespaces visuales de Tailwind (`--color-*`, `--spacing-*`, `--radius-*`…): solo existen utilidades de tokens.
+- Ángulo de textura = dirección de las líneas, sentido antihorario (0 horizontal, 90 vertical), como en `referencias/direccion-visual.html`.
+
+**Problemas**
+- npm 11 bloquea el postinstall de esbuild: aprobado con `npm install-scripts approve esbuild`.
+- Storybook 11 ya aplica las anotaciones del preview en Vitest; el `vitest.setup.ts` sobraba (error SB_ADDON_VITEST_0002).
+- `@fontsource-variable` registra "Inter Tight Variable"; se usa `@fontsource/inter-tight` (400–700) para que coincida con el token.
+- Se comprobó que una violación de a11y hace fallar la prueba.
+
+**Pruebas:** `npm test` → 34 pruebas en verde (ui, tokens, stories en dashces-dark). Cobertura de `packages/ui`: 100 % en sentencias, ramas, funciones y líneas. Lint, typecheck, docs:check y build en verde.

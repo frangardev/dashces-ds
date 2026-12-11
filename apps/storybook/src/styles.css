@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+@import '@dashces/tokens/theme.css';
+@source '../../../packages/ui/src';
+@source '../src';
+
+html,
+body,
+#storybook-root {
+  min-height: 100%;
+  background-color: var(--ds-color-canvas);
+}

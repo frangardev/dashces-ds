@@ -6,5 +6,11 @@
     "dev": "storybook dev -p 6006",
     "build": "storybook build"
   },
-  "dependencies": { "@dashces/ui": "*", "@dashces/tokens": "*" }
+  "dependencies": {
+    "@dashces/tokens": "*",
+    "@dashces/ui": "*"
+  },
+  "devDependencies": {
+    "@fontsource/inter-tight": "^5.3.1"
+  }
 }

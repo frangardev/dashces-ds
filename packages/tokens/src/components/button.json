@@ -1,0 +1,98 @@
+{
+  "button": {
+    "$description": "Decisiones del botón. Apuntan a tokens semánticos.",
+    "height": {
+      "$type": "dimension",
+      "md": {
+        "$value": "{size.control}"
+      },
+      "sm": {
+        "$value": "{size.control-sm}"
+      }
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "md": {
+        "$value": "{space.control-padding-x}"
+      },
+      "sm": {
+        "$value": "{space.control-padding-x-sm}"
+      }
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": "{typography.label-strong}"
+    },
+    "primary": {
+      "$type": "color",
+      "background": {
+        "$value": "{color.surface-inverse}"
+      },
+      "background-hover": {
+        "$value": "{color.surface-inverse-hover}"
+      },
+      "text": {
+        "$value": "{color.text-inverse}"
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "background": {
+        "$value": "{color.surface-sunken}"
+      },
+      "background-hover": {
+        "$value": "{color.surface-raised}"
+      },
+      "text": {
+        "$value": "{color.text}"
+      }
+    },
+    "ghost": {
+      "$type": "color",
+      "background": {
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$value": "{color.surface-hover}"
+      },
+      "text": {
+        "$value": "{color.text-muted}"
+      },
+      "text-hover": {
+        "$value": "{color.text}"
+      }
+    },
+    "focus-ring": {
+      "$type": "color",
+      "$value": "{color.focus-ring}"
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": "{opacity.disabled}"
+    },
+    "transition-duration": {
+      "$type": "duration",
+      "$value": "{duration.fast}"
+    },
+    "transition-easing": {
+      "$type": "cubicBezier",
+      "$value": "{easing.standard}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    }
+  }
+}

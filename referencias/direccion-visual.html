@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dirección visual CRM</title>
+<meta name="claude:search" content="Vista previa de la dirección visual oscura de un CRM para empresas de servicios. Muestra un embudo de ventas con texturas por etapa, una gráfica de pastel texturizada de leads por fuente y una tabla de empresas con filtros por estado y búsqueda. Estilo dashboard oscuro, monocromo, con un acento ámbar solo para lo más importante.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: dashboard de un CRM, sobrio y denso, como la mesa de gráficos de un diario financiero
+   IDEA un tablero de operación comercial: el embudo es la pieza que se lee primero
+   PICTURE embudo de 7 etapas, cada etapa con su textura de grabado; pastel texturizado por fuente
+   COLOUR tokens de la versión E: fondo #262626, tarjeta #111111, tinta #F5F5F5, ámbar solo para el dato clave, coral solo para vencidos
+   TYPE Inter Tight en 4 tamaños
+   LAYOUT laptop: embudo 2/3 + pastel 1/3, tabla a todo el ancho; teléfono: todo apilado, embudo y tabla con scroll lateral propio */
+:root{color-scheme:dark;--color-canvas:#262626;--color-surface:#111111;--color-surface-raised:#262626;--color-surface-sunken:#1C1C1C;--color-border:#1F1F1F;--color-border-strong:#4A4A4A;--color-text:#F5F5F5;--color-text-muted:#8C8C8C;--color-text-faint:#6E6E6E;--color-accent:#F5B24A;--color-danger:#FF8271;--radius-md:16px;--radius-lg:22px;--radius-xl:28px;--font-sans:"Inter Tight",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--color-canvas)}
+body{margin:0;color:var(--color-text);font:15px/1.45 var(--font-sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:clamp(20px,4vw,48px) max(16px,3vw) 56px;display:grid;gap:16px}
+.card{background:var(--color-surface);border-radius:var(--radius-xl);padding:8px}
+.muted{color:var(--color-text-muted)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="t0" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#2A2A2A"/><path d="M0 0V6" stroke="#D6D6D6" stroke-width="1.6"/></pattern>
+    <pattern id="t1" width="6" height="5" patternUnits="userSpaceOnUse"><rect width="6" height="5" fill="#262626"/><path d="M0 2.5H6" stroke="#BDBDBD" stroke-width="1.4"/></pattern>
+    <pattern id="t2" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#232323"/><circle cx="3" cy="3" r="1.35" fill="#A6A6A6"/></pattern>
+    <pattern id="t3" width="5" height="6" patternUnits="userSpaceOnUse"><rect width="5" height="6" fill="#212121"/><path d="M2.5 0V6" stroke="#929292" stroke-width="1.3"/></pattern>
+    <pattern id="t4" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#1F1F1F"/><path d="M0 0V8M0 0H8" stroke="#808080" stroke-width="1.2"/></pattern>
+    <pattern id="t5" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)"><rect width="7" height="7" fill="#1E1E1E"/><path d="M0 0V7" stroke="#707070" stroke-width="1.3"/></pattern>
+    <pattern id="t6" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#1C1C1C"/><circle cx="2" cy="2" r="0.9" fill="#666666"/></pattern>
+  </defs>
+</svg>
+
+<style>
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 24px;padding:4px 6px 8px}
+.top h1{margin:0;font-size:clamp(28px,4vw,36px);line-height:1.05;letter-spacing:-.03em;font-weight:700}
+.top p{margin:6px 0 0;color:var(--color-text-muted);font-size:14px}
+.seg{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--color-surface)}
+.seg button{border:0;background:none;height:36px;padding:0 16px;border-radius:999px;color:var(--color-text-muted);font-size:13px;font-weight:500;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--color-surface-raised);color:var(--color-text);font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--color-text);outline-offset:2px}
+</style>
+<main class="wrap">
+  <header class="top">
+    <div>
+      <h1>Métricas</h1>
+      <p>Datos de ejemplo de un estudio de servicios ficticio.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Periodo">
+      <button type="button" data-p="mes" aria-pressed="false">Este mes</button>
+      <button type="button" data-p="tri" aria-pressed="true">3 meses</button>
+      <button type="button" data-p="ano" aria-pressed="false">Este año</button>
+    </div>
+  </header>
+
+<style>
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px}
+@media(max-width:1060px){.grid{grid-template-columns:minmax(0,1fr)}}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 20px 6px}
+.lbl{font-size:14px;font-weight:500;color:var(--color-text-muted)}
+.big{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:8px}
+.big b{font-size:clamp(36px,5vw,44px);line-height:1;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.big span{font-size:14px;color:var(--color-text-muted)}
+.fcard{display:flex;flex-direction:column}
+.fcard .scroll{flex:1;display:flex}
+.funnel{min-width:680px;flex:1;position:relative;min-height:300px;margin:6px 4px 0}
+.funnel svg{position:absolute;inset:0;width:100%;height:100%}
+.stages{position:absolute;inset:0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}
+.st{display:flex;flex-direction:column;justify-content:space-between;align-items:center;padding:12px 0 10px}
+.st b{font-size:20px;font-weight:600;line-height:24px;font-variant-numeric:tabular-nums}
+.st small{font-size:13px;color:var(--color-text-muted);line-height:24px;white-space:nowrap}
+.pill{height:24px;padding:0 9px;display:flex;align-items:center;border-radius:999px;background:var(--color-text);color:#111;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;box-shadow:0 0 0 3px var(--color-surface)}
+.pill.key{background:var(--color-accent)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;margin-top:4px;padding:14px 20px 12px;border-top:1px solid var(--color-border);font-size:14px}
+.foot p{margin:0;color:var(--color-text-muted)}
+.foot p strong{color:var(--color-text);font-weight:600}
+.link{display:inline-flex;align-items:center;gap:6px;color:var(--color-text);font-weight:500;text-decoration:none;white-space:nowrap}
+</style>
+  <section class="grid">
+    <article class="card fcard" aria-labelledby="f-title">
+      <div class="head">
+        <div>
+          <div class="lbl" id="f-title">Embudo de ventas</div>
+          <div class="big"><b id="f-rate">7.5%</b><span id="f-sub">de las empresas identificadas terminan en venta · 3 de 40</span></div>
+        </div>
+        <span class="lbl">% = pasan desde la etapa anterior</span>
+      </div>
+      <div class="scroll">
+        <div class="funnel">
+          <svg id="f-svg" role="img" aria-label="Embudo de ventas por etapa"></svg>
+          <div class="stages" id="f-stages"></div>
+        </div>
+      </div>
+      <div class="foot">
+        <p id="f-note"></p>
+        <a class="link" href="#empresas"><span id="f-link">Ver 13 detenidas en Contactado</span> <span aria-hidden="true">→</span></a>
+      </div>
+    </article>
+
+<style>
+.pie-wrap{display:flex;flex-direction:column;align-items:center;gap:20px;padding:16px 20px 8px}
+.pie-wrap>svg{width:200px;height:200px;flex:none}
+.legend{width:100%;border-collapse:collapse;font-size:13px}
+.legend th{font-weight:500;color:var(--color-text-faint);text-align:right;padding:0 0 8px}
+.legend th:first-child{text-align:left}
+.legend td{padding:7px 0;border-top:1px solid var(--color-border);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.legend td:first-child{text-align:left;white-space:normal}
+.legend td+td,.legend th+th{padding-left:12px}
+.sw{display:inline-flex;align-items:center;gap:8px}
+.sw svg{width:14px;height:14px;flex:none;border-radius:3px}
+.hi{color:var(--color-accent);font-weight:600}
+</style>
+    <article class="card" aria-labelledby="p-title">
+      <div class="head" style="padding-bottom:0">
+        <div>
+          <div class="lbl" id="p-title">Leads por fuente</div>
+          <div class="big"><b id="p-total">28</b><span>leads nuevos</span></div>
+        </div>
+      </div>
+      <div class="pie-wrap">
+        <svg id="p-svg" viewBox="0 0 200 200" role="img" aria-label="Distribución de leads por fuente"></svg>
+        <table class="legend">
+          <thead><tr><th>Fuente</th><th>Leads</th><th>Cierre</th></tr></thead>
+          <tbody id="p-rows"></tbody>
+        </table>
+      </div>
+      <div class="foot"><p id="p-note"></p></div>
+    </article>
+  </section>
+
+<style>
+.thead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px 12px}
+.thead h2{margin:0;font-size:20px;font-weight:600;letter-spacing:-.02em;display:flex;align-items:baseline;gap:10px}
+.thead h2 span{font-size:14px;font-weight:400;color:var(--color-text-muted)}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
+.search{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:999px;background:var(--color-surface-sunken);border:1px solid transparent}
+.search:focus-within{border-color:var(--color-border-strong)}
+.search input{border:0;background:none;outline:0;font-size:16px;width:180px}
+.search input::placeholder{color:var(--color-text-faint)}
+.btn{height:44px;padding:0 18px;border:0;border-radius:999px;background:var(--color-text);color:#111;font-weight:600;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn:focus-visible,.tab:focus-visible{outline:2px solid var(--color-text);outline-offset:2px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;padding:0 20px 12px}
+.tab{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--color-border);background:none;color:var(--color-text-muted);font-size:13px;font-weight:500;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tab em{font-style:normal;color:var(--color-text-faint);font-variant-numeric:tabular-nums}
+.tab[aria-pressed=true]{background:var(--color-surface-raised);border-color:var(--color-surface-raised);color:var(--color-text)}
+.tab[aria-pressed=true] em{color:var(--color-text-muted)}
+table.t{width:100%;min-width:900px;border-collapse:collapse;font-size:14px}
+.t th{text-align:left;font-size:13px;font-weight:500;color:var(--color-text-faint);padding:10px 12px;border-bottom:1px solid var(--color-border)}
+.t td{padding:12px;border-bottom:1px solid var(--color-border);vertical-align:middle}
+.t tbody tr:last-child td{border-bottom:0}
+.t tbody tr:hover td{background:#161616}
+.t td:first-child,.t th:first-child{padding-left:20px;width:44px}
+.t td:last-child,.t th:last-child{padding-right:16px;width:56px}
+.chk{width:20px;height:20px;accent-color:var(--color-text);cursor:pointer}
+.co{display:flex;align-items:center;gap:12px}
+.av{width:34px;height:34px;flex:none;border-radius:50%;background:var(--color-surface-sunken);display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--color-text-muted)}
+.co b{display:block;font-weight:500}
+.co small,.sub{display:block;font-size:13px;color:var(--color-text-muted)}
+.stt{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;flex:none}
+.sig{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--color-accent) 40%,transparent);color:var(--color-accent);font-size:12px;font-weight:600;white-space:nowrap}
+.sig i{width:6px;height:6px;border-radius:50%;background:var(--color-accent)}
+.late{color:var(--color-danger)}
+.faint{color:var(--color-text-faint)}
+.go{width:36px;height:36px;border-radius:50%;background:var(--color-surface-sunken);display:grid;place-items:center;border:0;cursor:pointer}
+.empty{padding:40px 20px;text-align:center;color:var(--color-text-muted)}
+.tfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 20px 12px;border-top:1px solid var(--color-border);font-size:13px;color:var(--color-text-muted)}
+.pages{display:flex;gap:4px}
+.pages span{min-width:32px;height:32px;display:grid;place-items:center;border-radius:999px;font-variant-numeric:tabular-nums}
+.pages .on{background:var(--color-surface-raised);color:var(--color-text);font-weight:600}
+</style>
+  <section class="card" id="empresas" aria-labelledby="e-title">
+    <div class="thead">
+      <h2 id="e-title">Empresas <span id="e-count">40 empresas</span></h2>
+      <div class="tools">
+        <label class="search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="4.5" stroke="#8C8C8C" stroke-width="1.4"/><path d="M10.5 10.5L13.5 13.5" stroke="#8C8C8C" stroke-width="1.4" stroke-linecap="round"/></svg><input id="e-q" type="search" placeholder="Buscar empresa" aria-label="Buscar empresa"></label>
+        <button class="btn" type="button"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M7 2.5V11.5M2.5 7H11.5" stroke="#111" stroke-width="1.6" stroke-linecap="round"/></svg>Agregar empresa</button>
+      </div>
+    </div>
+    <div class="tabs" id="e-tabs" role="group" aria-label="Filtrar por estado"></div>
+    <div class="scroll">
+      <table class="t">
+        <thead><tr><th><input class="chk" type="checkbox" id="e-all" aria-label="Seleccionar todas"></th><th>Empresa</th><th>Industria</th><th>Estado</th><th>Señal</th><th>Última actividad</th><th>Próximo paso</th><th><span class="faint" style="font-size:0">Abrir</span></th></tr></thead>
+        <tbody id="e-rows"></tbody>
+      </table>
+    </div>
+    <div class="tfoot"><span id="e-shown">Mostrando 8 de 40</span><div class="pages" aria-hidden="true"><span class="on">1</span><span>2</span><span>3</span><span>4</span><span>5</span></div></div>
+  </section>
+</main>
+
+<script>
+{
+const D={
+  mes:{f:[14,10,8,4,3,2,1],leads:[4,3,2,1,0,0],won:[0,0,1,0,0,0]},
+  tri:{f:[40,28,22,9,7,5,3],leads:[11,7,5,3,1,1],won:[1,0,2,0,0,0]},
+  ano:{f:[130,92,74,33,26,19,11],leads:[38,22,17,9,4,2],won:[3,1,6,1,0,0]}
+};
+const STG=['Identificadas','Con contacto','Contactado','Conversación','Diagnóstico','Propuesta','Ganada'];
+const SRC=['Contacto directo','Contenido en LinkedIn','Referido','Alianza','Plataforma','Sitio web'];
+let per='tri';
+const $=id=>document.getElementById(id);
+const fsvg=$('f-svg');
+
+const steps=f=>f.map((v,i)=>i?Math.round(v/f[i-1]*100):100);
+const worst=f=>{const s=steps(f);let k=1;for(let i=2;i<s.length;i++)if(s[i]<s[k])k=i;return k};
+
+const drawFunnel=()=>{
+  const f=D[per].f,n=f.length,W=fsvg.clientWidth,H=fsvg.clientHeight;
+  if(!W)return;
+  const cw=W/n,flat=cw*.6,cy=H/2,mh=(H-112)/2;
+  const h=f.map(v=>Math.max(3,mh*v/f[0]));
+  let top=`M0 ${cy-h[0]}`,bot='';
+  for(let i=0;i<n;i++){
+    const x0=i*cw,fe=x0+flat,x1=(i+1)*cw;
+    if(i<n-1){const m=(fe+x1)/2;top+=` H${fe} C${m} ${cy-h[i]} ${m} ${cy-h[i+1]} ${x1} ${cy-h[i+1]}`}
+    else top+=` H${W}`;
+  }
+  bot=` V${cy+h[n-1]}`;
+  for(let i=n-1;i>=0;i--){
+    const x0=i*cw,fe=x0+flat;
+    if(i<n-1){const x1=(i+1)*cw,m=(fe+x1)/2;bot+=` H${x1} C${m} ${cy+h[i+1]} ${m} ${cy+h[i]} ${fe} ${cy+h[i]}`}
+    else bot+=` H${fe}`;
+  }
+  bot+=` H0 Z`;
+  const d=top+bot;
+  const lines=f.slice(1).map((_,i)=>`M${(i+1)*cw} 6V${H-6}`).join('');
+  fsvg.innerHTML=`<defs><clipPath id="fclip"><path d="${d}"/></clipPath></defs>`+
+    `<path d="${lines}" stroke="#1F1F1F" stroke-width="1"/>`+
+    `<g clip-path="url(#fclip)">${f.map((_,i)=>`<rect x="${i*cw}" y="0" width="${cw+1}" height="${H}" fill="url(#t${i})"/>`).join('')}<path d="${lines}" stroke="#111111" stroke-width="3"/></g>`+
+    `<path d="${d}" fill="none" stroke="#3A3A3A" stroke-width="1"/>`;
+};
+
+const renderFunnel=()=>{
+  const f=D[per].f,s=steps(f),k=worst(f),won=f[f.length-1];
+  $('f-stages').innerHTML=f.map((v,i)=>`<div class="st"><b>${v}</b><span class="pill${i===k?' key':''}">${s[i]}%</span><small>${STG[i]}</small></div>`).join('');
+  $('f-rate').textContent=(won/f[0]*100).toFixed(1).replace('.0','')+'%';
+  $('f-sub').textContent=`de las empresas identificadas terminan en venta · ${won} de ${f[0]}`;
+  $('f-link').textContent=`Ver ${f[k-1]-f[k]} detenidas en ${STG[k-1]}`;
+  $('f-note').innerHTML=`La mayor caída está en <strong>${STG[k]}</strong>: solo ${f[k]} de ${f[k-1]} avanzan (${s[k]}%).`;
+  drawFunnel();
+};
+
+const arc=(cx,cy,r,a0,a1)=>{
+  const p=a=>[cx+r*Math.cos(a),cy+r*Math.sin(a)];
+  const [x0,y0]=p(a0),[x1,y1]=p(a1);
+  return `M${cx} ${cy} L${x0} ${y0} A${r} ${r} 0 ${a1-a0>Math.PI?1:0} 1 ${x1} ${y1} Z`;
+};
+
+const renderPie=()=>{
+  const {leads,won}=D[per],tot=leads.reduce((a,b)=>a+b,0);
+  let a=-Math.PI/2,out='';
+  leads.forEach((v,i)=>{if(!v)return;const b=a+v/tot*Math.PI*2;out+=`<path d="${arc(100,100,96,a,b)}" fill="url(#t${i})" stroke="#111111" stroke-width="3" stroke-linejoin="round"/>`;a=b});
+  $('p-svg').innerHTML=out;
+  const rate=leads.map((v,i)=>v?Math.round(won[i]/v*100):0);
+  let best=0;rate.forEach((r,i)=>{if(r>rate[best])best=i});
+  $('p-total').textContent=tot;
+  $('p-rows').innerHTML=leads.map((v,i)=>`<tr><td><span class="sw"><svg viewBox="0 0 14 14"><rect width="14" height="14" fill="url(#t${i})"/></svg>${SRC[i]}</span></td><td>${v}</td><td class="${i===best?'hi':''}">${v?rate[i]+'%':'—'}</td></tr>`).join('');
+  const top=leads.indexOf(Math.max(...leads));
+  const x=rate[top]?(rate[best]/rate[top]).toFixed(1).replace('.0',''):null;
+  $('p-note').innerHTML=best===top?`<strong>${SRC[best]}</strong> trae más leads y también cierra mejor.`:`<strong>${SRC[best]}</strong> cierra ${rate[best]}% de sus leads${x?`, ${x} veces más que ${SRC[top].toLowerCase()}`:''}.`;
+};
+
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{
+  per=b.dataset.p;
+  document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));
+  renderFunnel();renderPie();
+}));
+const fro=new ResizeObserver(drawFunnel);fro.observe(fsvg);
+
+/* Tabla de empresas: datos de ejemplo */
+const E=[
+  {n:'Nova Logística',w:'novalogistica.mx',i:'Logística',pa:'MX',s:'En proceso',sig:'',act:'Hace 1 día',step:'Enviar propuesta',due:'Vencido ayer',late:1},
+  {n:'Clínica Vértice',w:'clinicavertice.com',i:'Salud',pa:'MX',s:'En proceso',sig:'',act:'Hace 3 días',step:'Seguimiento por WhatsApp',due:'Vencido hace 3 días',late:1},
+  {n:'Pago Claro',w:'pagoclaro.mx',i:'Fintech',pa:'MX',s:'En proceso',sig:'Levantó ronda',act:'Hoy',step:'Llamada de diagnóstico',due:'Hoy · 11:30'},
+  {n:'Terra Agro',w:'terraagro.co',i:'Agro',pa:'CO',s:'Sin contacto',sig:'Busca diseñador',act:'Hace 5 días',step:'Buscar contacto',due:'Hoy'},
+  {n:'Aula Norte',w:'aulanorte.cl',i:'Educación',pa:'CL',s:'En proceso',sig:'',act:'Hoy',step:'Esperar respuesta a cotización',due:'Mié 20'},
+  {n:'Orbe Salud',w:'orbesalud.es',i:'Salud',pa:'ES',s:'Con contacto',sig:'',act:'Hace 2 semanas',step:'Preparar diagnóstico',due:'Lun 18'},
+  {n:'Brisa Pagos',w:'brisapagos.mx',i:'Fintech',pa:'MX',s:'Cliente',sig:'',act:'Hace 1 mes',step:'',due:''},
+  {n:'Kora Retail',w:'koraretail.mx',i:'Retail',pa:'MX',s:'Descartada',sig:'',act:'Hace 2 meses',step:'',due:''}
+];
+const TOT={'Todas':40,'Sin contacto':12,'Con contacto':6,'En proceso':15,'Cliente':4,'Descartada':3};
+const TAB={'Todas':'Todas','Sin contacto':'Sin contacto','Con contacto':'Con contacto','En proceso':'En proceso','Cliente':'Clientes','Descartada':'Descartadas'};
+const DOT={'Sin contacto':'border:1.5px solid #8C8C8C','Con contacto':'background:#8C8C8C','En proceso':'background:#F5F5F5','Cliente':'background:#F5F5F5;box-shadow:0 0 0 3px #3A3A3A','Descartada':'background:#4A4A4A'};
+let tab='Todas',q='';
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ini=n=>n.split(' ').map(w=>w[0]).slice(0,2).join('');
+
+const renderTabs=()=>{
+  $('e-tabs').innerHTML=Object.keys(TAB).map(k=>`<button type="button" class="tab" data-t="${k}" aria-pressed="${k===tab}">${TAB[k]} <em>${TOT[k]}</em></button>`).join('');
+  $('e-tabs').querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{tab=b.dataset.t;renderTabs();renderRows()}));
+};
+const renderRows=()=>{
+  const rows=E.filter(r=>(tab==='Todas'||r.s===tab)&&r.n.toLowerCase().includes(q));
+  $('e-rows').innerHTML=rows.length?rows.map(r=>`<tr>
+    <td><input class="chk" type="checkbox" aria-label="Seleccionar ${esc(r.n)}"></td>
+    <td><div class="co"><span class="av">${esc(ini(r.n))}</span><div><b>${esc(r.n)}</b><small>${esc(r.w)}</small></div></div></td>
+    <td>${esc(r.i)}<span class="sub">${esc(r.pa)}</span></td>
+    <td><span class="stt${r.s==='Descartada'?' faint':''}"><i class="dot" style="${DOT[r.s]}"></i>${esc(r.s)}</span></td>
+    <td>${r.sig?`<span class="sig"><i></i>${esc(r.sig)}</span>`:'<span class="faint">—</span>'}</td>
+    <td class="muted" style="white-space:nowrap">${esc(r.act)}</td>
+    <td>${r.step?`${esc(r.step)}<span class="sub${r.late?' late':''}">${esc(r.due)}</span>`:`<span class="faint">${r.s==='Descartada'?'—':'Sin próximo paso'}</span>`}</td>
+    <td><button class="go" type="button" aria-label="Abrir ${esc(r.n)}"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4.5 9.5L9.5 4.5M5.5 4.5H9.5V8.5" stroke="#F5F5F5" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></td>
+  </tr>`).join(''):`<tr><td colspan="8" class="empty">Ninguna empresa coincide con este filtro.</td></tr>`;
+  $('e-shown').textContent=`Mostrando ${rows.length} de ${TOT[tab]}`;
+  $('e-all').checked=false;
+};
+$('e-q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();renderRows()});
+$('e-all').addEventListener('change',e=>{$('e-rows').querySelectorAll('.chk').forEach(c=>c.checked=e.target.checked)});
+
+renderFunnel();renderPie();renderTabs();renderRows();
+}
+</script>
+</body>
+</html>

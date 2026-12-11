@@ -1,0 +1,19 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Introducción" />
+
+# ds-dashces
+
+Design system para interfaces de gestión: dashboards, CRM y herramientas internas.
+
+- **Tokens en tres capas:** primitivos → semánticos (el tema) → de componente. Los componentes solo usan semánticos o de componente.
+- **Temas:** se aplican con `data-theme` en la raíz. Usa el selector de tema de la barra superior.
+- **Reglas de color:** `accent` es escaso (máximo un uso por widget, nunca en botones ni estados normales); `danger` solo marca lo vencido o negativo; todo lo demás es escala de grises.
+
+## Uso en una app (Next.js + Tailwind v4)
+
+```css
+@import "tailwindcss";
+@import "@dashces/tokens/theme.css";
+@source "../node_modules/@dashces/ui";
+```
