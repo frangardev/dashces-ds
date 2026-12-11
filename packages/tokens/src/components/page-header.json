@@ -1,0 +1,49 @@
+{
+  "page-header": {
+    "$description": "Título de la página, descripción y acciones.",
+    "gap-x": {
+      "$type": "dimension",
+      "$value": "{space.6}"
+    },
+    "gap-y": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.1-5}"
+    },
+    "padding-top": {
+      "$type": "dimension",
+      "$value": "{space.1}"
+    },
+    "padding-bottom": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.headline}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "description": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.1-5}"
+      }
+    }
+  }
+}

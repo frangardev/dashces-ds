@@ -39,7 +39,11 @@ export const recordTableMeta: ComponentMeta = {
     { name: 'hover', description: 'La fila toma `surface-hover`.' },
     { name: 'seleccionada', description: 'Casilla marcada y fondo `surface-hover`.' },
     { name: 'selección parcial', description: '"Seleccionar todas" en estado mixto (guion).' },
-    { name: 'vacía', description: 'Mensaje centrado en `text-muted`; "Seleccionar todas" deshabilitada.' },
+    {
+      name: 'vacía',
+      description:
+        'Mensaje en `text-muted`, pegado al inicio visible de la tabla aunque tenga scroll horizontal; "Seleccionar todas" deshabilitada.',
+    },
     { name: 'pantalla angosta', description: 'La tabla conserva su ancho y la región se desplaza en horizontal.' },
   ],
   behavior: {

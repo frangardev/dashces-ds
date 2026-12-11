@@ -1,0 +1,148 @@
+{
+  "sidebar": {
+    "$description": "Navegación principal con íconos; colapsable a solo íconos.",
+    "width": {
+      "$type": "dimension",
+      "$value": "{size.sidebar}"
+    },
+    "width-collapsed": {
+      "$type": "dimension",
+      "$value": "{size.sidebar-collapsed}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.card}"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.6}",
+      "$description": "Espacio entre marca, secciones y pie."
+    },
+    "brand": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.control}"
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.title}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "section": {
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.1}",
+        "$description": "Espacio entre ítems."
+      },
+      "label": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.caption}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text-muted}"
+        },
+        "padding-x": {
+          "$type": "dimension",
+          "$value": "{space.4}"
+        },
+        "padding-bottom": {
+          "$type": "dimension",
+          "$value": "{space.2}"
+        }
+      }
+    },
+    "item": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.control}"
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{space.4}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.3}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.control}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-hover}"
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{size.icon}"
+      },
+      "icon-stroke-width": {
+        "$type": "number",
+        "$value": "{icon.stroke-width}"
+      },
+      "count": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.micro}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text-muted}"
+        }
+      },
+      "active": {
+        "background": {
+          "$type": "color",
+          "$value": "{color.surface-raised}",
+          "$description": "Ítem de la página actual. Nunca accent."
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text}"
+        },
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.label-strong}"
+        }
+      }
+    },
+    "transition-duration": {
+      "$type": "duration",
+      "$value": "{duration.base}"
+    },
+    "transition-easing": {
+      "$type": "cubicBezier",
+      "$value": "{easing.standard}"
+    }
+  }
+}

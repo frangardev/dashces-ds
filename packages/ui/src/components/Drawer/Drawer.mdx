@@ -43,13 +43,14 @@ Panel lateral modal para ver o editar un registro sin salir de la vista: detalle
 | --- | --- | --- |
 | `detalle` | Sin pie. | Consultar un registro. |
 | `formulario` | Con pie de acciones. | Crear o editar. |
+| `side="start"` | Sale desde la izquierda. | Navegación en pantallas angostas (lo usa AppShell). Para detalle y formularios, el lado por defecto (derecha). |
 
 ## Estados
 
 | Estado | Cómo se ve |
 | --- | --- |
 | cerrado | No se ve ni ocupa espacio. |
-| abierto | Entra desde la derecha (duración `slow`, curva `emphasized`; sin animación con movimiento reducido). |
+| abierto | Entra desde su lado, derecha por defecto (duración `slow`, curva `emphasized`; sin animación con movimiento reducido). |
 | contenido largo | Solo el cuerpo se desplaza; encabezado y pie quedan fijos. |
 
 ## Comportamiento
@@ -116,6 +117,7 @@ Panel lateral modal para ver o editar un registro sin salir de la vista: detalle
 | `compuestos-drawer--with-form` | Formulario con pie y foco atrapado. |
 | `compuestos-drawer--close-button` | Cerrar con el botón. |
 | `compuestos-drawer--open-by-default` | Abierto, con título largo. |
+| `compuestos-drawer--from-start` | Desde la izquierda. |
 
 ## Relacionados
 
@@ -124,6 +126,7 @@ Panel lateral modal para ver o editar un registro sin salir de la vista: detalle
 - `Timeline`
 - `Button`
 - `IconButton`
+- `AppShell`
 
 ## Todas las stories
 

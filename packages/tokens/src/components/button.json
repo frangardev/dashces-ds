@@ -29,7 +29,7 @@
     },
     "radius": {
       "$type": "dimension",
-      "$value": "{radius.pill}"
+      "$value": "{radius.control}"
     },
     "typography": {
       "$type": "typography",
@@ -68,7 +68,8 @@
         "$value": "{color.surface-hover}"
       },
       "text": {
-        "$value": "{color.text-muted}"
+        "$value": "{color.text}",
+        "$description": "Enlaces de acción de bajo peso (\"Ver todas\"): mismo color que el texto; se distinguen por posición, peso e ícono."
       },
       "text-hover": {
         "$value": "{color.text}"

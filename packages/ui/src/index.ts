@@ -26,4 +26,7 @@ export * from './components/EmptyState';
 export * from './components/TextureDefs';
 export * from './components/FunnelChart';
 export * from './components/PieChart';
+export * from './components/AppShell';
+export * from './components/Sidebar';
+export * from './components/PageHeader';
 export type { ComponentMeta } from './meta/types';

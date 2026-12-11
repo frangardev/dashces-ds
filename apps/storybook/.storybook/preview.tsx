@@ -4,6 +4,11 @@ import '@fontsource/inter-tight/400.css';
 import '@fontsource/inter-tight/500.css';
 import '@fontsource/inter-tight/600.css';
 import '@fontsource/inter-tight/700.css';
+// Fuente del tema dashces-light. Cada tema nuevo carga aquí la suya.
+import '@fontsource/ibm-plex-sans/400.css';
+import '@fontsource/ibm-plex-sans/500.css';
+import '@fontsource/ibm-plex-sans/600.css';
+import '@fontsource/ibm-plex-sans/700.css';
 import '../src/styles.css';
 
 // En las pruebas, cada proyecto de Vitest fija un tema (ver vitest.config.ts).
@@ -39,7 +44,7 @@ const preview: Preview = {
     a11y: { test: 'error' },
     controls: { expanded: true },
     backgrounds: { disable: true },
-    options: { storySort: { order: ['Introducción', 'Fundamentos', 'Base', 'Compuestos', 'Gráficas', 'Estructura', 'Patrones'] } },
+    options: { storySort: { order: ['Introducción', 'Fundamentos', 'Temas', 'Base', 'Compuestos', 'Gráficas', 'Estructura', 'Patrones'] } },
   },
 };
 

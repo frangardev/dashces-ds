@@ -129,7 +129,7 @@ export function RecordTable<T>({
   const rowBorder = 'border-b-(length:--ds-record-table-border-width) border-solid border-record-table-border';
 
   return (
-    <div role="region" aria-label={caption} tabIndex={0} className={cx('w-full overflow-x-auto', focusRing, className)}>
+    <div role="region" aria-label={caption} tabIndex={0} className={cx('relative w-full overflow-x-auto', focusRing, className)}>
       <table className="w-max min-w-full border-collapse text-record-table-cell-typography text-record-table-cell-text">
         <caption className="sr-only">{caption}</caption>
         <thead>
@@ -161,11 +161,9 @@ export function RecordTable<T>({
         <tbody>
           {rows.length === 0 ? (
             <tr>
-              <td
-                colSpan={columnCount}
-                className="px-record-table-cell-padding-x py-record-table-empty-padding-y text-center text-text-muted"
-              >
-                {empty}
+              <td colSpan={columnCount} className="p-0 text-text-muted">
+                {/* Pegado al inicio visible: centrado sobre una tabla más ancha que la pantalla quedaría fuera de vista. */}
+                <div className="sticky start-0 w-fit px-record-table-edge-padding-start py-record-table-empty-padding-y">{empty}</div>
               </td>
             </tr>
           ) : (

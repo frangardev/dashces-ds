@@ -25,7 +25,7 @@
     },
     "radius": {
       "$type": "dimension",
-      "$value": "{radius.pill}"
+      "$value": "{radius.control}"
     },
     "primary": {
       "background": {

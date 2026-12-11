@@ -26,6 +26,13 @@ export interface DrawerProps {
    * @default true
    */
   closeOnScrimClick?: boolean;
+  /**
+   * Borde de la pantalla desde el que sale el panel.
+   * - `end`: derecha (en escritura de izquierda a derecha); detalle de un registro, formularios.
+   * - `start`: izquierda; navegación en pantallas angostas (AppShell).
+   * @default 'end'
+   */
+  side?: 'start' | 'end';
   /** Clases del panel. */
   className?: string;
 }
@@ -49,6 +56,7 @@ export function Drawer({
   footer,
   closeLabel = 'Cerrar',
   closeOnScrimClick = true,
+  side = 'end',
   className,
 }: DrawerProps) {
   const ref = useRef<HTMLDialogElement>(null);
@@ -75,6 +83,7 @@ export function Drawer({
   return (
     <dialog
       ref={ref}
+      data-side={side}
       aria-labelledby={titleId}
       aria-describedby={description !== undefined ? descriptionId : undefined}
       onCancel={onCancel}
@@ -91,10 +100,11 @@ export function Drawer({
         }
       }}
       className={cx(
-        'fixed inset-drawer-offset my-0 mr-0 ml-auto h-auto max-h-none w-auto max-w-(--ds-drawer-width) overflow-hidden p-0',
+        'fixed inset-drawer-offset my-0 h-auto max-h-none w-auto max-w-(--ds-drawer-width) overflow-hidden p-0',
+        side === 'end' ? 'mr-0 ml-auto starting:open:translate-x-full' : 'mr-auto ml-0 starting:open:-translate-x-full',
         'rounded-drawer-radius border-0 bg-drawer-background text-text shadow-drawer-shadow',
         'backdrop:bg-drawer-scrim',
-        'transition-transform duration-(--ds-drawer-transition-duration) ease-drawer-transition-easing starting:open:translate-x-full motion-reduce:transition-none',
+        'transition-transform duration-(--ds-drawer-transition-duration) ease-drawer-transition-easing motion-reduce:transition-none',
         className,
       )}
     >

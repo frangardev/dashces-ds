@@ -100,8 +100,9 @@ describe('RecordTable', () => {
 
   it('vacía: mensaje que ocupa todas las columnas y casilla deshabilitada', () => {
     render(<RecordTable {...base} rows={[]} selectable rowAction={{ icon: ArrowUpRight, label: () => 'Abrir', onAction: vi.fn() }} />);
-    const cell = screen.getByText('No hay registros que mostrar.');
+    const cell = screen.getByRole('cell', { name: 'No hay registros que mostrar.' });
     expect(cell).toHaveAttribute('colspan', '5');
+    expect(screen.getByText('No hay registros que mostrar.').className).toContain('sticky');
     const all = screen.getByRole('checkbox', { name: 'Seleccionar todas' });
     expect(all).toBeDisabled();
     expect(all).not.toBeChecked();

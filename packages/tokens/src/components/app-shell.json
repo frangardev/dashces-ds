@@ -1,0 +1,93 @@
+{
+  "app-shell": {
+    "$description": "Estructura de la página: barra lateral, barra superior en móvil y contenido.",
+    "background": {
+      "$type": "color",
+      "$value": "{color.canvas}"
+    },
+    "sidebar-inset": {
+      "$type": "dimension",
+      "$value": "{space.2}",
+      "$description": "Margen alrededor de la barra lateral fija."
+    },
+    "content-max-width": {
+      "$type": "dimension",
+      "$value": "{size.content}"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "Margen lateral del contenido en pantallas angostas."
+    },
+    "padding-x-wide": {
+      "$type": "dimension",
+      "$value": "{space.8}",
+      "$description": "Margen lateral del contenido desde md."
+    },
+    "padding-top": {
+      "$type": "dimension",
+      "$value": "{space.6}"
+    },
+    "padding-bottom": {
+      "$type": "dimension",
+      "$value": "{space.12}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "Espacio entre bloques del contenido (encabezado, filas de tarjetas)."
+    },
+    "topbar": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.control}"
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.body-strong}"
+      }
+    },
+    "skip-link": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-inverse}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-inverse}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.control}"
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{space.control-padding-x}"
+      },
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.control}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-strong}"
+      },
+      "offset": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      }
+    }
+  }
+}

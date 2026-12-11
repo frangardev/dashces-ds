@@ -123,3 +123,16 @@ export const OpenByDefault: Story = {
     ),
   },
 };
+
+export const FromStart: Story = {
+  args: {
+    open: true,
+    side: 'start',
+    title: 'Menú',
+    description: undefined,
+    children: <p className="text-label text-text-muted">Navegación de pantallas angostas (AppShell).</p>,
+  },
+  play: async ({ canvas }) => {
+    await expect(await canvas.findByRole('dialog', { name: 'Menú' })).toHaveAttribute('data-side', 'start');
+  },
+};

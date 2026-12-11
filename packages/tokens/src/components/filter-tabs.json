@@ -20,7 +20,7 @@
       },
       "radius": {
         "$type": "dimension",
-        "$value": "{radius.pill}"
+        "$value": "{radius.control}"
       },
       "border-width": {
         "$type": "dimension",

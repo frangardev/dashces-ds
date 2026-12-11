@@ -19,7 +19,7 @@
     },
     "radius": {
       "$type": "dimension",
-      "$value": "{radius.pill}"
+      "$value": "{radius.control}"
     },
     "radius-multiline": {
       "$type": "dimension",

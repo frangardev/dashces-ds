@@ -266,28 +266,30 @@ export function FunnelChart({
           </div>
         </div>
       </div>
-      <table className="sr-only">
-        <caption>{label}</caption>
-        <thead>
-          <tr>
-            <th scope="col">{tableHeaders.stage}</th>
-            <th scope="col">{tableHeaders.value}</th>
-            <th scope="col">{tableHeaders.rate}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {steps.map((s, i) => (
-            <tr key={i}>
-              <th scope="row">{s.label}</th>
-              <td>{formatNumber(s.value)}</td>
-              <td>
-                {formatPercent(s.rate)}
-                {i === key && ` (${highlightLabel ?? (highlight === 'largest-drop' ? 'mayor caída' : 'destacada')})`}
-              </td>
+      <div className="sr-only">
+        <table>
+          <caption>{label}</caption>
+          <thead>
+            <tr>
+              <th scope="col">{tableHeaders.stage}</th>
+              <th scope="col">{tableHeaders.value}</th>
+              <th scope="col">{tableHeaders.rate}</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {steps.map((s, i) => (
+              <tr key={i}>
+                <th scope="row">{s.label}</th>
+                <td>{formatNumber(s.value)}</td>
+                <td>
+                  {formatPercent(s.rate)}
+                  {i === key && ` (${highlightLabel ?? (highlight === 'largest-drop' ? 'mayor caída' : 'destacada')})`}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

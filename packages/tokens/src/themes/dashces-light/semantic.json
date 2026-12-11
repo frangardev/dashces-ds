@@ -1,0 +1,717 @@
+{
+  "color": {
+    "$type": "color",
+    "canvas": {
+      "$value": "{primitive.color.stone.150}",
+      "$description": "Fondo de la página."
+    },
+    "surface": {
+      "$value": "{primitive.color.stone.0}",
+      "$description": "Tarjetas y widgets."
+    },
+    "surface-raised": {
+      "$value": "{primitive.color.stone.150}",
+      "$description": "Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo."
+    },
+    "surface-sunken": {
+      "$value": "{primitive.color.stone.100}",
+      "$description": "Círculos de íconos, campos de búsqueda, chips."
+    },
+    "surface-hover": {
+      "$value": "{primitive.color.stone.50}",
+      "$description": "Fila o elemento bajo el cursor."
+    },
+    "surface-inverse": {
+      "$value": "{primitive.color.stone.950}",
+      "$description": "Botón primario, pills de valor, check completado."
+    },
+    "border": {
+      "$value": "{primitive.color.stone.200}",
+      "$description": "Divisores dentro de tarjetas."
+    },
+    "border-strong": {
+      "$value": "{primitive.color.stone.500}",
+      "$description": "Bordes de controles: checks, inputs."
+    },
+    "text": {
+      "$value": "{primitive.color.stone.950}",
+      "$description": "Texto principal."
+    },
+    "text-muted": {
+      "$value": "{primitive.color.stone.900}",
+      "$description": "Texto secundario, metadatos, etiquetas."
+    },
+    "text-faint": {
+      "$value": "{primitive.color.stone.850}",
+      "$description": "Texto deshabilitado, completado o sin dato."
+    },
+    "text-inverse": {
+      "$value": "{primitive.color.stone.0}",
+      "$description": "Texto sobre surface-inverse o sobre accent."
+    },
+    "accent": {
+      "$value": "{primitive.color.cobalt.500}",
+      "$description": "Azul cobalto. Mismas reglas que en todo tema: solo para lo más importante y puntual de una vista, máximo un uso por widget."
+    },
+    "danger": {
+      "$value": "{primitive.color.red.600}",
+      "$description": "Rojo. SOLO para estados vencidos o negativos."
+    },
+    "surface-inverse-hover": {
+      "$value": "{primitive.color.stone.800}",
+      "$description": "Hover de elementos sobre surface-inverse (botón primario)."
+    },
+    "transparent": {
+      "$value": "{primitive.color.transparent}",
+      "$description": "Sin relleno (botón ghost)."
+    },
+    "focus-ring": {
+      "$value": "{primitive.color.stone.950}",
+      "$description": "Anillo de foco visible. Nunca accent."
+    },
+    "shadow": {
+      "$value": "{primitive.color.black.a15}",
+      "$description": "Color de sombra de capas flotantes."
+    },
+    "chart-1-ink": {
+      "$value": "{primitive.color.stone.500}",
+      "$description": "Trazo de la textura 1."
+    },
+    "chart-1-base": {
+      "$value": "{primitive.color.stone.250}",
+      "$description": "Fondo de la textura 1."
+    },
+    "chart-2-ink": {
+      "$value": "{primitive.color.stone.550}",
+      "$description": "Trazo de la textura 2."
+    },
+    "chart-2-base": {
+      "$value": "{primitive.color.stone.320}",
+      "$description": "Fondo de la textura 2."
+    },
+    "chart-3-ink": {
+      "$value": "{primitive.color.stone.600}",
+      "$description": "Trazo de la textura 3."
+    },
+    "chart-3-base": {
+      "$value": "{primitive.color.stone.340}",
+      "$description": "Fondo de la textura 3."
+    },
+    "chart-4-ink": {
+      "$value": "{primitive.color.stone.650}",
+      "$description": "Trazo de la textura 4."
+    },
+    "chart-4-base": {
+      "$value": "{primitive.color.stone.360}",
+      "$description": "Fondo de la textura 4."
+    },
+    "chart-5-ink": {
+      "$value": "{primitive.color.stone.700}",
+      "$description": "Trazo de la textura 5."
+    },
+    "chart-5-base": {
+      "$value": "{primitive.color.stone.380}",
+      "$description": "Fondo de la textura 5."
+    },
+    "chart-6-ink": {
+      "$value": "{primitive.color.stone.750}",
+      "$description": "Trazo de la textura 6."
+    },
+    "chart-6-base": {
+      "$value": "{primitive.color.stone.400}",
+      "$description": "Fondo de la textura 6."
+    },
+    "chart-7-ink": {
+      "$value": "{primitive.color.stone.800}",
+      "$description": "Trazo de la textura 7."
+    },
+    "chart-7-base": {
+      "$value": "{primitive.color.stone.420}",
+      "$description": "Fondo de la textura 7."
+    },
+    "ring": {
+      "$value": "{primitive.color.stone.300}",
+      "$description": "Halo alrededor de marcadores destacados (estado cliente)."
+    },
+    "accent-border": {
+      "$value": "{primitive.color.cobalt.500-a40}",
+      "$description": "Borde de elementos accent (SignalBadge). Mismas reglas que accent."
+    },
+    "scrim": {
+      "$value": "{primitive.color.black.a40}",
+      "$description": "Velo detrás de capas modales (Drawer)."
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "base": {
+        "$value": "{primitive.font.family.plex}",
+        "$description": "Familia de toda la interfaz."
+      }
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.3xl}",
+        "fontWeight": "{primitive.font.weight.bold}",
+        "lineHeight": 1.09,
+        "letterSpacing": {
+          "value": -1.32,
+          "unit": "px"
+        }
+      },
+      "$description": "Número protagonista de un KPI."
+    },
+    "headline": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.2xl}",
+        "fontWeight": "{primitive.font.weight.bold}",
+        "lineHeight": 1.125,
+        "letterSpacing": {
+          "value": -0.96,
+          "unit": "px"
+        }
+      },
+      "$description": "Frase principal de un hero: 'Hoy tienes 4 pendientes.'"
+    },
+    "title": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.lg}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.2,
+        "letterSpacing": {
+          "value": -0.4,
+          "unit": "px"
+        }
+      },
+      "$description": "Título de tarjeta o de página secundaria."
+    },
+    "body": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.base}",
+        "fontWeight": "{primitive.font.weight.medium}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Título de fila, texto principal de listas."
+    },
+    "label": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.sm}",
+        "fontWeight": "{primitive.font.weight.medium}",
+        "lineHeight": 1.286,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Etiquetas de tarjeta, botones, celdas de tabla."
+    },
+    "label-strong": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.sm}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.286,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Botones y elementos activos: label en semibold."
+    },
+    "label-sm": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.xs}",
+        "fontWeight": "{primitive.font.weight.medium}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Controles compactos: segmentos, pestañas de filtro."
+    },
+    "label-sm-strong": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.xs}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Segmento activo."
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.xs}",
+        "fontWeight": "{primitive.font.weight.regular}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Metadatos bajo un título, fechas, conteos."
+    },
+    "micro": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.2xs}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Texto dentro de pills y badges."
+    },
+    "body-strong": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.base}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Título de fila de tarea, nombre de oportunidad: body en semibold."
+    }
+  },
+  "space": {
+    "0": {
+      "$value": "{primitive.space.0}"
+    },
+    "1": {
+      "$value": "{primitive.space.1}"
+    },
+    "2": {
+      "$value": "{primitive.space.2}"
+    },
+    "3": {
+      "$value": "{primitive.space.3}"
+    },
+    "4": {
+      "$value": "{primitive.space.4}"
+    },
+    "5": {
+      "$value": "{primitive.space.5}"
+    },
+    "6": {
+      "$value": "{primitive.space.6}"
+    },
+    "8": {
+      "$value": "{primitive.space.8}"
+    },
+    "10": {
+      "$value": "{primitive.space.10}"
+    },
+    "12": {
+      "$value": "{primitive.space.12}"
+    },
+    "1-5": {
+      "$value": "{primitive.space.1-5}"
+    },
+    "2-5": {
+      "$value": "{primitive.space.2-5}"
+    },
+    "3-5": {
+      "$value": "{primitive.space.3-5}"
+    },
+    "$type": "dimension",
+    "4-5": {
+      "$value": "{primitive.space.4-5}"
+    },
+    "card-padding": {
+      "$value": "{primitive.space.2}",
+      "$description": "Padding interno de tarjetas."
+    },
+    "control-padding-x": {
+      "$value": "{primitive.space.4-5}",
+      "$description": "Padding horizontal de controles de 44."
+    },
+    "control-padding-x-sm": {
+      "$value": "{primitive.space.4}",
+      "$description": "Padding horizontal de controles pequeños."
+    },
+    "panel-padding": {
+      "$value": "{primitive.space.5-5}",
+      "$description": "Padding interno de bloques destacados (HeroPanel)."
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "none": {
+      "$value": "{primitive.radius.none}"
+    },
+    "checkbox": {
+      "$value": "{primitive.radius.xs}",
+      "$description": "Checkbox cuadrado."
+    },
+    "row": {
+      "$value": "{primitive.radius.8}",
+      "$description": "Filas con hover."
+    },
+    "panel": {
+      "$value": "{primitive.radius.8}",
+      "$description": "Bloque destacado dentro de una tarjeta."
+    },
+    "card": {
+      "$value": "{primitive.radius.12}",
+      "$description": "Tarjetas y widgets."
+    },
+    "pill": {
+      "$value": "{primitive.radius.full}",
+      "$description": "Pills, botones, avatares, íconos circulares."
+    },
+    "swatch": {
+      "$value": "{primitive.radius.2}",
+      "$description": "Muestra de textura o color en leyendas."
+    },
+    "control": {
+      "$value": "{primitive.radius.8}",
+      "$description": "Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos."
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "control": {
+      "$value": "{primitive.size.44}",
+      "$description": "Altura de inputs y botones; objetivo táctil mínimo."
+    },
+    "control-sm": {
+      "$value": "{primitive.size.36}",
+      "$description": "Segmentos, tabs, botones de ícono."
+    },
+    "icon-circle": {
+      "$value": "{primitive.size.38}",
+      "$description": "Círculo de ícono en filas de tareas."
+    },
+    "check": {
+      "$value": "{primitive.size.22}",
+      "$description": "Check circular de tarea."
+    },
+    "widget": {
+      "$value": "{primitive.size.480}",
+      "$description": "Ancho base de un widget de una columna."
+    },
+    "icon": {
+      "$value": "{primitive.size.16}",
+      "$description": "Ícono dentro de controles."
+    },
+    "icon-sm": {
+      "$value": "{primitive.size.14}",
+      "$description": "Ícono pequeño (metadatos, controles sm)."
+    },
+    "checkbox": {
+      "$value": "{primitive.size.20}",
+      "$description": "Checkbox cuadrado de tablas."
+    },
+    "avatar": {
+      "$value": "{primitive.size.34}",
+      "$description": "Avatar de iniciales."
+    },
+    "dot": {
+      "$value": "{primitive.size.8}",
+      "$description": "Punto de estado."
+    },
+    "dot-sm": {
+      "$value": "{primitive.size.6}",
+      "$description": "Punto dentro de badges."
+    },
+    "badge": {
+      "$value": "{primitive.size.26}",
+      "$description": "Alto de badges."
+    },
+    "track": {
+      "$value": "{primitive.size.6}",
+      "$description": "Grosor de barras de progreso."
+    },
+    "column": {
+      "$value": "{primitive.size.288}",
+      "$description": "Ancho de columna de tablero (Kanban)."
+    },
+    "chip": {
+      "$value": "{primitive.size.24}",
+      "$description": "Alto de pills pequeñas de dato (conversión del embudo)."
+    },
+    "pie": {
+      "$value": "{primitive.size.200}",
+      "$description": "Diámetro máximo de una gráfica de pastel."
+    },
+    "chart-height": {
+      "$value": "{primitive.size.300}",
+      "$description": "Alto de gráficas de área amplia (embudo)."
+    },
+    "chart-min-width": {
+      "$value": "{primitive.size.680}",
+      "$description": "Ancho mínimo de gráficas con muchas etapas; por debajo hacen scroll horizontal."
+    },
+    "sidebar": {
+      "$value": "{primitive.size.248}",
+      "$description": "Ancho de la barra lateral de navegación."
+    },
+    "sidebar-collapsed": {
+      "$value": "{primitive.size.72}",
+      "$description": "Ancho de la barra lateral colapsada (solo íconos)."
+    },
+    "content": {
+      "$value": "{primitive.size.1240}",
+      "$description": "Ancho máximo del contenido de una página."
+    }
+  },
+  "border": {
+    "width": {
+      "$type": "dimension",
+      "default": {
+        "$value": "{primitive.border.1}",
+        "$description": "Bordes y divisores."
+      },
+      "focus": {
+        "$value": "{primitive.border.2}",
+        "$description": "Grosor del anillo de foco."
+      },
+      "control": {
+        "$value": "{primitive.border.1-5}",
+        "$description": "Contorno de checks y marcadores."
+      },
+      "halo": {
+        "$value": "{primitive.border.3}",
+        "$description": "Halo alrededor de marcadores destacados."
+      }
+    },
+    "focus-offset": {
+      "$type": "dimension",
+      "$value": "{primitive.border.2}",
+      "$description": "Separación del anillo de foco."
+    }
+  },
+  "opacity": {
+    "$type": "number",
+    "track": {
+      "$value": "{primitive.opacity.0-1}",
+      "$description": "Pista de barras de progreso sobre fondo oscuro."
+    },
+    "disabled": {
+      "$value": "{primitive.opacity.0-4}",
+      "$description": "Controles deshabilitados."
+    }
+  },
+  "duration": {
+    "$type": "duration",
+    "fast": {
+      "$value": "{primitive.duration.120}",
+      "$description": "Hover, foco, cambios de color."
+    },
+    "base": {
+      "$value": "{primitive.duration.200}",
+      "$description": "Aparición de elementos pequeños."
+    },
+    "slow": {
+      "$value": "{primitive.duration.320}",
+      "$description": "Drawers y paneles."
+    },
+    "spin": {
+      "$value": "{primitive.duration.1000}",
+      "$description": "Una vuelta del indicador de carga."
+    }
+  },
+  "easing": {
+    "$type": "cubicBezier",
+    "standard": {
+      "$value": "{primitive.easing.standard}"
+    },
+    "emphasized": {
+      "$value": "{primitive.easing.emphasized}"
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "card": {
+      "$value": {
+        "color": "{color.transparent}",
+        "offsetX": "{primitive.space.0}",
+        "offsetY": "{primitive.space.0}",
+        "blur": "{primitive.space.0}",
+        "spread": "{primitive.space.0}"
+      },
+      "$description": "Tarjetas: sin sombra en este tema."
+    },
+    "overlay": {
+      "$value": {
+        "color": "{color.shadow}",
+        "offsetX": "{primitive.space.0}",
+        "offsetY": "{primitive.space.4}",
+        "blur": "{primitive.space.12}",
+        "spread": "{primitive.space.0}"
+      },
+      "$description": "Drawer, Toast y menús."
+    }
+  },
+  "icon": {
+    "stroke-width": {
+      "$type": "number",
+      "$value": "{primitive.stroke.1-5}",
+      "$description": "Grosor de trazo de los íconos (lucide)."
+    }
+  },
+  "texture": {
+    "1": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.6,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 45,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "2": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 5,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.4,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "3": {
+      "kind": {
+        "$value": "dots",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "dot-radius": {
+        "$type": "number",
+        "$value": 1.35,
+        "$description": "Radio de cada punto, en unidades del SVG."
+      }
+    },
+    "4": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 5,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.3,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 90,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "5": {
+      "kind": {
+        "$value": "crosshatch",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.2,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 45,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "6": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 7,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.3,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": -45,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "7": {
+      "kind": {
+        "$value": "dots",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "dot-radius": {
+        "$type": "number",
+        "$value": 0.9,
+        "$description": "Radio de cada punto, en unidades del SVG."
+      }
+    },
+    "$description": "Geometría de las texturas de gráficas, en unidades del SVG. Un tema puede cambiar forma, separación, grosor y ángulo."
+  }
+}

@@ -123,3 +123,34 @@
 - `apps/storybook/.tsbuild/` y `packages/tokens/.tsbuild/` seguían versionados: se sacan del índice.
 
 **Pruebas:** `npm test` → 401 en verde (59 archivos), sin violaciones de a11y. Cobertura `packages/ui`: 99.42 % sentencias, 98.75 % ramas, 99.51 % funciones, 99.82 % líneas. Lint, typecheck, docs:check y build en verde.
+
+## Paso 5: estructura, patrones y prueba de rebranding — inicio (2026-12-11 15:27)
+- Componentes: AppShell, Sidebar, PageHeader. Patrones en Storybook. Segundo tema solo con tokens.
+- Decisiones del usuario: tema `dashces-light` claro cálido (canvas #F2F1EE, surface #FFFFFF, texto #161616), IBM Plex Sans, accent cobalto #2F5BEA, danger rojo #C8372D, radios menores (tarjeta 12, panel y fila 8, casilla 3), texturas grises sobre bases claras; nuevo semántico `radius.control`; `button.ghost.text` pasa a `color.text`; Sidebar fija y colapsable (248 / 72) con menú en Drawer en pantallas angostas.
+
+## Paso 5: estructura, patrones y prueba de rebranding — fin (2026-12-11 16:32)
+
+**Hecho**
+- Tokens: primitivos `stone`, `cobalt`, `red.600`, `black.a15/a40`, `size` 72/248/1240, `radius` 2/8/12, `font.family.plex`. Semánticos nuevos `radius.control`, `size.sidebar`, `size.sidebar-collapsed`, `size.content` (en ambos temas). Tokens de componente `app-shell`, `sidebar`, `page-header`.
+- Tema `dashces-light` (`themes/dashces-light/semantic.json`): solo cambia valores semánticos. Ningún componente se tocó para él.
+- 3 carpetas con sus 6 archivos, exportadas desde `@dashces/ui`: AppShell (enlace "Saltar al contenido", barra lateral fija desde md, barra superior + menú en Drawer debajo), Sidebar (secciones, conteos, `aria-current`, colapsable controlada o no, `linkAs` para el Link del router), PageHeader (h1, descripción, acciones).
+- Drawer: prop `side` (`'end'` por defecto, `'start'` para el menú).
+- Storybook: sección "Patrones" (widget de próximos pasos, tarjeta con embudo, tabla con filtros, tablero de métricas completo dentro de AppShell), "Temas / Comparación" (las mismas tarjetas lado a lado en cada tema, con `data-theme` en un contenedor) y "Temas / Cómo crear un tema". Carga IBM Plex Sans.
+
+**Decisiones**
+- Sidebar sobre `color.surface`, no `surface-raised`: en `dashces-dark` `surface-raised` = `canvas`, y el ítem activo (`surface-raised`) no se distinguiría del panel.
+- Botones, campos, SegmentedControl y FilterTabs usan `radius.control` (en dark sigue siendo totalmente redondo; en light 8). Avatares, puntos y badges siguen en `radius.pill`.
+- En el menú (Drawer) la Sidebar no lleva panel propio, marca ni botón de colapsar; cerrarlo al navegar va por un contexto interno (`SidebarPlacementProvider`), sin props extra para la app.
+- El enlace de salto mueve el foco a `main` sin cambiar la URL (no rompe routers con hash).
+- Los patrones solo usan componentes del sistema y clases de tokens; si algo no se puede armar así, falta un componente o un token.
+
+**Problemas (vistos en capturas a 414 px y corregidos en los componentes)**
+- La página se desbordaba a lo ancho: el texto `sr-only` del encabezado de RecordTable es `absolute` y su contenedor posicionado quedaba fuera de la región con scroll. La región ahora es `relative`.
+- Las tablas `sr-only` de FunnelChart y PieChart: `overflow: hidden` no recorta un `<table>`, que mantenía su ancho natural. Van dentro de un `div.sr-only`.
+- Las acciones de CardHeader (`shrink-0`) no podían bajar de línea; ahora `max-w-full`.
+- El estado vacío de RecordTable se centraba sobre toda la tabla y quedaba fuera de vista con scroll horizontal: ahora queda pegado al inicio visible (`sticky`).
+- Nombre accesible de los ítems con conteo ("Empresas1,240"): el espacio quedaba dentro del `span` y se recortaba.
+- Tabla y tarjeta "Empresas" eran dos regiones con el mismo nombre (axe `landmark-unique`): la tabla se llama "Lista de empresas". En "Temas / Comparación" la repetición es intencional y se desactiva esa regla solo ahí.
+- El Storybook del puerto 6006 (no iniciado por mí) servía un `@dashces/tokens` anterior en caché y solo veía un tema; las capturas finales se hicieron con uno propio en el 6007, ya detenido.
+
+**Pruebas:** `npm test` → 608 en verde (101 archivos; las stories corren en `dashces-dark` y `dashces-light`), sin violaciones de a11y. Cobertura `packages/ui`: 99.45 % sentencias, 98.88 % ramas, 99.54 % funciones, 99.83 % líneas. Lint, typecheck, prettier, docs:check y build en verde.

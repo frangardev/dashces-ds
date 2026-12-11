@@ -144,25 +144,27 @@ export function PieChart({
         )}
       </div>
       {dataTable && (
-        <table className="sr-only">
-          <caption>{label}</caption>
-          <thead>
-            <tr>
-              <th scope="col">{tableHeaders.category}</th>
-              <th scope="col">{tableHeaders.value}</th>
-              <th scope="col">{tableHeaders.share}</th>
-            </tr>
-          </thead>
-          <tbody>
-            {data.map((s, i) => (
-              <tr key={i}>
-                <th scope="row">{s.label}</th>
-                <td>{formatNumber(s.value)}</td>
-                <td>{formatPercent(total > 0 ? Math.max(0, s.value) / total : null)}</td>
+        <div className="sr-only">
+          <table>
+            <caption>{label}</caption>
+            <thead>
+              <tr>
+                <th scope="col">{tableHeaders.category}</th>
+                <th scope="col">{tableHeaders.value}</th>
+                <th scope="col">{tableHeaders.share}</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {data.map((s, i) => (
+                <tr key={i}>
+                  <th scope="row">{s.label}</th>
+                  <td>{formatNumber(s.value)}</td>
+                  <td>{formatPercent(total > 0 ? Math.max(0, s.value) / total : null)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       )}
       {legend}
     </div>

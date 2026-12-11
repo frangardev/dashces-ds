@@ -386,6 +386,10 @@
     "swatch": {
       "$value": "{primitive.radius.xs}",
       "$description": "Muestra de textura o color en leyendas."
+    },
+    "control": {
+      "$value": "{primitive.radius.full}",
+      "$description": "Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos."
     }
   },
   "size": {
@@ -461,6 +465,18 @@
     "chart-min-width": {
       "$value": "{primitive.size.680}",
       "$description": "Ancho mínimo de gráficas con muchas etapas; por debajo hacen scroll horizontal."
+    },
+    "sidebar": {
+      "$value": "{primitive.size.248}",
+      "$description": "Ancho de la barra lateral de navegación."
+    },
+    "sidebar-collapsed": {
+      "$value": "{primitive.size.72}",
+      "$description": "Ancho de la barra lateral colapsada (solo íconos)."
+    },
+    "content": {
+      "$value": "{primitive.size.1240}",
+      "$description": "Ancho máximo del contenido de una página."
     }
   },
   "border": {

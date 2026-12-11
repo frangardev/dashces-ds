@@ -15,7 +15,7 @@
     },
     "radius": {
       "$type": "dimension",
-      "$value": "{radius.pill}"
+      "$value": "{radius.control}"
     },
     "item": {
       "height": {

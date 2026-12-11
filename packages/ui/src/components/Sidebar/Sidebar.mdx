@@ -1,0 +1,137 @@
+{/* GENERADO por scripts/generate-docs.mjs desde Sidebar.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './Sidebar.stories';
+
+<Meta of={ComponentStories} />
+
+# Sidebar
+
+**Categoría:** estructura · **Estado:** beta
+
+Barra lateral de navegación principal: marca, grupos de destinos con ícono y conteo, pie con el usuario; se colapsa a solo íconos.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Navegación principal de la app: Inicio, Tareas, Métricas, Empresas, Oportunidades, Ajustes.
+- Dentro de `AppShell` (prop `sidebar`), que la fija a la izquierda y la lleva a un menú en pantallas angostas.
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Cambiar entre vistas de una misma tarjeta (Este mes / 3 meses). | SegmentedControl |
+| Filtrar una lista por estado. | FilterTabs |
+| Mostrar el detalle de un registro a un lado. | Drawer |
+| Más de ~10 destinos o niveles anidados. | Agrupa en secciones; la barra no tiene submenús |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Marca | Logo (siempre visible) y nombre (se oculta al colapsar), estilo `title`. |
+| Sección | Título opcional en `caption` gris y su lista de destinos. |
+| Ítem | Ícono de 16 + nombre + conteo opcional, alto de control (44). Activo: fondo `surface-raised` y texto en seminegrita. |
+| Pie | Usuario actual (Avatar + nombre) y el botón de colapsar. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `expandida` | Ancho `size.sidebar` (248), con nombres. | Por defecto. |
+| `colapsada` | Ancho `size.sidebar-collapsed` (72), solo íconos; el nombre se ve al pasar el mouse. | Vistas densas (tablas anchas, kanban) donde el espacio horizontal importa. |
+| `con enlaces` | Ítems con `href` y `linkAs` (Link de Next.js). | Apps con rutas. |
+| `en menú` | Dentro de AppShell en pantallas angostas: sin fondo propio ni botón de colapsar. | Automático. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| default | Ítems en `text-muted`. |
+| hover | Fondo `surface-hover` y texto `text`. |
+| focus | Anillo de foco visible alrededor del ítem. |
+| actual | `aria-current="page"`, fondo `surface-raised`, texto `text` en seminegrita. Nunca accent. |
+| colapsada | Nombres, títulos y conteos quedan solo para lector de pantalla. |
+
+## Comportamiento
+
+### Mouse
+
+- Clic en un ítem: llama a `onNavigate(item)` y, si tiene `href`, navega.
+- El botón del pie colapsa o expande.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| Tab / Shift+Tab | Recorre los destinos y el botón de colapsar. |
+| Enter | Elige el destino (enlace o botón). |
+| Espacio | Elige el destino cuando es botón; colapsa o expande. |
+
+## Contenido
+
+- Nombres de una o dos palabras, en mayúscula inicial: "Empresas", "Oportunidades", no "Listado de empresas".
+- Conteos solo si piden acción (tareas pendientes, leads nuevos); con separador de miles: "1,240".
+- Títulos de sección cortos: "Ventas", "Cuenta".
+
+## Accesibilidad
+
+- Rol: `complementary` (aside) con `navigation` dentro.
+- Nombre accesible: Navegación: `label` ("Principal"). Cada ítem: su nombre y conteo ("Empresas 40").
+- Teclado: Orden natural de tabulación; botón de colapsar con nombre que cambia ("Colapsar menú" / "Expandir menú").
+- Anuncios: El destino actual se anuncia como "página actual" (`aria-current`).
+- Colapsada, los nombres siguen disponibles para lector de pantalla y como `title` al pasar el mouse.
+
+## Reglas de color
+
+- accent: Nunca: el destino actual se marca con fondo y peso, no con accent.
+- danger: Nunca. Un conteo de vencidas no va en coral aquí; el detalle vive en la vista de tareas.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `sidebar.width / width-collapsed` | Anchos expandida y colapsada. |
+| `sidebar.background / radius / padding / gap` | Panel. |
+| `sidebar.brand.*` | Marca. |
+| `sidebar.section.*` | Títulos de sección y espacio entre ítems. |
+| `sidebar.item.* / item.active.* / item.count.*` | Ítems, actual y conteo. |
+| `sidebar.transition-duration / transition-easing` | Animación al colapsar. |
+
+## Composición
+
+- En `AppShell` como `sidebar`.
+- Logo de la marca con `Avatar` o una imagen de 34; pie con `Avatar` + nombre del usuario.
+- Controlada desde el router: `currentId` = ruta actual; `onNavigate` para cerrar paneles o registrar analítica.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| Marcar la página actual con `currentId`. | Pintar el ítem activo de accent. |
+| Agrupar destinos en secciones con título. | Una lista larga de 15 destinos sin grupos. |
+| Usar íconos de lucide con trazo del sistema. | Ítems sin ícono: colapsada no se distinguirían. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `estructura-sidebar--default` | Barra con marca, secciones y pie. |
+| `estructura-sidebar--navigate` | Cambiar de destino con mouse y teclado. |
+| `estructura-sidebar--collapsible` | Colapsar y expandir. |
+| `estructura-sidebar--collapsed` | Colapsada desde el inicio. |
+| `estructura-sidebar--with-links` | Ítems con enlaces. |
+
+## Relacionados
+
+- `AppShell`
+- `PageHeader`
+- `Avatar`
+- `Drawer`
+
+## Todas las stories
+
+<Stories />

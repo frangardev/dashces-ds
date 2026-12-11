@@ -24,12 +24,17 @@ export const drawerMeta: ComponentMeta = {
   variants: [
     { name: 'detalle', description: 'Sin pie.', whenToChoose: 'Consultar un registro.' },
     { name: 'formulario', description: 'Con pie de acciones.', whenToChoose: 'Crear o editar.' },
+    {
+      name: 'side="start"',
+      description: 'Sale desde la izquierda.',
+      whenToChoose: 'Navegación en pantallas angostas (lo usa AppShell). Para detalle y formularios, el lado por defecto (derecha).',
+    },
   ],
   states: [
     { name: 'cerrado', description: 'No se ve ni ocupa espacio.' },
     {
       name: 'abierto',
-      description: 'Entra desde la derecha (duración `slow`, curva `emphasized`; sin animación con movimiento reducido).',
+      description: 'Entra desde su lado, derecha por defecto (duración `slow`, curva `emphasized`; sin animación con movimiento reducido).',
     },
     { name: 'contenido largo', description: 'Solo el cuerpo se desplaza; encabezado y pie quedan fijos.' },
   ],
@@ -74,6 +79,7 @@ export const drawerMeta: ComponentMeta = {
     { storyId: 'compuestos-drawer--with-form', description: 'Formulario con pie y foco atrapado.' },
     { storyId: 'compuestos-drawer--close-button', description: 'Cerrar con el botón.' },
     { storyId: 'compuestos-drawer--open-by-default', description: 'Abierto, con título largo.' },
+    { storyId: 'compuestos-drawer--from-start', description: 'Desde la izquierda.' },
   ],
-  relatedComponents: ['Toast', 'StageStepper', 'Timeline', 'Button', 'IconButton'],
+  relatedComponents: ['Toast', 'StageStepper', 'Timeline', 'Button', 'IconButton', 'AppShell'],
 };

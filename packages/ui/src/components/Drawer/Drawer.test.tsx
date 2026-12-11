@@ -44,6 +44,16 @@ describe('Drawer', () => {
     expect(screen.getByRole('button', { name: 'Guardar' }).closest('footer')).not.toBeNull();
   });
 
+  it('sale de la derecha por defecto y de la izquierda con side=start', () => {
+    const { unmount } = render(<Harness initial />);
+    expect(screen.getByRole('dialog')).toHaveAttribute('data-side', 'end');
+    expect(screen.getByRole('dialog').className).toContain('ml-auto');
+    unmount();
+    render(<Harness initial side="start" />);
+    expect(screen.getByRole('dialog')).toHaveAttribute('data-side', 'start');
+    expect(screen.getByRole('dialog').className).toContain('mr-auto');
+  });
+
   it('sin descripción ni pie', async () => {
     render(<Harness initial />);
     const dialog = screen.getByRole('dialog');

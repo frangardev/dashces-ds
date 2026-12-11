@@ -11,6 +11,7 @@
     "@dashces/ui": "*"
   },
   "devDependencies": {
+    "@fontsource/ibm-plex-sans": "^5.3.1",
     "@fontsource/inter-tight": "^5.3.1"
   }
 }
