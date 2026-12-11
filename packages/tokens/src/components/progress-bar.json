@@ -1,0 +1,47 @@
+{
+  "progress-bar": {
+    "$description": "Barra de progreso. El relleno es accent: el único accent del widget.",
+    "height": {
+      "$type": "dimension",
+      "$value": "{size.track}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "track": {
+      "$type": "color",
+      "$value": "{color.text}"
+    },
+    "track-opacity": {
+      "$type": "number",
+      "$value": "{opacity.track}"
+    },
+    "fill": {
+      "$type": "color",
+      "$value": "{color.accent}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "label": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "transition-duration": {
+      "$type": "duration",
+      "$value": "{duration.base}"
+    },
+    "transition-easing": {
+      "$type": "cubicBezier",
+      "$value": "{easing.standard}"
+    }
+  }
+}

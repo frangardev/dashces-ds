@@ -1,0 +1,121 @@
+{/* GENERADO por scripts/generate-docs.mjs desde Select.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './Select.stories';
+
+<Meta of={ComponentStories} />
+
+# Select
+
+**Categoría:** base · **Estado:** beta
+
+Lista desplegable nativa para elegir una opción entre muchas: etapa de venta, responsable, origen del contacto.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Elegir la etapa de una oportunidad (Prospecto, Diagnóstico, Propuesta, Negociación, Ganada).
+- Asignar un responsable entre el equipo.
+- Cualquier lista de 6 o más opciones.
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Entre 2 y 5 opciones visibles a la vez (periodo). | SegmentedControl |
+| Filtrar una lista por estado con conteos. | FilterTabs |
+| Texto libre. | Input |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Etiqueta | Igual que Input. |
+| Campo | Pill de 44 con el valor elegido y una flecha al final. |
+| Opción vacía | Con `placeholder`, primera opción deshabilitada que invita a elegir. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `con placeholder` | Empieza vacío. | Cuando no hay un valor por defecto sensato. |
+| `con valor` | Empieza con una opción elegida. | Cuando existe un valor por defecto (etapa inicial). |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| default | Como Input. |
+| focus | Borde `border-strong`. |
+| error | Borde y mensaje `danger`. |
+| disabled | Opacidad 0.4. |
+
+## Comportamiento
+
+### Mouse
+
+- Clic abre la lista del sistema operativo.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| Flechas | Cambian la opción. |
+| Espacio / Alt+Flecha abajo | Abren la lista. |
+| Letras | Saltan a la opción que empieza así. |
+
+## Contenido
+
+- Opciones con mayúscula inicial y en el orden natural (etapas en orden del embudo, personas en orden alfabético).
+- Placeholder "Elige una etapa", no "Seleccione…".
+
+## Accesibilidad
+
+- Rol: combobox (select nativo).
+- Nombre accesible: La etiqueta.
+- Teclado: El del select nativo.
+- Anuncios: Ayuda y error por aria-describedby.
+
+## Reglas de color
+
+- accent: Nunca.
+- danger: Solo en error.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `field.*` | Comparte los tokens de los campos. |
+
+## Composición
+
+- En formularios junto a Input y Textarea, con `space.4` entre campos.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| Etapas en el orden del embudo. | Etapas en orden alfabético. |
+| SegmentedControl para "Este mes / 3 meses / Este año". | Un Select con tres periodos. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `base-select--default` | Con placeholder. |
+| `base-select--with-value` | Con valor inicial. |
+| `base-select--error` | Con error. |
+| `base-select--disabled` | Deshabilitado. |
+| `base-select--keyboard` | Selección con teclado. |
+
+## Relacionados
+
+- `Input`
+- `SegmentedControl`
+- `StageStepper`
+
+## Todas las stories
+
+<Stories />

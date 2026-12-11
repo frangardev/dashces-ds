@@ -1,0 +1,114 @@
+{/* GENERADO por scripts/generate-docs.mjs desde Avatar.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './Avatar.stories';
+
+<Meta of={ComponentStories} />
+
+# Avatar
+
+**Categoría:** base · **Estado:** beta
+
+Círculo con las iniciales de una persona o empresa, para reconocerla de un vistazo en listas y tablas.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Primera columna de la tabla de empresas, junto al nombre.
+- Responsable de una oportunidad en una DealCard.
+- Encabezado del detalle de un contacto (tamaño lg).
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Una acción con ícono. | IconButton |
+| Un estado. | StatusLabel |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Círculo | 34 (md) o 44 (lg) en `surface-sunken`. |
+| Iniciales | `typography.micro` (12, semibold) en `text-muted`. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `md` | Diámetro 34. | Tablas y listas. |
+| `lg` | Diámetro 44. | Encabezados de registro. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| default | Sin estados interactivos. |
+
+## Comportamiento
+
+### Mouse
+
+- No es interactivo.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| — | No recibe foco. |
+
+## Contenido
+
+- Iniciales: primera letra de las dos primeras palabras ("Andrea Ruiz" → AR, "Clínica Vértice" → CV); con una sola palabra, sus dos primeras letras ("Orbe" → OR).
+- Se conservan acentos y ñ. Sin nombre se muestra "?".
+
+## Accesibilidad
+
+- Rol: img con aria-label = nombre, o aria-hidden si es decorativo.
+- Nombre accesible: `name`.
+- Teclado: No aplica.
+- Anuncios: Usa `decorative` cuando el nombre ya está escrito al lado, para no repetirlo.
+
+## Reglas de color
+
+- accent: Nunca.
+- danger: Nunca.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `avatar.size.md / lg` | Diámetros. |
+| `avatar.radius` | Radio. |
+| `avatar.background / text / typography` | Fondo e iniciales. |
+
+## Composición
+
+- A la izquierda del nombre, separados por `space.3`, con el avatar `decorative`.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| &lt;Avatar name="Terra Agro" decorative /&gt; junto al texto "Terra Agro". | Avatar con nombre accesible y el mismo texto al lado (se lee dos veces). |
+| Todos los avatares en gris. | Un color distinto por persona. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `base-avatar--default` | Persona. |
+| `base-avatar--company` | Empresa. |
+| `base-avatar--sizes` | Tamaños. |
+| `base-avatar--with-name` | Decorativo junto al nombre. |
+
+## Relacionados
+
+- `RecordTable`
+- `DealCard`
+
+## Todas las stories
+
+<Stories />

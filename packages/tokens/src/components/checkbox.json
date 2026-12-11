@@ -1,0 +1,63 @@
+{
+  "checkbox": {
+    "$description": "Checkbox cuadrado (tablas y formularios).",
+    "size": {
+      "$type": "dimension",
+      "$value": "{size.checkbox}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.checkbox}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{border.width.control}"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border-strong}"
+    },
+    "border-hover": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.transparent}"
+    },
+    "checked-background": {
+      "$type": "color",
+      "$value": "{color.surface-inverse}"
+    },
+    "checked-icon": {
+      "$type": "color",
+      "$value": "{color.text-inverse}"
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon-sm}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "label": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.3}"
+      }
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": "{opacity.disabled}"
+    }
+  }
+}

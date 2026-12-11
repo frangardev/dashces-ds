@@ -1,0 +1,63 @@
+{
+  "status-label": {
+    "$description": "Punto + texto para el estado de una empresa o contacto. Solo grises.",
+    "dot-size": {
+      "$type": "dimension",
+      "$value": "{size.dot}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": "{typography.label}"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text}"
+    },
+    "ring-width": {
+      "$type": "dimension",
+      "$value": "{border.width.control}"
+    },
+    "halo-width": {
+      "$type": "dimension",
+      "$value": "{border.width.halo}"
+    },
+    "no-contact": {
+      "ring": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "contacted": {
+      "fill": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "in-progress": {
+      "fill": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "client": {
+      "fill": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "halo": {
+        "$type": "color",
+        "$value": "{color.ring}"
+      }
+    },
+    "discarded": {
+      "fill": {
+        "$type": "color",
+        "$value": "{color.border-strong}"
+      }
+    }
+  }
+}

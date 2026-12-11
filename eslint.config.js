@@ -5,7 +5,7 @@ import globals from 'globals';
 import internal from './scripts/eslint/no-raw-values.mjs';
 
 export default tseslint.config(
-  { ignores: ['**/dist/**', '**/coverage/**', '**/storybook-static/**', '**/node_modules/**', '**/*.mdx'] },
+  { ignores: ['**/dist/**', '**/.tsbuild/**', '**/coverage/**', '**/storybook-static/**', '**/node_modules/**', '**/*.mdx'] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

@@ -1,0 +1,57 @@
+{
+  "segmented-control": {
+    "$description": "Selector de una opción entre pocas (periodo, vista).",
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface}"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.1}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.1}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "item": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.control-sm}"
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{space.4}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm}"
+      }
+    },
+    "active": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm-strong}"
+      }
+    }
+  }
+}

@@ -128,6 +128,14 @@
     "chart-7-base": {
       "$value": "{primitive.color.neutral.900}",
       "$description": "Fondo de la textura 7."
+    },
+    "ring": {
+      "$value": "{primitive.color.neutral.700}",
+      "$description": "Halo alrededor de marcadores destacados (estado cliente)."
+    },
+    "accent-border": {
+      "$value": "{primitive.color.amber.400-a40}",
+      "$description": "Borde de elementos accent (SignalBadge). Mismas reglas que accent."
     }
   },
   "font": {
@@ -219,6 +227,32 @@
       },
       "$description": "Botones y elementos activos: label en semibold."
     },
+    "label-sm": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.xs}",
+        "fontWeight": "{primitive.font.weight.medium}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Controles compactos: segmentos, pestañas de filtro."
+    },
+    "label-sm-strong": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.xs}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Segmento activo."
+    },
     "caption": {
       "$value": {
         "fontFamily": "{font.family.base}",
@@ -276,6 +310,15 @@
     },
     "12": {
       "$value": "{primitive.space.12}"
+    },
+    "1-5": {
+      "$value": "{primitive.space.1-5}"
+    },
+    "2-5": {
+      "$value": "{primitive.space.2-5}"
+    },
+    "3-5": {
+      "$value": "{primitive.space.3-5}"
     },
     "$type": "dimension",
     "4-5": {
@@ -349,6 +392,30 @@
     "icon-sm": {
       "$value": "{primitive.size.14}",
       "$description": "Ícono pequeño (metadatos, controles sm)."
+    },
+    "checkbox": {
+      "$value": "{primitive.size.20}",
+      "$description": "Checkbox cuadrado de tablas."
+    },
+    "avatar": {
+      "$value": "{primitive.size.34}",
+      "$description": "Avatar de iniciales."
+    },
+    "dot": {
+      "$value": "{primitive.size.8}",
+      "$description": "Punto de estado."
+    },
+    "dot-sm": {
+      "$value": "{primitive.size.6}",
+      "$description": "Punto dentro de badges."
+    },
+    "badge": {
+      "$value": "{primitive.size.26}",
+      "$description": "Alto de badges."
+    },
+    "track": {
+      "$value": "{primitive.size.6}",
+      "$description": "Grosor de barras de progreso."
     }
   },
   "border": {
@@ -361,6 +428,14 @@
       "focus": {
         "$value": "{primitive.border.2}",
         "$description": "Grosor del anillo de foco."
+      },
+      "control": {
+        "$value": "{primitive.border.1-5}",
+        "$description": "Contorno de checks y marcadores."
+      },
+      "halo": {
+        "$value": "{primitive.border.3}",
+        "$description": "Halo alrededor de marcadores destacados."
       }
     },
     "focus-offset": {

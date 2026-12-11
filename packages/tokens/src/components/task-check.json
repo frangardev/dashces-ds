@@ -1,0 +1,53 @@
+{
+  "task-check": {
+    "$description": "Check circular de tarea: pendiente, vencida o completada.",
+    "size": {
+      "$type": "dimension",
+      "$value": "{size.check}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{border.width.control}"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border-strong}"
+    },
+    "border-hover": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "overdue-border": {
+      "$type": "color",
+      "$value": "{color.border-strong}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.transparent}"
+    },
+    "done-background": {
+      "$type": "color",
+      "$value": "{color.surface-inverse}"
+    },
+    "done-icon": {
+      "$type": "color",
+      "$value": "{color.text-inverse}"
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon-sm}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": "{opacity.disabled}"
+    }
+  }
+}

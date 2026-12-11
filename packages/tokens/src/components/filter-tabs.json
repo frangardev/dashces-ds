@@ -1,0 +1,77 @@
+{
+  "filter-tabs": {
+    "$description": "Pestañas de filtro con conteo.",
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.1-5}"
+    },
+    "tab": {
+      "height": {
+        "$type": "dimension",
+        "$value": "{size.control-sm}"
+      },
+      "padding-x": {
+        "$type": "dimension",
+        "$value": "{space.3-5}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.1-5}"
+      },
+      "radius": {
+        "$type": "dimension",
+        "$value": "{radius.pill}"
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border.width.default}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border}"
+      },
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-hover}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "text-hover": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm}"
+      },
+      "count": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "active": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "count": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    }
+  }
+}

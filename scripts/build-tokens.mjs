@@ -149,7 +149,8 @@ function twName(v) {
       return `--font-${name('font').replace(/^family-/, '')}`;
     case 'dimension': {
       if (v.part) return null;
-      if (p.includes('radius')) return `--radius-${p.filter((s) => s !== 'radius').join('-') || 'default'}`;
+      if (p[0] === 'radius') return `--radius-${p.slice(1).join('-')}`;
+      if (p.includes('radius') || p.at(-1)?.startsWith('radius-')) return `--radius-${p.join('-')}`;
       if (p[0] === 'border') return null;
       return `--spacing-${p.filter((s, i) => !(i === 0 && (s === 'space' || s === 'size'))).join('-')}`;
     }

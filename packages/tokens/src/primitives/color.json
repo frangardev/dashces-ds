@@ -189,6 +189,15 @@
             "alpha": 1,
             "hex": "#F5B24A"
           }
+        },
+        "400-a40": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [0.9608, 0.698, 0.2902],
+            "alpha": 0.4,
+            "hex": "#F5B24A"
+          },
+          "$description": "Ámbar al 40 %."
         }
       },
       "coral": {

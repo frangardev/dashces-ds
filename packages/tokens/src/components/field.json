@@ -1,0 +1,111 @@
+{
+  "field": {
+    "$description": "Campos de texto: Input, SearchInput, Select y Textarea.",
+    "height": {
+      "$type": "dimension",
+      "$value": "{size.control}"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.4}"
+    },
+    "padding-y-multiline": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "radius-multiline": {
+      "$type": "dimension",
+      "$value": "{radius.row}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{border.width.default}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface-sunken}"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.transparent}"
+    },
+    "border-hover": {
+      "$type": "color",
+      "$value": "{color.border-strong}"
+    },
+    "border-focus": {
+      "$type": "color",
+      "$value": "{color.border-strong}"
+    },
+    "border-error": {
+      "$type": "color",
+      "$value": "{color.danger}"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text}"
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "icon": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": "{typography.label}"
+    },
+    "label": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      }
+    },
+    "hint": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "error": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.danger}"
+      }
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": "{opacity.disabled}"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{/* GENERADO por scripts/generate-docs.mjs desde StatusLabel.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './StatusLabel.stories';
+
+<Meta of={ComponentStories} />
+
+# StatusLabel
+
+**Categoría:** base · **Estado:** beta
+
+Punto + texto para el estado comercial de una empresa: sin contacto, con contacto, en proceso, cliente o descartada.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Columna "Estado" de la tabla de empresas.
+- Encabezado del detalle de una empresa.
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Una señal de compra que merece atención. | SignalBadge |
+| La etapa de una oportunidad dentro del embudo. | StageStepper |
+| Filtrar por estado. | FilterTabs |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Punto | De 8. Su forma cambia por estado. |
+| Texto | `typography.label` en `text`. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `no-contact` | Anillo de 1.5 en `text-muted`, sin relleno. Texto "Sin contacto". | Empresa a la que aún no se contacta. |
+| `contacted` | Punto relleno `text-muted`. "Con contacto". | Ya hubo contacto, sin oportunidad abierta. |
+| `in-progress` | Punto relleno `text`. "En proceso". | Hay una oportunidad abierta. |
+| `client` | Punto `text` con halo de 3 en `color.ring`. "Cliente". | Ya compró. |
+| `discarded` | Punto `border-strong`. "Descartada". | No es prospecto. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| default | No es interactivo. |
+
+## Comportamiento
+
+### Mouse
+
+- No es interactivo.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| — | No recibe foco. |
+
+## Contenido
+
+- Usa los textos por defecto para que todo el sistema diga lo mismo.
+- `label` permite el plural en encabezados ("Clientes").
+
+## Accesibilidad
+
+- Rol: Texto.
+- Nombre accesible: El texto visible; el punto es aria-hidden.
+- Teclado: No aplica.
+- Anuncios: El estado se lee como texto.
+
+## Reglas de color
+
+- accent: Nunca.
+- danger: Nunca. "Descartada" no es negativo urgente: es gris.
+- Los estados se distinguen por forma (anillo, relleno, halo) y texto, no por color.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `status-label.dot-size / gap / typography / text` | Forma y texto. |
+| `status-label.ring-width / halo-width` | Grosores del anillo y del halo. |
+| `status-label.{no-contact,contacted,in-progress,client,discarded}.*` | Colores de cada estado. |
+
+## Composición
+
+- En celdas de tabla, alineado a la izquierda.
+- En el encabezado de una empresa, junto al nombre.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| &lt;StatusLabel status="client" /&gt; | Un SignalBadge ámbar para decir "Cliente". |
+| Grises en todos los estados. | Verde para clientes y rojo para descartadas. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `base-statuslabel--all-statuses` | Los cinco estados. |
+| `base-statuslabel--client` | Cliente. |
+| `base-statuslabel--custom-label` | Texto en plural. |
+
+## Relacionados
+
+- `FilterTabs`
+- `RecordTable`
+- `SignalBadge`
+
+## Todas las stories
+
+<Stories />

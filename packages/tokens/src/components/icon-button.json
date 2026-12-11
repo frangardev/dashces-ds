@@ -1,0 +1,89 @@
+{
+  "icon-button": {
+    "$description": "Botón circular solo con ícono.",
+    "size": {
+      "sm": {
+        "$type": "dimension",
+        "$value": "{size.control-sm}"
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "{size.icon-circle}"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{size.control}"
+      }
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "primary": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-inverse}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-inverse-hover}"
+      },
+      "icon": {
+        "$type": "color",
+        "$value": "{color.text-inverse}"
+      },
+      "icon-hover": {
+        "$type": "color",
+        "$value": "{color.text-inverse}"
+      }
+    },
+    "secondary": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.surface-sunken}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-raised}"
+      },
+      "icon": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "icon-hover": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "ghost": {
+      "background": {
+        "$type": "color",
+        "$value": "{color.transparent}"
+      },
+      "background-hover": {
+        "$type": "color",
+        "$value": "{color.surface-hover}"
+      },
+      "icon": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "icon-hover": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "disabled-opacity": {
+      "$type": "number",
+      "$value": "{opacity.disabled}"
+    }
+  }
+}

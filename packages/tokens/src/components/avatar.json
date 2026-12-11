@@ -1,0 +1,31 @@
+{
+  "avatar": {
+    "$description": "Avatar de iniciales.",
+    "size": {
+      "md": {
+        "$type": "dimension",
+        "$value": "{size.avatar}"
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "{size.control}"
+      }
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface-sunken}"
+    },
+    "text": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "typography": {
+      "$type": "typography",
+      "$value": "{typography.micro}"
+    }
+  }
+}

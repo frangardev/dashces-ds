@@ -65,7 +65,8 @@ const rule = {
         const name = node.name.type === 'JSXIdentifier' ? node.name.name : null;
         if (!name) return;
         if (name === 'style' && node.value?.type === 'JSXExpressionContainer') {
-          const expr = node.value.expression;
+          let expr = node.value.expression;
+          while (expr.type === 'TSAsExpression' || expr.type === 'TSSatisfiesExpression') expr = expr.expression;
           if (expr.type !== 'ObjectExpression') {
             context.report({ node, messageId: 'style', data: { key: 'style' } });
             return;

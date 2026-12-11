@@ -38,3 +38,30 @@
 - Se comprobó que una violación de a11y hace fallar la prueba.
 
 **Pruebas:** `npm test` → 34 pruebas en verde (ui, tokens, stories en dashces-dark). Cobertura de `packages/ui`: 100 % en sentencias, ramas, funciones y líneas. Lint, typecheck, docs:check y build en verde.
+
+## Paso 2: componentes base — inicio (2026-12-11 12:58)
+- Componentes: IconButton, Input, SearchInput, Select, Textarea, Checkbox, TaskCheck, Avatar, StatusLabel, SignalBadge, SegmentedControl, FilterTabs, ProgressBar.
+
+## Paso 2: componentes base — fin (2026-12-11 13:35)
+
+**Hecho**
+- 13 componentes con sus 6 archivos, exportados desde `@dashces/ui`: IconButton, Input, SearchInput, Select, Textarea, Checkbox, TaskCheck, Avatar, StatusLabel, SignalBadge, SegmentedControl, FilterTabs, ProgressBar.
+- `internal/FieldShell`: etiqueta, ayuda, error e ids compartidos por los cuatro campos. `utils/styles`: anillo de foco con tokens.
+- Tokens de componente: `icon-button`, `field`, `checkbox`, `task-check`, `avatar`, `status-label`, `signal-badge`, `segmented-control`, `filter-tabs`, `progress-bar`.
+- Semánticos nuevos (sacados de la referencia): `typography.label-sm(-strong)` (13 medium/semibold), `space.1-5/2-5/3-5` (6/10/14), `size.checkbox/avatar/dot/dot-sm/badge/track` (20/34/8/6/26/6), `border.width.control` (1.5) y `.halo` (3), `color.ring` (#3A3A3A, halo de "cliente") y `color.accent-border` (ámbar al 40 %).
+- Prueba común `packages/ui/test/meta.test.ts`: cada metadata está completa y sus `examples` apuntan a stories que existen.
+
+**Decisiones**
+- TaskCheck vencida se ve igual que pendiente, como en `widget-proximos-pasos.jpg`: lo vencido lo marca el grupo (punto coral) y la fecha. Se anuncia "(vencida)" y existe `task-check.overdue-border` para que otro tema la distinga.
+- SegmentedControl = radiogroup con foco itinerante (flechas, Inicio, Fin). FilterTabs = botones con `aria-pressed`, como en la referencia.
+- FilterTabs: el conteo usa `text-muted` y no `text-faint` como la referencia, porque `text-faint` sobre `surface` da 3.7:1 y falla el contraste AA.
+- Select nativo (teclado y lector sin trabajo extra); SearchInput con `role="searchbox"` y botón propio para limpiar.
+- Mapeo a Tailwind: los radios de componente conservan la ruta completa (`rounded-checkbox-radius`) para no chocar con los semánticos (`rounded-checkbox`). Button pasó a `rounded-button-radius`.
+- Regla interna: ahora revisa también objetos de `style` dentro de `as` / `satisfies`.
+
+**Problemas**
+- `has-disabled:` en el contenedor del campo se activaba con una `<option disabled>` y atenuaba el Select entero (falla de contraste). Ahora `disabled` se pasa explícito.
+- Dos utilidades de color en el mismo elemento (`text-field-text` + `text-field-placeholder`): gana el orden del CSS, no el de las clases. Se separó el color de `fieldControl`.
+- Sin CSS, el nombre accesible de FilterTabs juntaba texto y conteo; se agregó un espacio real.
+
+**Pruebas:** `npm test` → 163 en verde (30 archivos), sin violaciones de a11y. Cobertura `packages/ui`: 99.49 % sentencias, 98.93 % ramas, 100 % funciones, 100 % líneas. Lint, typecheck, docs:check y build en verde.
