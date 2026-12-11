@@ -154,3 +154,11 @@
 - El Storybook del puerto 6006 (no iniciado por mí) servía un `@dashces/tokens` anterior en caché y solo veía un tema; las capturas finales se hicieron con uno propio en el 6007, ya detenido.
 
 **Pruebas:** `npm test` → 608 en verde (101 archivos; las stories corren en `dashces-dark` y `dashces-light`), sin violaciones de a11y. Cobertura `packages/ui`: 99.45 % sentencias, 98.88 % ramas, 99.54 % funciones, 99.83 % líneas. Lint, typecheck, prettier, docs:check y build en verde.
+
+## Paso 5: ajuste de Sidebar según referencia (2026-12-11 16:55)
+- Pedido en revisión: acercar la Sidebar a `referencias/sidebar.jpg` sin cambiar el diseño general.
+- Cada ítem lleva el ícono dentro de un círculo de 44 (`sidebar.item.icon-box.*`: fondo `surface-sunken` y hover `surface-raised`, los mismos semánticos de IconButton secondary). El actual se marca con el círculo invertido (`surface-inverse` / `text-inverse`) y el nombre en seminegrita; ya no hay fondo de fila. Colapsada, el ítem es solo el círculo.
+- Logo, círculos, avatar del pie y botón de colapsar quedan en una misma columna (`brand.padding-x` 0, logo centrado en una caja de 44). El botón de colapsar usa el mismo círculo, no IconButton, para seguir redondo aunque un tema cambie `radius.control`.
+- Tokens de componente: se quitan `item.padding-x`, `item.background-hover` y `item.active.background`; se agregan `item.padding-end`, `item.icon-box.{size,radius,background,background-hover,icon,icon-hover}` y `item.active.{icon-box-background,icon}`; `item.radius` pasa a `radius.pill`, `section.gap` a `space.2`. Sin semánticos nuevos.
+- En los ejemplos, logo y avatar del pie usan Avatar `lg` (44), y el pie se muestra en todas las stories.
+- **Pruebas:** `npm test` → 608 en verde. Cobertura `packages/ui`: 99.45 % sentencias, 98.89 % ramas, 99.54 % funciones, 99.84 % líneas. Lint, typecheck, docs:check y build en verde.

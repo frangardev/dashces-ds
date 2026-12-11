@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react-vite';
 import { Building2, ChartColumn, CircleHelp, Handshake, House, ListChecks, Settings } from 'lucide-react';
 import { expect, fn } from 'storybook/test';
 import { Avatar } from '../Avatar/Avatar';
-import { Sidebar, type SidebarSection } from './Sidebar';
+import { Sidebar, type SidebarProps, type SidebarSection } from './Sidebar';
 
 const sections: SidebarSection[] = [
   {
@@ -32,7 +32,13 @@ const sections: SidebarSection[] = [
   },
 ];
 
-const brand = { name: 'Estudio Norte', logo: <Avatar name="Estudio Norte" decorative /> };
+const brand = { name: 'Estudio Norte', logo: <Avatar name="Estudio Norte" size="lg" decorative /> };
+const footer: SidebarProps['footer'] = ({ collapsed }) => (
+  <div className="flex items-center gap-3">
+    <Avatar name="Mariana López" size="lg" decorative />
+    {!collapsed && <span className="truncate text-label">Mariana López</span>}
+  </div>
+);
 const onNavigate = fn();
 const onCollapsedChange = fn();
 
@@ -40,7 +46,7 @@ const meta = {
   title: 'Estructura/Sidebar',
   id: 'estructura-sidebar',
   component: Sidebar,
-  args: { sections, brand, currentId: 'metricas' },
+  args: { sections, brand, footer, currentId: 'metricas' },
   decorators: [(Story) => <div className="flex h-dvh max-h-full">{Story()}</div>],
 } satisfies Meta<typeof Sidebar>;
 
@@ -48,14 +54,6 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {
-  args: {
-    footer: ({ collapsed }) => (
-      <div className="flex items-center gap-3 px-2">
-        <Avatar name="Mariana López" decorative />
-        {!collapsed && <span className="truncate text-label">Mariana López</span>}
-      </div>
-    ),
-  },
   play: async ({ canvas }) => {
     const nav = canvas.getByRole('navigation', { name: 'Principal' });
     await expect(nav).toBeInTheDocument();

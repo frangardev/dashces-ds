@@ -12,7 +12,6 @@ import {
 import { PanelLeftClose, PanelLeftOpen, type LucideIcon } from 'lucide-react';
 import { cx } from '../../utils/cx';
 import { focusRing } from '../../utils/styles';
-import { IconButton } from '../IconButton/IconButton';
 import { formatCount } from '../FilterTabs/FilterTabs';
 
 /** Un destino de la navegación. */
@@ -142,6 +141,7 @@ export function Sidebar({
   };
 
   const footerNode = typeof footer === 'function' ? footer({ collapsed }) : footer;
+  const CollapseIcon = collapsed ? PanelLeftOpen : PanelLeftClose;
 
   return (
     <aside
@@ -157,8 +157,14 @@ export function Sidebar({
       {...rest}
     >
       {brand && !inDrawer && (
-        <div className="flex h-sidebar-brand-height shrink-0 items-center gap-sidebar-item-gap px-sidebar-brand-padding-x">
-          <span className="flex shrink-0 items-center">{brand.logo}</span>
+        <div
+          className={cx(
+            'flex h-sidebar-brand-height shrink-0 items-center gap-sidebar-item-gap px-sidebar-brand-padding-x',
+            collapsed && 'justify-center',
+          )}
+        >
+          {/* Caja del mismo ancho que el círculo de los ítems: logo, íconos y pie quedan en una columna. */}
+          <span className="flex size-sidebar-item-icon-box-size shrink-0 items-center justify-center">{brand.logo}</span>
           <span className={cx('truncate text-sidebar-brand-typography text-sidebar-brand-text', collapsed && 'sr-only')}>{brand.name}</span>
         </div>
       )}
@@ -187,19 +193,30 @@ export function Sidebar({
                     closeMenu?.();
                   },
                   className: cx(
-                    'flex h-sidebar-item-height w-full min-w-0 cursor-pointer items-center gap-sidebar-item-gap rounded-sidebar-item-radius px-sidebar-item-padding-x text-left',
+                    'group flex h-sidebar-item-height w-full min-w-0 cursor-pointer items-center gap-sidebar-item-gap rounded-sidebar-item-radius text-left',
+                    collapsed ? 'justify-center' : 'pe-sidebar-item-padding-end',
                     current
-                      ? 'bg-sidebar-item-active-background text-sidebar-item-active-typography text-sidebar-item-active-text'
-                      : 'text-sidebar-item-typography text-sidebar-item-text hover:bg-sidebar-item-background-hover hover:text-sidebar-item-text-hover',
+                      ? 'text-sidebar-item-active-typography text-sidebar-item-active-text'
+                      : 'text-sidebar-item-typography text-sidebar-item-text hover:text-sidebar-item-text-hover',
                     focusRing,
                   ),
                 };
                 const content = (
                   <>
-                    <Icon
-                      aria-hidden="true"
-                      className="size-sidebar-item-icon-size shrink-0 stroke-(length:--ds-sidebar-item-icon-stroke-width)"
-                    />
+                    <span
+                      data-part="icon"
+                      className={cx(
+                        'flex size-sidebar-item-icon-box-size shrink-0 items-center justify-center rounded-sidebar-item-icon-box-radius',
+                        current
+                          ? 'bg-sidebar-item-active-icon-box-background text-sidebar-item-active-icon'
+                          : 'bg-sidebar-item-icon-box-background text-sidebar-item-icon-box-icon group-hover:bg-sidebar-item-icon-box-background-hover group-hover:text-sidebar-item-icon-box-icon-hover',
+                      )}
+                    >
+                      <Icon
+                        aria-hidden="true"
+                        className="size-sidebar-item-icon-size shrink-0 stroke-(length:--ds-sidebar-item-icon-stroke-width)"
+                      />
+                    </span>
                     <span className={cx('min-w-0 flex-1 truncate', collapsed && 'sr-only')}>{item.label}</span>
                     {item.count !== undefined && ' '}
                     {item.count !== undefined && (
@@ -236,14 +253,22 @@ export function Sidebar({
         <div className={cx('flex shrink-0 gap-sidebar-item-gap', collapsed ? 'flex-col items-center' : 'items-center justify-between')}>
           {footerNode !== undefined && <div className="min-w-0 flex-1">{footerNode}</div>}
           {collapsible && !inDrawer && (
-            <IconButton
-              icon={collapsed ? PanelLeftOpen : PanelLeftClose}
-              label={collapsed ? collapseLabels.expand : collapseLabels.collapse}
+            // Mismo círculo que los ítems (no IconButton): sigue redondo aunque el tema cambie radius.control.
+            <button
+              type="button"
+              aria-label={collapsed ? collapseLabels.expand : collapseLabels.collapse}
               aria-controls={navId}
-              variant="ghost"
-              size="sm"
               onClick={toggle}
-            />
+              className={cx(
+                'flex size-sidebar-item-icon-box-size shrink-0 cursor-pointer items-center justify-center rounded-sidebar-item-icon-box-radius bg-sidebar-item-icon-box-background text-sidebar-item-icon-box-icon hover:bg-sidebar-item-icon-box-background-hover hover:text-sidebar-item-icon-box-icon-hover',
+                focusRing,
+              )}
+            >
+              <CollapseIcon
+                aria-hidden="true"
+                className="size-sidebar-item-icon-size stroke-(length:--ds-sidebar-item-icon-stroke-width)"
+              />
+            </button>
           )}
         </div>
       )}

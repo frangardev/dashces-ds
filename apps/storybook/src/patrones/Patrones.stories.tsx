@@ -98,7 +98,7 @@ export const Tablero: Story = {
   decorators: [(Story) => <div className="-m-6">{Story()}</div>],
   render: function Render() {
     const [period, setPeriod] = useState<Period>('tri');
-    const brand = { name: 'Estudio Norte', logo: <Avatar name="Estudio Norte" decorative /> };
+    const brand = { name: 'Estudio Norte', logo: <Avatar name="Estudio Norte" size="lg" decorative /> };
     return (
       <AppShell
         brand={
@@ -112,8 +112,8 @@ export const Tablero: Story = {
             sections={sections}
             currentId="metricas"
             footer={({ collapsed }) => (
-              <span className="flex items-center gap-3 px-2">
-                <Avatar name="Mariana López" decorative />
+              <span className="flex items-center gap-3">
+                <Avatar name="Mariana López" size="lg" decorative />
                 {!collapsed && <span className="truncate text-label">Mariana López</span>}
               </span>
             )}

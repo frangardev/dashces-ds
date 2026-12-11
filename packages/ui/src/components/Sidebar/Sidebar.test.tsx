@@ -34,7 +34,10 @@ describe('Sidebar', () => {
     expect(screen.getByRole('navigation', { name: 'Navegación' })).toBeInTheDocument();
     const current = screen.getByRole('link', { name: 'Tareas' });
     expect(current).toHaveAttribute('aria-current', 'page');
-    expect(current.className).toContain('bg-sidebar-item-active-background');
+    expect(current.querySelector('[data-part="icon"]')!.className).toContain('bg-sidebar-item-active-icon-box-background');
+    expect(screen.getByRole('button', { name: 'Inicio' }).querySelector('[data-part="icon"]')!.className).toContain(
+      'bg-sidebar-item-icon-box-background',
+    );
     await userEvent.click(screen.getByRole('button', { name: 'Inicio' }));
     expect(onNavigate).toHaveBeenCalledWith(expect.objectContaining({ id: 'inicio' }), expect.anything());
   });

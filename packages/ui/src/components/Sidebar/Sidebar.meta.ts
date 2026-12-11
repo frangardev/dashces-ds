@@ -17,13 +17,18 @@ export const sidebarMeta: ComponentMeta = {
     { situation: 'Más de ~10 destinos o niveles anidados.', use: 'Agrupa en secciones; la barra no tiene submenús' },
   ],
   anatomy: [
-    { part: 'Marca', description: 'Logo (siempre visible) y nombre (se oculta al colapsar), estilo `title`.' },
+    {
+      part: 'Marca',
+      description:
+        'Logo (siempre visible) y nombre (se oculta al colapsar), estilo `title`. El logo se centra en una caja del ancho de los círculos de los ítems.',
+    },
     { part: 'Sección', description: 'Título opcional en `caption` gris y su lista de destinos.' },
     {
       part: 'Ítem',
-      description: 'Ícono de 16 + nombre + conteo opcional, alto de control (44). Activo: fondo `surface-raised` y texto en seminegrita.',
+      description:
+        'Ícono de 16 dentro de un círculo de 44 con fondo `surface-sunken` (como IconButton secondary) + nombre + conteo opcional. Colapsada, el ítem es solo el círculo.',
     },
-    { part: 'Pie', description: 'Usuario actual (Avatar + nombre) y el botón de colapsar.' },
+    { part: 'Pie', description: 'Usuario actual (Avatar + nombre) y el botón circular de colapsar (IconButton secondary de 44).' },
   ],
   variants: [
     { name: 'expandida', description: 'Ancho `size.sidebar` (248), con nombres.', whenToChoose: 'Por defecto.' },
@@ -41,9 +46,13 @@ export const sidebarMeta: ComponentMeta = {
   ],
   states: [
     { name: 'default', description: 'Ítems en `text-muted`.' },
-    { name: 'hover', description: 'Fondo `surface-hover` y texto `text`.' },
+    { name: 'hover', description: 'El círculo pasa a `surface-raised` y el ícono y el nombre a `text`.' },
     { name: 'focus', description: 'Anillo de foco visible alrededor del ítem.' },
-    { name: 'actual', description: '`aria-current="page"`, fondo `surface-raised`, texto `text` en seminegrita. Nunca accent.' },
+    {
+      name: 'actual',
+      description:
+        '`aria-current="page"`: círculo invertido (`surface-inverse` con ícono `text-inverse`) y nombre en `text` seminegrita. Nunca accent.',
+    },
     { name: 'colapsada', description: 'Nombres, títulos y conteos quedan solo para lector de pantalla.' },
   ],
   behavior: {
@@ -67,7 +76,7 @@ export const sidebarMeta: ComponentMeta = {
     notes: ['Colapsada, los nombres siguen disponibles para lector de pantalla y como `title` al pasar el mouse.'],
   },
   colorRules: {
-    accent: 'Nunca: el destino actual se marca con fondo y peso, no con accent.',
+    accent: 'Nunca: el destino actual se marca con el círculo invertido y el peso, no con accent.',
     danger: 'Nunca. Un conteo de vencidas no va en coral aquí; el detalle vive en la vista de tareas.',
   },
   tokens: [
@@ -75,7 +84,7 @@ export const sidebarMeta: ComponentMeta = {
     { name: 'sidebar.background / radius / padding / gap', description: 'Panel.' },
     { name: 'sidebar.brand.*', description: 'Marca.' },
     { name: 'sidebar.section.*', description: 'Títulos de sección y espacio entre ítems.' },
-    { name: 'sidebar.item.* / item.active.* / item.count.*', description: 'Ítems, actual y conteo.' },
+    { name: 'sidebar.item.* / item.icon-box.* / item.active.* / item.count.*', description: 'Ítems, círculo del ícono, actual y conteo.' },
     { name: 'sidebar.transition-duration / transition-easing', description: 'Animación al colapsar.' },
   ],
   composition: [

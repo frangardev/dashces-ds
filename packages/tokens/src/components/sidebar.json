@@ -33,7 +33,8 @@
       },
       "padding-x": {
         "$type": "dimension",
-        "$value": "{space.2}"
+        "$value": "{space.0}",
+        "$description": "La marca se alinea con los círculos de los ítems."
       },
       "typography": {
         "$type": "typography",
@@ -47,8 +48,7 @@
     "section": {
       "gap": {
         "$type": "dimension",
-        "$value": "{space.1}",
-        "$description": "Espacio entre ítems."
+        "$value": "{space.2}"
       },
       "label": {
         "typography": {
@@ -61,7 +61,7 @@
         },
         "padding-x": {
           "$type": "dimension",
-          "$value": "{space.4}"
+          "$value": "{space.1}"
         },
         "padding-bottom": {
           "$type": "dimension",
@@ -74,17 +74,14 @@
         "$type": "dimension",
         "$value": "{size.control}"
       },
-      "padding-x": {
-        "$type": "dimension",
-        "$value": "{space.4}"
-      },
       "gap": {
         "$type": "dimension",
         "$value": "{space.3}"
       },
       "radius": {
         "$type": "dimension",
-        "$value": "{radius.control}"
+        "$value": "{radius.pill}",
+        "$description": "Forma del anillo de foco del ítem."
       },
       "typography": {
         "$type": "typography",
@@ -97,10 +94,6 @@
       "text-hover": {
         "$type": "color",
         "$value": "{color.text}"
-      },
-      "background-hover": {
-        "$type": "color",
-        "$value": "{color.surface-hover}"
       },
       "icon-size": {
         "$type": "dimension",
@@ -121,10 +114,14 @@
         }
       },
       "active": {
-        "background": {
+        "icon-box-background": {
           "$type": "color",
-          "$value": "{color.surface-raised}",
-          "$description": "Ítem de la página actual. Nunca accent."
+          "$value": "{color.surface-inverse}",
+          "$description": "El destino actual: círculo invertido, como en la referencia. Nunca accent."
+        },
+        "icon": {
+          "$type": "color",
+          "$value": "{color.text-inverse}"
         },
         "text": {
           "$type": "color",
@@ -133,6 +130,39 @@
         "typography": {
           "$type": "typography",
           "$value": "{typography.label-strong}"
+        }
+      },
+      "padding-end": {
+        "$type": "dimension",
+        "$value": "{space.4}",
+        "$description": "Espacio a la derecha del conteo."
+      },
+      "icon-box": {
+        "size": {
+          "$type": "dimension",
+          "$value": "{size.control}",
+          "$description": "Círculo del ícono, igual al alto del ítem: colapsada, el ítem es solo este círculo."
+        },
+        "radius": {
+          "$type": "dimension",
+          "$value": "{radius.pill}"
+        },
+        "background": {
+          "$type": "color",
+          "$value": "{color.surface-sunken}",
+          "$description": "Mismo tono que IconButton secondary."
+        },
+        "background-hover": {
+          "$type": "color",
+          "$value": "{color.surface-raised}"
+        },
+        "icon": {
+          "$type": "color",
+          "$value": "{color.text-muted}"
+        },
+        "icon-hover": {
+          "$type": "color",
+          "$value": "{color.text}"
         }
       }
     },

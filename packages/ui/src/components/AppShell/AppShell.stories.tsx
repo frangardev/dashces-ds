@@ -46,7 +46,7 @@ function Demo() {
       }
       sidebar={
         <Sidebar
-          brand={{ name: 'Estudio Norte', logo: <Avatar name="Estudio Norte" decorative /> }}
+          brand={{ name: 'Estudio Norte', logo: <Avatar name="Estudio Norte" size="lg" decorative /> }}
           sections={sections}
           currentId={current}
           onNavigate={(item) => setCurrent(item.id)}
