@@ -1,0 +1,53 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Guías/Uso con IA" />
+
+# Uso con IA
+
+El sistema se documenta una sola vez (tokens, metadata de cada componente y JSDoc) y de ahí salen cuatro
+piezas para que un agente construya pantallas que respetan el sistema.
+
+## 1. Servidor MCP de Storybook
+
+Storybook expone un servidor MCP en `/mcp` con la documentación de cada componente: la metadata de uso
+(cuándo usarlo y cuándo no, variantes, estados, accesibilidad, reglas de color), sus props y el código de
+cada story. También estas guías, la de temas y los patrones.
+
+```bash
+# Claude Code, con Storybook corriendo (npm run storybook)
+claude mcp add --transport http dashces-storybook http://localhost:6006/mcp
+```
+
+Herramientas principales: `docs-list` (todos los componentes y guías), `docs-show` (un componente o guía
+por id, por ejemplo `base-button`) y `docs-show-story` (el código de una story). El depurador de manifiestos
+está en `/manifests/components.html`.
+
+## 2. Skill `dashces`
+
+`ai/skills/dashces/` es una skill lista para copiar al proyecto de la app (en Claude Code,
+`.claude/skills/dashces/`). Su `SKILL.md` trae la instalación, las reglas y el índice de componentes, y
+carga bajo demanda una referencia por componente (con props), los tokens y clases, el código de los patrones,
+la guía de temas y las reglas de lint. No necesita Storybook corriendo.
+
+## 3. `DESIGN.md`
+
+`ai/DESIGN.md` describe el sistema en el formato abierto DESIGN.md: los tokens de cada tema en el front matter
+y la guía (colores, tipografía, layout, formas, movimiento, contenido, componentes, sí y no) en secciones.
+Sirve para herramientas y agentes que leen ese formato; sus referencias `@skills/…` apuntan a la skill.
+
+## 4. `@dashces/eslint-plugin`
+
+Revisa el código que escribe el agente (o una persona): valores arbitrarios de Tailwind, colores de la
+paleta de Tailwind, colores escritos a mano, estilos inline con decisiones visuales y elementos sueltos que
+deberían ser componentes. Las reglas están en "Guías/Reglas de lint".
+
+```js
+// eslint.config.js
+import dashces from '@dashces/eslint-plugin';
+export default [dashces.configs.recommended];
+```
+
+## Cómo se mantiene
+
+Nada de `ai/` se edita a mano. `npm run ai:generate` lo regenera desde los tokens, los `.meta.ts`, el
+JSDoc de los componentes, los patrones y el plugin; CI corre `npm run ai:check` y falla si algo quedó viejo.

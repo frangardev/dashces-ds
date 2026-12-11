@@ -8,7 +8,7 @@ import { HeroPanel } from '../HeroPanel/HeroPanel';
 import { IconButton } from '../IconButton/IconButton';
 import { ProgressBar } from '../ProgressBar/ProgressBar';
 import type { TaskStatus } from '../TaskCheck/TaskCheck';
-import { TaskGroup, TaskRow, type TaskRowProps } from './TaskRow';
+import { TaskGroup, TaskRow } from './TaskRow';
 
 const meta = {
   title: 'Compuestos/TaskRow',
@@ -35,14 +35,12 @@ const meta = {
 export default meta;
 type Story = StoryObj<typeof meta>;
 
-const inGroup = (label: string, tone: 'overdue' | 'today' | 'upcoming') => (args: TaskRowProps) => (
-  <TaskGroup label={label} tone={tone}>
-    <TaskRow {...args} />
-  </TaskGroup>
-);
-
 export const Pending: Story = {
-  render: inGroup('Hoy', 'today'),
+  render: (args) => (
+    <TaskGroup label="Hoy" tone="today">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
   play: async ({ canvas, userEvent, args }) => {
     await userEvent.click(canvas.getByRole('checkbox', { name: 'Completar: Llamada de diagnóstico' }));
     await expect(args.onDoneChange).toHaveBeenCalledWith(true);
@@ -58,7 +56,11 @@ export const Overdue: Story = {
     status: 'overdue',
     action: { icon: FileText, label: 'Abrir propuesta de Nova Logística' },
   },
-  render: inGroup('Vencidas', 'overdue'),
+  render: (args) => (
+    <TaskGroup label="Vencidas" tone="overdue">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
   play: async ({ canvas }) => {
     await expect(canvas.getByRole('heading', { name: 'Vencidas' })).toBeInTheDocument();
     await expect(canvas.getByRole('checkbox', { name: 'Completar: Enviar propuesta a Nova Logística (vencida)' })).not.toBeChecked();
@@ -73,7 +75,11 @@ export const Done: Story = {
     status: 'done',
     action: { icon: FileText, label: 'Abrir cotización de Aula Norte' },
   },
-  render: inGroup('Hoy', 'today'),
+  render: (args) => (
+    <TaskGroup label="Hoy" tone="today">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
   play: async ({ canvas, userEvent, args }) => {
     await expect(canvas.getByText('Hecha')).toBeVisible();
     const check = canvas.getByRole('checkbox', { name: 'Completar: Enviar cotización a Aula Norte' });
@@ -91,14 +97,22 @@ export const Upcoming: Story = {
     dueEmphasis: false,
     action: { icon: ClipboardList, label: 'Abrir diagnóstico de Orbe Salud' },
   },
-  render: inGroup('Lunes 18', 'upcoming'),
+  render: (args) => (
+    <TaskGroup label="Lunes 18" tone="upcoming">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
 };
 
 const onAction = fn();
 
 export const ActionKeyboard: Story = {
   args: { action: { icon: Phone, label: 'Llamar a Pago Claro', onClick: onAction } },
-  render: inGroup('Hoy', 'today'),
+  render: (args) => (
+    <TaskGroup label="Hoy" tone="today">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
   play: async ({ canvas, userEvent, args }) => {
     onAction.mockClear();
     await userEvent.tab();
@@ -122,12 +136,20 @@ export const LongTexts: Story = {
     dueEmphasis: false,
     action: { icon: MessageCircle, label: 'Escribir a Clínica Vértice' },
   },
-  render: inGroup('Vencidas', 'overdue'),
+  render: (args) => (
+    <TaskGroup label="Vencidas" tone="overdue">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
 };
 
 export const MinimalRow: Story = {
   args: { meta: undefined, due: undefined, action: undefined, title: 'Revisar notas de la reunión' },
-  render: inGroup('Hoy', 'today'),
+  render: (args) => (
+    <TaskGroup label="Hoy" tone="today">
+      <TaskRow {...args} />
+    </TaskGroup>
+  ),
 };
 
 // ---------- Widget completo, como referencias/widget-proximos-pasos.jpg ----------

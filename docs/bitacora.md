@@ -162,3 +162,52 @@
 - Tokens de componente: se quitan `item.padding-x`, `item.background-hover` y `item.active.background`; se agregan `item.padding-end`, `item.icon-box.{size,radius,background,background-hover,icon,icon-hover}` y `item.active.{icon-box-background,icon}`; `item.radius` pasa a `radius.pill`, `section.gap` a `space.2`. Sin semánticos nuevos.
 - En los ejemplos, logo y avatar del pie usan Avatar `lg` (44), y el pie se muestra en todas las stories.
 - **Pruebas:** `npm test` → 608 en verde. Cobertura `packages/ui`: 99.45 % sentencias, 98.89 % ramas, 99.54 % funciones, 99.84 % líneas. Lint, typecheck, docs:check y build en verde.
+
+## Paso 6: capa para la IA — inicio (2026-12-11 17:07)
+- Plan: reglas de `@dashces/eslint-plugin` para apps consumidoras; generador de `ai/DESIGN.md` siguiendo el formato abierto DESIGN.md (Google Labs, versión alpha: front matter YAML con tokens + secciones en orden fijo); skill generada desde la metadata, con una referencia por componente que incluye sus props (leídas de los tipos con la API de TypeScript); revisar en el depurador de manifiestos (`/manifests/components.html`) y en `/mcp` que el MCP de Storybook expone componentes y metadata.
+
+## Paso 6: capa para la IA — fin (2026-12-11 17:30)
+- **`@dashces/eslint-plugin`**: cinco reglas y `configs.recommended` (todas en error):
+  - `no-arbitrary-values`: `p-[13px]`, y `x-(--var)` si la variable no es `--ds-*`.
+  - `no-default-palette`: `bg-gray-800`, `text-white`.
+  - `no-raw-colors`: hex, `rgb()`, `oklch()`, nombres CSS, en estilos inline y atributos SVG.
+  - `no-style-values`: estilos inline con decisiones visuales.
+  - `prefer-components`: `<button>`, `<table>`, `<input>`, `<select>`, `<textarea>`, `<dialog>` y `<progress>` sueltos, con el componente que toca.
+  - Leen `className`/`class` y los helpers `clsx`, `cn`, `cva`, `tv`, etc.
+  - Los patrones de Storybook se revisan con la configuración recomendada, como si fueran una app.
+- **`npm run ai:generate`** (`scripts/generate-ai.mjs`) escribe `ai/`:
+  - `DESIGN.md`: formato abierto DESIGN.md alpha. Front matter con los tokens de cada tema y tokens de componente mapeados a sus propiedades; secciones en el orden del formato.
+  - `skills/dashces/`: `SKILL.md` con instalación, reglas e índice, más referencias que se cargan bajo demanda: una por componente con props desde los tipos, tokens y clases, código de los patrones, guía de temas y reglas de lint.
+  - La página de Storybook "Guías/Reglas de lint".
+  - `ai:check` va en CI y `ai/` queda fuera de prettier porque es generado.
+- Nueva guía escrita a mano: "Guías/Uso con IA" (MCP, skill, DESIGN.md, plugin).
+- **MCP de Storybook revisado** en `/mcp`, versión 11.0.5:
+  - `docs-list` lista los 31 componentes, Tokens, Patrones, Comparación y las guías.
+  - `docs-show` de un componente trae JSDoc, props, código de stories y el texto completo de su `.mdx`: cuándo usarlo y cuándo no, estados, reglas de color, tokens.
+- **Depurador de manifiestos** (`/manifests/components.html`):
+  - Marcaba 7 errores en las stories de TaskRow: `render: inGroup(...)` no es una función en línea y el manifiesto no puede extraer el código. Ahora cada `render` va escrito en línea.
+  - Quedan dos avisos sin efecto. Tokens, Patrones y Comparación salen como "sin componente", porque no documentan uno. 20 snippets salen incompletos cuando usan datos o callbacks definidos fuera de la story.
+  - El build estático publica `manifests/components.json` con las 34 entradas y su MDX.
+
+**Decisiones**
+- DESIGN.md sigue el formato abierto, para que lo lean herramientas que ya lo entienden: títulos de sección en inglés, como pide el formato, y contenido en español. Sus referencias `@skills/…` apuntan a la skill.
+- Movimiento derivado de duración y curva: cambio de estado, entrada de elemento, entrada de superficie y giro.
+- Las props salen de los tipos con la API de TypeScript, solo los miembros propios de cada `*Props`. El texto de uso sale de `.meta.ts`, que es la misma fuente que los `.mdx`.
+
+**Problemas**
+- El linter oficial (`npx @google/design.md lint`) no se corrió: descargar y ejecutar un paquete externo requiere aprobación. En su lugar, `scripts/test/ai.test.mjs` verifica:
+  - las claves del front matter
+  - los formatos de color, dimensión y tipografía
+  - que cada `{referencia}` resuelva
+  - el orden de las secciones
+  - que existan las referencias `@`
+  - los enlaces de la skill
+- En dev con `docgenServer`, `/manifests/components.json` no existe (solo en el build); el MCP lo resuelve por su cuenta.
+- El nombre en el manifiesto de `RecordTable` sale como `RecordTable<Company>` por el genérico de la story; es cosmético y se deja.
+
+**Pruebas:** `npm test` → 692 en verde, 103 archivos:
+- 76 del plugin
+- 8 de `ai/`
+- las stories en los dos temas, sin violaciones de a11y
+
+Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % funciones, 99.73 % líneas. Del plugin solo: 94.89 / 87.23 / 100 / 98.46. Lint, typecheck, prettier, docs:check, ai:check y build en verde.

@@ -6,10 +6,8 @@
 //   npm run docs:check           falla si algún .mdx está desactualizado (CI)
 import fs from 'node:fs';
 import path from 'node:path';
-import { pathToFileURL } from 'node:url';
+import { loadComponents } from './lib/components.mjs';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
-const COMPONENTS = path.join(ROOT, 'packages/ui/src/components');
 const check = process.argv.includes('--check');
 
 // Escapa texto para MDX fuera de los fragmentos `código`.
@@ -145,30 +143,18 @@ export function render(meta, storiesFile) {
   return s.join('\n');
 }
 
-const folders = fs.readdirSync(COMPONENTS, { withFileTypes: true }).filter((d) => d.isDirectory());
 const stale = [];
 let count = 0;
-for (const dir of folders) {
-  const folder = path.join(COMPONENTS, dir.name);
-  const metaFile = path.join(folder, `${dir.name}.meta.ts`);
-  if (!fs.existsSync(metaFile)) {
-    stale.push(`${dir.name}: falta ${dir.name}.meta.ts`);
-    continue;
-  }
-  const mod = await import(pathToFileURL(metaFile).href);
-  const metas = Object.values(mod).filter((v) => v && typeof v === 'object' && 'whenToUse' in v);
-  if (metas.length !== 1) {
-    stale.push(`${dir.name}: el .meta.ts debe exportar una sola metadata`);
-    continue;
-  }
-  const meta = metas[0];
-  const storiesFile = `${dir.name}.stories`;
-  if (!fs.existsSync(path.join(folder, `${storiesFile}.tsx`))) stale.push(`${dir.name}: falta ${storiesFile}.tsx`);
+for (const { dir, folder, meta, problems } of await loadComponents()) {
+  stale.push(...problems);
+  if (!meta || problems.length) continue;
+  const storiesFile = `${dir}.stories`;
+  if (!fs.existsSync(path.join(folder, `${storiesFile}.tsx`))) stale.push(`${dir}: falta ${storiesFile}.tsx`);
   const out = render(meta, storiesFile);
-  const target = path.join(folder, `${dir.name}.mdx`);
+  const target = path.join(folder, `${dir}.mdx`);
   const current = fs.existsSync(target) ? fs.readFileSync(target, 'utf8') : null;
   if (current !== out) {
-    if (check) stale.push(`${dir.name}: ${dir.name}.mdx está desactualizado`);
+    if (check) stale.push(`${dir}: ${dir}.mdx está desactualizado`);
     else fs.writeFileSync(target, out);
   }
   count++;

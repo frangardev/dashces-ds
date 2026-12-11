@@ -4,4 +4,11 @@
 npm install -D @dashces/eslint-plugin
 ```
 
-Las reglas llegan en el paso 6. La documentación de uso vive en Storybook y en `ai/`.
+```js
+// eslint.config.js
+import dashces from '@dashces/eslint-plugin';
+
+export default [dashces.configs.recommended];
+```
+
+Requiere ESLint 9 o superior (flat config). La documentación de las reglas vive en Storybook y en `ai/`.

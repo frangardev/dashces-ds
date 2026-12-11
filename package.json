@@ -25,7 +25,11 @@
     "prestorybook": "npm run tokens:build && npm run docs:generate",
     "storybook": "npm run dev -w @dashces/storybook",
     "build": "npm run tokens:build && npm run build -w @dashces/ui && npm run build -w @dashces/storybook",
-    "now": "node scripts/now.mjs"
+    "now": "node scripts/now.mjs",
+    "ai:generate": "node scripts/generate-ai.mjs",
+    "ai:check": "node scripts/generate-ai.mjs --check",
+    "preai:generate": "npm run tokens:build",
+    "preai:check": "npm run tokens:build"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

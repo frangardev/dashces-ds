@@ -2,5 +2,21 @@
   "name": "@dashces/eslint-plugin",
   "version": "0.0.0",
   "type": "module",
-  "main": "./src/index.js"
+  "main": "./src/index.js",
+  "description": "Reglas de ESLint para apps que usan ds-dashces: tokens en vez de valores sueltos y componentes del sistema en vez de elementos sueltos.",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "peerDependencies": {
+    "eslint": ">=9"
+  },
+  "keywords": [
+    "eslint",
+    "eslintplugin",
+    "design-system",
+    "tailwindcss"
+  ]
 }

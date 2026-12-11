@@ -18,7 +18,7 @@ export default defineConfig({
   test: {
     coverage: {
       provider: 'v8',
-      include: ['packages/ui/src/**/*.{ts,tsx}'],
+      include: ['packages/ui/src/**/*.{ts,tsx}', 'packages/eslint-plugin/src/**/*.js'],
       exclude: ['**/*.stories.tsx', '**/*.test.tsx', '**/*.mdx', '**/index.ts', '**/meta/types.ts'],
       thresholds: { statements: 90, branches: 90, functions: 90, lines: 90 },
       reporter: ['text', 'html', 'json-summary'],
@@ -31,6 +31,20 @@ export default defineConfig({
           include: ['packages/ui/src/**/*.test.{ts,tsx}', 'packages/ui/test/**/*.test.{ts,tsx}'],
           setupFiles: ['packages/ui/test/setup.ts'],
           browser: browser(),
+        },
+      },
+      {
+        test: {
+          name: 'eslint-plugin',
+          include: ['packages/eslint-plugin/test/**/*.test.js'],
+          environment: 'node',
+        },
+      },
+      {
+        test: {
+          name: 'ai',
+          include: ['scripts/test/**/*.test.mjs'],
+          environment: 'node',
         },
       },
       {
