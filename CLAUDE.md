@@ -11,15 +11,15 @@ El plan de trabajo por pasos está en `docs/PLAN.md`.
 ## Entorno
 
 - Windows. Usa **npm** (workspaces). Los scripts deben funcionar en Windows: nada exclusivo de bash; para utilidades usa scripts de Node.
-- Node LTS, TypeScript estricto, ESM.
+- Node 26 o superior (npm 11), TypeScript 6.0 estricto (typescript-eslint aún no soporta TS 7; subir cuando lo haga), ESM.
 
 ## Stack
 
-- React 19. Íconos con `lucide-react`, trazo 1.5.
-- Tailwind CSS v4 para el estilo de los componentes. Las utilidades salen del `@theme` generado desde los tokens.
-- Storybook 10.3 o superior (React + Vite) con `@storybook/addon-mcp`, `@storybook/addon-a11y` y `@storybook/addon-vitest`.
+- React 19.3. Íconos con `lucide-react`, trazo 1.5.
+- Tailwind CSS 4.3 (`@tailwindcss/vite`) para el estilo de los componentes. Las utilidades salen del `@theme` generado desde los tokens.
+- Storybook 11 (React + Vite) con `@storybook/addon-mcp`, `@storybook/addon-a11y` y `@storybook/addon-vitest`.
 - Pruebas: Vitest (modo navegador con Playwright para las stories), Testing Library y `storybook/test` para las play functions.
-- Build de paquetes con tsup o Vite en modo librería. Los tipos `.d.ts` conservan el JSDoc.
+- Build de paquetes con tsup 9 o Vite en modo librería. Los tipos `.d.ts` conservan el JSDoc.
 - CI con GitHub Actions: lint, typecheck, pruebas, generación de docs y build en cada push.
 
 ## Estructura
