@@ -57,7 +57,7 @@ describe('ai/DESIGN.md', () => {
       expect(v, name).toMatch(/^(#[0-9a-f]{3,8}|rgba?\(.+\)|oklch\(.+\))$/i);
     }
     for (const section of ['rounded', 'spacing']) {
-      for (const [name, v] of leaves(tokens[section])) expect(String(v), `${section}.${name}`).toMatch(/^-?\d*\.?\d+(px|em|rem)?$/);
+      for (const [name, v] of leaves(tokens[section])) expect(String(v), `${section}.${name}`).toMatch(/^-?\d*\.?\d+(px|em|rem)$/);
     }
     const typos = (tree) => Object.values(tree).flatMap((v) => ('fontFamily' in v ? [v] : typos(v)));
     for (const t of typos(tokens.typography)) {

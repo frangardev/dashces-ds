@@ -107,10 +107,15 @@ const colors = perTheme((theme) => Object.fromEntries(byGroup('color').map(([n])
 const typography = perTheme((theme) =>
   Object.fromEntries(byGroup('typography').map(([n]) => [leaf(n, 'typography'), typo(valueIn(theme, n))])),
 );
-const rounded = perTheme((theme) => Object.fromEntries(byGroup('radius').map(([n]) => [leaf(n, 'radius'), valueIn(theme, n)])));
+// DESIGN.md exige unidad en toda medida: un 0 suelto se escribe 0px.
+const dimensionIn = (theme, name) => {
+  const value = valueIn(theme, name);
+  return /^-?\d*\.?\d+$/.test(String(value)) ? `${value}px` : value;
+};
+const rounded = perTheme((theme) => Object.fromEntries(byGroup('radius').map(([n]) => [leaf(n, 'radius'), dimensionIn(theme, n)])));
 const spacing = perTheme((theme) => ({
-  ...Object.fromEntries(byGroup('space').map(([n]) => [leaf(n, 'space'), valueIn(theme, n)])),
-  size: Object.fromEntries(byGroup('size').map(([n]) => [leaf(n, 'size'), valueIn(theme, n)])),
+  ...Object.fromEntries(byGroup('space').map(([n]) => [leaf(n, 'space'), dimensionIn(theme, n)])),
+  size: Object.fromEntries(byGroup('size').map(([n]) => [leaf(n, 'size'), dimensionIn(theme, n)])),
 }));
 
 // Movimiento por propósito, a partir de las duraciones y curvas del tema.

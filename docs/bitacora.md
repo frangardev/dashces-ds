@@ -211,3 +211,13 @@
 - las stories en los dos temas, sin violaciones de a11y
 
 Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % funciones, 99.73 % líneas. Del plugin solo: 94.89 / 87.23 / 100 / 98.46. Lint, typecheck, prettier, docs:check, ai:check y build en verde.
+
+## Paso 6: validador oficial de DESIGN.md (2026-12-11 17:37)
+- Con permiso, se corrió `npx @google/design.md lint ai/DESIGN.md` (v0.5.0).
+- 2 errores: `rounded.none` valía `0` y el formato exige unidad en toda medida. El generador ahora escribe `0px` en radios, espaciado y tamaños, y `ai.test.mjs` exige la unidad (antes aceptaba el `0` suelto).
+- Resultado: 0 errores, 59 advertencias `orphaned-tokens` y 1 info.
+- Las advertencias son esperadas y no se corrigen:
+  - Los componentes del formato solo describen fondo, texto, tipografía, radio, padding y tamaños, así que colores de gráfica, bordes, anillo de foco y scrim no tienen dónde referenciarse.
+  - Los componentes apuntan al tema por defecto, así que todo `dashces-light` queda sin referencia.
+- No se agrega a CI: sería una dependencia externa nueva; la prueba propia cubre la estructura.
+- **Pruebas:** `ai` → 8 en verde; prettier, lint y ai:check en verde.

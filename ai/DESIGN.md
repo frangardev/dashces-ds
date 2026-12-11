@@ -213,7 +213,7 @@ typography:
       letterSpacing: "0px"
 rounded:
   dashces-dark:
-    none: "0"
+    none: "0px"
     checkbox: "4px"
     row: "16px"
     panel: "22px"
@@ -222,7 +222,7 @@ rounded:
     swatch: "3px"
     control: "999px"
   dashces-light:
-    none: "0"
+    none: "0px"
     checkbox: "3px"
     row: "8px"
     panel: "8px"
@@ -231,7 +231,7 @@ rounded:
     swatch: "2px"
     control: "8px"
 spacing:
-  "0": "0"
+  "0": "0px"
   "1": "4px"
   "2": "8px"
   "3": "12px"
