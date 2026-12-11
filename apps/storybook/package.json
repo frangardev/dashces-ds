@@ -1,0 +1,10 @@
+{
+  "name": "@dashces/storybook",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "build": "storybook build"
+  },
+  "dependencies": { "@dashces/ui": "*", "@dashces/tokens": "*" }
+}

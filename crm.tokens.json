@@ -1,0 +1,791 @@
+{
+  "$description": "Tokens del design system del CRM de servicios (Sistema Studio). Formato DTCG 2025.10. Tema único: oscuro.",
+  "primitive": {
+    "$description": "Valores base. Los componentes nunca usan primitivos directamente: usan los tokens semánticos.",
+    "color": {
+      "$type": "color",
+      "neutral": {
+        "0": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "alpha": 1,
+            "hex": "#FFFFFF"
+          }
+        },
+        "50": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9608,
+              0.9608,
+              0.9608
+            ],
+            "alpha": 1,
+            "hex": "#F5F5F5"
+          }
+        },
+        "400": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.549,
+              0.549,
+              0.549
+            ],
+            "alpha": 1,
+            "hex": "#8C8C8C"
+          }
+        },
+        "500": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4314,
+              0.4314,
+              0.4314
+            ],
+            "alpha": 1,
+            "hex": "#6E6E6E"
+          }
+        },
+        "600": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.2902,
+              0.2902,
+              0.2902
+            ],
+            "alpha": 1,
+            "hex": "#4A4A4A"
+          }
+        },
+        "700": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.2275,
+              0.2275,
+              0.2275
+            ],
+            "alpha": 1,
+            "hex": "#3A3A3A"
+          }
+        },
+        "800": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.149,
+              0.149,
+              0.149
+            ],
+            "alpha": 1,
+            "hex": "#262626"
+          }
+        },
+        "850": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1216,
+              0.1216,
+              0.1216
+            ],
+            "alpha": 1,
+            "hex": "#1F1F1F"
+          }
+        },
+        "900": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1098,
+              0.1098,
+              0.1098
+            ],
+            "alpha": 1,
+            "hex": "#1C1C1C"
+          }
+        },
+        "925": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0863,
+              0.0863,
+              0.0863
+            ],
+            "alpha": 1,
+            "hex": "#161616"
+          }
+        },
+        "950": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.0667,
+              0.0667,
+              0.0667
+            ],
+            "alpha": 1,
+            "hex": "#111111"
+          }
+        }
+      },
+      "amber": {
+        "400": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.9608,
+              0.698,
+              0.2902
+            ],
+            "alpha": 1,
+            "hex": "#F5B24A"
+          }
+        }
+      },
+      "coral": {
+        "400": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              1.0,
+              0.5098,
+              0.4431
+            ],
+            "alpha": 1,
+            "hex": "#FF8271"
+          }
+        }
+      }
+    }
+  },
+  "color": {
+    "$type": "color",
+    "canvas": {
+      "$value": "{primitive.color.neutral.800}",
+      "$description": "Fondo de la página."
+    },
+    "surface": {
+      "$value": "{primitive.color.neutral.950}",
+      "$description": "Tarjetas y widgets."
+    },
+    "surface-raised": {
+      "$value": "{primitive.color.neutral.800}",
+      "$description": "Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo."
+    },
+    "surface-sunken": {
+      "$value": "{primitive.color.neutral.900}",
+      "$description": "Círculos de íconos, campos de búsqueda, chips."
+    },
+    "surface-hover": {
+      "$value": "{primitive.color.neutral.925}",
+      "$description": "Fila o elemento bajo el cursor."
+    },
+    "surface-inverse": {
+      "$value": "{primitive.color.neutral.50}",
+      "$description": "Botón primario, pills de valor, check completado."
+    },
+    "border": {
+      "$value": "{primitive.color.neutral.850}",
+      "$description": "Divisores dentro de tarjetas."
+    },
+    "border-strong": {
+      "$value": "{primitive.color.neutral.600}",
+      "$description": "Bordes de controles: checks, inputs."
+    },
+    "text": {
+      "$value": "{primitive.color.neutral.50}",
+      "$description": "Texto principal."
+    },
+    "text-muted": {
+      "$value": "{primitive.color.neutral.400}",
+      "$description": "Texto secundario, metadatos, etiquetas."
+    },
+    "text-faint": {
+      "$value": "{primitive.color.neutral.500}",
+      "$description": "Texto deshabilitado, completado o sin dato."
+    },
+    "text-inverse": {
+      "$value": "{primitive.color.neutral.950}",
+      "$description": "Texto sobre surface-inverse o sobre accent."
+    },
+    "accent": {
+      "$value": "{primitive.color.amber.400}",
+      "$description": "Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales."
+    },
+    "danger": {
+      "$value": "{primitive.color.coral.400}",
+      "$description": "Coral. SOLO para estados vencidos o negativos (tarea vencida, seguimiento atrasado)."
+    }
+  },
+  "chart": {
+    "$description": "Texturas de gráficas. Cada categoría o etapa usa una textura distinta en lugar de un color. El orden va de la más clara a la más oscura. La forma del patrón está en $extensions.",
+    "texture": {
+      "1": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.8392,
+              0.8392,
+              0.8392
+            ],
+            "alpha": 1,
+            "hex": "#D6D6D6"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1647,
+              0.1647,
+              0.1647
+            ],
+            "alpha": 1,
+            "hex": "#2A2A2A"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "lines",
+            "spacing": 6,
+            "strokeWidth": 1.6,
+            "angle": 45
+          }
+        }
+      },
+      "2": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.7412,
+              0.7412,
+              0.7412
+            ],
+            "alpha": 1,
+            "hex": "#BDBDBD"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.149,
+              0.149,
+              0.149
+            ],
+            "alpha": 1,
+            "hex": "#262626"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "lines",
+            "spacing": 5,
+            "strokeWidth": 1.4,
+            "angle": 0
+          }
+        }
+      },
+      "3": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.651,
+              0.651,
+              0.651
+            ],
+            "alpha": 1,
+            "hex": "#A6A6A6"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1373,
+              0.1373,
+              0.1373
+            ],
+            "alpha": 1,
+            "hex": "#232323"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "dots",
+            "spacing": 6,
+            "radius": 1.35
+          }
+        }
+      },
+      "4": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.5725,
+              0.5725,
+              0.5725
+            ],
+            "alpha": 1,
+            "hex": "#929292"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1294,
+              0.1294,
+              0.1294
+            ],
+            "alpha": 1,
+            "hex": "#212121"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "lines",
+            "spacing": 5,
+            "strokeWidth": 1.3,
+            "angle": 90
+          }
+        }
+      },
+      "5": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.502,
+              0.502,
+              0.502
+            ],
+            "alpha": 1,
+            "hex": "#808080"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1216,
+              0.1216,
+              0.1216
+            ],
+            "alpha": 1,
+            "hex": "#1F1F1F"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "crosshatch",
+            "spacing": 8,
+            "strokeWidth": 1.2,
+            "angle": 45
+          }
+        }
+      },
+      "6": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4392,
+              0.4392,
+              0.4392
+            ],
+            "alpha": 1,
+            "hex": "#707070"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1176,
+              0.1176,
+              0.1176
+            ],
+            "alpha": 1,
+            "hex": "#1E1E1E"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "lines",
+            "spacing": 7,
+            "strokeWidth": 1.3,
+            "angle": -45
+          }
+        }
+      },
+      "7": {
+        "ink": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.4,
+              0.4,
+              0.4
+            ],
+            "alpha": 1,
+            "hex": "#666666"
+          },
+          "$type": "color"
+        },
+        "base": {
+          "$value": {
+            "colorSpace": "srgb",
+            "components": [
+              0.1098,
+              0.1098,
+              0.1098
+            ],
+            "alpha": 1,
+            "hex": "#1C1C1C"
+          },
+          "$type": "color"
+        },
+        "$extensions": {
+          "studio.sistema.pattern": {
+            "kind": "dots",
+            "spacing": 4,
+            "radius": 0.9
+          }
+        }
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": {
+        "$value": [
+          "Inter Tight",
+          "system-ui",
+          "sans-serif"
+        ]
+      }
+    },
+    "weight": {
+      "$type": "fontWeight",
+      "regular": {
+        "$value": 400
+      },
+      "medium": {
+        "$value": 500
+      },
+      "semibold": {
+        "$value": 600
+      },
+      "bold": {
+        "$value": 700
+      }
+    },
+    "size": {
+      "$type": "dimension",
+      "2xs": {
+        "$value": {
+          "value": 12,
+          "unit": "px"
+        }
+      },
+      "xs": {
+        "$value": {
+          "value": 13,
+          "unit": "px"
+        }
+      },
+      "sm": {
+        "$value": {
+          "value": 14,
+          "unit": "px"
+        }
+      },
+      "base": {
+        "$value": {
+          "value": 15,
+          "unit": "px"
+        }
+      },
+      "lg": {
+        "$value": {
+          "value": 20,
+          "unit": "px"
+        }
+      },
+      "2xl": {
+        "$value": {
+          "value": 32,
+          "unit": "px"
+        }
+      },
+      "3xl": {
+        "$value": {
+          "value": 44,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$description": "Número protagonista de un KPI.",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.3xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": 1.09,
+        "letterSpacing": {
+          "value": -1.32,
+          "unit": "px"
+        }
+      }
+    },
+    "headline": {
+      "$description": "Frase principal de un hero: 'Hoy tienes 4 pendientes.'",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.2xl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": 1.125,
+        "letterSpacing": {
+          "value": -0.96,
+          "unit": "px"
+        }
+      }
+    },
+    "title": {
+      "$description": "Título de tarjeta o de página secundaria.",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.lg}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": 1.2,
+        "letterSpacing": {
+          "value": -0.4,
+          "unit": "px"
+        }
+      }
+    },
+    "body": {
+      "$description": "Título de fila, texto principal de listas.",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.base}",
+        "fontWeight": "{font.weight.medium}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "label": {
+      "$description": "Etiquetas de tarjeta, botones, celdas de tabla.",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.sm}",
+        "fontWeight": "{font.weight.medium}",
+        "lineHeight": 1.286,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "caption": {
+      "$description": "Metadatos bajo un título, fechas, conteos.",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.xs}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": 1.385,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    },
+    "micro": {
+      "$description": "Texto dentro de pills y badges.",
+      "$value": {
+        "fontFamily": "{font.family.sans}",
+        "fontSize": "{font.size.2xs}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      }
+    }
+  },
+  "space": {
+    "$type": "dimension",
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      }
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      }
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      }
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      }
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "10": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      }
+    },
+    "12": {
+      "$value": {
+        "value": 48,
+        "unit": "px"
+      }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "Checkbox cuadrado."
+    },
+    "md": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "Filas con hover."
+    },
+    "lg": {
+      "$value": {
+        "value": 22,
+        "unit": "px"
+      },
+      "$description": "Bloque destacado dentro de una tarjeta."
+    },
+    "xl": {
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      },
+      "$description": "Tarjetas y widgets."
+    },
+    "full": {
+      "$value": {
+        "value": 999,
+        "unit": "px"
+      },
+      "$description": "Pills, botones, avatares, íconos circulares."
+    }
+  },
+  "size": {
+    "$type": "dimension",
+    "control": {
+      "$value": {
+        "value": 44,
+        "unit": "px"
+      },
+      "$description": "Altura de inputs y botones; objetivo táctil mínimo."
+    },
+    "control-sm": {
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      },
+      "$description": "Segmentos, tabs, botones de ícono."
+    },
+    "icon-circle": {
+      "$value": {
+        "value": 38,
+        "unit": "px"
+      },
+      "$description": "Círculo de ícono en filas de tareas."
+    },
+    "check": {
+      "$value": {
+        "value": 22,
+        "unit": "px"
+      },
+      "$description": "Check circular de tarea."
+    },
+    "widget": {
+      "$value": {
+        "value": 480,
+        "unit": "px"
+      },
+      "$description": "Ancho base de un widget de una columna."
+    }
+  },
+  "opacity": {
+    "$type": "number",
+    "track": {
+      "$value": 0.1,
+      "$description": "Pista de barras de progreso sobre fondo oscuro."
+    }
+  }
+}
