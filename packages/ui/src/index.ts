@@ -23,4 +23,7 @@ export * from './components/KanbanBoard';
 export * from './components/Drawer';
 export * from './components/Toast';
 export * from './components/EmptyState';
+export * from './components/TextureDefs';
+export * from './components/FunnelChart';
+export * from './components/PieChart';
 export type { ComponentMeta } from './meta/types';

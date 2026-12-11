@@ -382,6 +382,10 @@
     "pill": {
       "$value": "{primitive.radius.full}",
       "$description": "Pills, botones, avatares, íconos circulares."
+    },
+    "swatch": {
+      "$value": "{primitive.radius.xs}",
+      "$description": "Muestra de textura o color en leyendas."
     }
   },
   "size": {
@@ -441,6 +445,22 @@
     "column": {
       "$value": "{primitive.size.288}",
       "$description": "Ancho de columna de tablero (Kanban)."
+    },
+    "chip": {
+      "$value": "{primitive.size.24}",
+      "$description": "Alto de pills pequeñas de dato (conversión del embudo)."
+    },
+    "pie": {
+      "$value": "{primitive.size.200}",
+      "$description": "Diámetro máximo de una gráfica de pastel."
+    },
+    "chart-height": {
+      "$value": "{primitive.size.300}",
+      "$description": "Alto de gráficas de área amplia (embudo)."
+    },
+    "chart-min-width": {
+      "$value": "{primitive.size.680}",
+      "$description": "Ancho mínimo de gráficas con muchas etapas; por debajo hacen scroll horizontal."
     }
   },
   "border": {
@@ -537,5 +557,145 @@
       "$value": "{primitive.stroke.1-5}",
       "$description": "Grosor de trazo de los íconos (lucide)."
     }
+  },
+  "texture": {
+    "1": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.6,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 45,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "2": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 5,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.4,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "3": {
+      "kind": {
+        "$value": "dots",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "dot-radius": {
+        "$type": "number",
+        "$value": 1.35,
+        "$description": "Radio de cada punto, en unidades del SVG."
+      }
+    },
+    "4": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 5,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.3,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 90,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "5": {
+      "kind": {
+        "$value": "crosshatch",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.2,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": 45,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "6": {
+      "kind": {
+        "$value": "lines",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 7,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "stroke-width": {
+        "$type": "number",
+        "$value": 1.3,
+        "$description": "Grosor del trazo, en unidades del SVG."
+      },
+      "angle": {
+        "$type": "number",
+        "$value": -45,
+        "$description": "Dirección de las líneas en grados, sentido antihorario: 0 = horizontales, 90 = verticales, 45 = /, -45 = \\."
+      }
+    },
+    "7": {
+      "kind": {
+        "$value": "dots",
+        "$description": "Forma: lines (líneas paralelas), crosshatch (cuadrícula de líneas) o dots (puntos)."
+      },
+      "spacing": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "Separación entre líneas o puntos, en unidades del SVG."
+      },
+      "dot-radius": {
+        "$type": "number",
+        "$value": 0.9,
+        "$description": "Radio de cada punto, en unidades del SVG."
+      }
+    },
+    "$description": "Geometría de las texturas de gráficas, en unidades del SVG. Un tema puede cambiar forma, separación, grosor y ángulo."
   }
 }

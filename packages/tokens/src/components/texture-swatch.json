@@ -1,0 +1,14 @@
+{
+  "texture-swatch": {
+    "$description": "Muestra de una textura de gráfica (leyendas, fundamentos).",
+    "size": {
+      "$type": "dimension",
+      "$value": "{size.icon-sm}",
+      "$description": "Lado de la muestra en tamaño sm (leyendas)."
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.swatch}"
+    }
+  }
+}

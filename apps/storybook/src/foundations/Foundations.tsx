@@ -1,8 +1,9 @@
 // Vistas de fundamentos. Todo se lee de @dashces/tokens: los nombres y
 // descripciones del JSON generado y los valores vivos de las variables CSS
 // del tema activo (por eso cambian al usar el selector de tema).
-import { useId } from 'react';
 import { tokens, type ThemeName, type TokenEntry } from '@dashces/tokens';
+// Las texturas se dibujan con el mismo componente que usan las gráficas.
+import { TextureSwatch } from '../../../../packages/ui/src/components/TextureDefs/TextureDefs';
 
 type Entries = [string, TokenEntry][];
 const entries = (theme: ThemeName, filter: (name: string, t: TokenEntry) => boolean): Entries =>
@@ -119,10 +120,15 @@ export function Spacing({ theme }: { theme: ThemeName }) {
       />
       <h3 className="text-title">Tamaños</h3>
       <ScaleList
-        items={entries(theme, (n) => n.startsWith('size.') && n !== 'size.widget')}
-        render={(t) => (
-          <span aria-hidden="true" className="rounded-checkbox bg-surface-raised" style={{ width: cssVar(t), height: cssVar(t) }} />
-        )}
+        items={entries(theme, (n) => n.startsWith('size.'))}
+        render={(t) =>
+          // Los tamaños de controles se ven como cuadros; los de áreas (widget, gráficas), como barra.
+          Number.parseFloat(String(t.value)) > 64 ? (
+            <span aria-hidden="true" className="h-4 max-w-full bg-surface-raised" style={{ width: cssVar(t) }} />
+          ) : (
+            <span aria-hidden="true" className="rounded-checkbox bg-surface-raised" style={{ width: cssVar(t), height: cssVar(t) }} />
+          )
+        }
       />
     </Section>
   );
@@ -143,40 +149,7 @@ export function Radii({ theme }: { theme: ThemeName }) {
   );
 }
 
-/** Patrón SVG de una textura, armado solo con tokens chart.texture.N.*. */
-export function TexturePattern({ theme, index, id }: { theme: ThemeName; index: number; id: string }) {
-  const tk = tokens[theme] as Record<string, TokenEntry>;
-  const get = (k: string) => tk[`chart.texture.${index}.${k}`];
-  const num = (k: string) => Number(get(k)?.value ?? 0);
-  const kind = String(get('kind')?.value);
-  const spacing = num('spacing');
-  const ink = `var(${get('ink')!.cssVar as string})`;
-  const base = `var(${get('base')!.cssVar as string})`;
-  const stroke = num('stroke-width');
-  const angle = num('angle');
-  return (
-    <pattern
-      id={id}
-      width={spacing}
-      height={spacing}
-      patternUnits="userSpaceOnUse"
-      patternTransform={angle ? `rotate(${-angle})` : undefined}
-    >
-      <rect width={spacing} height={spacing} style={{ fill: base }} />
-      {kind === 'lines' && <line x1={0} y1={spacing / 2} x2={spacing} y2={spacing / 2} style={{ stroke: ink, strokeWidth: stroke }} />}
-      {kind === 'crosshatch' && (
-        <>
-          <line x1={0} y1={0} x2={0} y2={spacing} style={{ stroke: ink, strokeWidth: stroke }} />
-          <line x1={0} y1={0} x2={spacing} y2={0} style={{ stroke: ink, strokeWidth: stroke }} />
-        </>
-      )}
-      {kind === 'dots' && <circle cx={spacing / 2} cy={spacing / 2} r={num('dot-radius')} style={{ fill: ink }} />}
-    </pattern>
-  );
-}
-
 export function Textures({ theme }: { theme: ThemeName }) {
-  const uid = useId().replace(/:/g, '');
   const indexes = [
     ...new Set(
       Object.keys(tokens[theme])
@@ -199,12 +172,7 @@ export function Textures({ theme }: { theme: ThemeName }) {
             .join(' · ');
           return (
             <li key={i} className="flex flex-col gap-3 rounded-card bg-surface p-card-padding">
-              <svg role="img" aria-label={`Textura ${i}`} className="h-32 w-full rounded-panel">
-                <defs>
-                  <TexturePattern theme={theme} index={i} id={`${uid}-t${i}`} />
-                </defs>
-                <rect width="100%" height="100%" fill={`url(#${uid}-t${i})`} />
-              </svg>
+              <TextureSwatch texture={i} size="fill" label={`Textura ${i}`} className="h-32 rounded-panel" />
               <div className="px-2 pb-2">
                 <Name name={`chart.texture.${i}`} value={geo} />
               </div>

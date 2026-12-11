@@ -316,6 +316,37 @@ export declare const tokens: Record<ThemeName, Record<TokenName, TokenEntry>>;
 `,
 );
 
+// runtime.js: lo poco que los componentes leen desde JS (geometría de SVG que no
+// puede ir en clases). Solo tokens de componente numéricos, de dimensión o de
+// texto; cada uno con su variable CSS (el valor vivo del tema) y el valor del
+// tema por defecto como respaldo (SSR, pruebas sin CSS).
+const RUNTIME_TYPES = new Set(['number', 'dimension', 'string']);
+const runtime = Object.fromEntries(
+  Object.entries(tsData[DEFAULT_THEME])
+    .filter(([, e]) => e.layer === 'component' && RUNTIME_TYPES.has(e.type))
+    .map(([k, e]) => [k, { cssVar: e.cssVar, value: e.value }]),
+);
+fs.writeFileSync(
+  path.join(DIST, 'runtime.js'),
+  `${HEADER.replace('/*', '//').replace(' */', '')}export const runtimeTokens = ${JSON.stringify(runtime, null, 2)};\n`,
+);
+fs.writeFileSync(
+  path.join(DIST, 'runtime.d.ts'),
+  `${HEADER}
+/** Tokens de componente que se leen desde JS: número, dimensión o texto. */
+export type RuntimeTokenName =\n${Object.keys(runtime)
+    .map((n) => `  | ${JSON.stringify(n)}`)
+    .join('\n')};
+export interface RuntimeToken {
+  /** Variable CSS que lo expone; su valor vivo depende del tema activo. */
+  cssVar: string;
+  /** Valor en el tema por defecto (${DEFAULT_THEME}), para cuando la variable no está disponible. */
+  value: string;
+}
+export declare const runtimeTokens: Record<RuntimeTokenName, RuntimeToken>;
+`,
+);
+
 console.log(
   `Tokens: ${themes.length} tema(s), ${baseVars.length} variables, ${tw.length} entradas de @theme → ${path.relative(process.cwd(), DIST)}`,
 );

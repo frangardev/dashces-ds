@@ -94,3 +94,32 @@
 - Pendiente visual menor: en el widget, "Ver todas" se ve en `text-muted` (Button ghost) y en la referencia es blanco. Se resuelve al armar el patrón en el paso 5.
 
 **Pruebas:** `npm test` → 346 en verde (53 archivos; `Introduccion.mdx` se omite porque no tiene stories), sin violaciones de a11y. Cobertura `packages/ui`: 99.57 % sentencias, 98.99 % ramas, 100 % funciones, 100 % líneas. Lint, typecheck, docs:check y build en verde.
+
+## Paso 4: gráficas — inicio (2026-12-11 15:00)
+- Componentes: TextureDefs (+ TextureSwatch), FunnelChart, PieChart (+ ChartLegend).
+- Decisiones del usuario: tokens nuevos aprobados (`size.chart-min-width` 680, `size.chart-height` 300, `size.pie` 200, `size.chip` 24, `radius.swatch` 3, y los de componente `texture-swatch`, `funnel-chart`, `pie-chart`, `chart-legend`); las texturas se dibujan con el grosor completo del token (la referencia dibuja diagonales y cuadrícula en el borde del mosaico y se ven a la mitad); la geometría de las texturas pasa a la capa semántica.
+
+## Paso 4: gráficas — fin (2026-12-11 15:22)
+
+**Hecho**
+- 3 carpetas con sus 6 archivos, exportadas desde `@dashces/ui`: TextureDefs (+ TextureSwatch, `textureFor`, `textureFill`, `textureCount`), FunnelChart (+ `getFunnelSteps`, `getLargestDrop`), PieChart (+ ChartLegend, `getPieArcs`).
+- Geometría de texturas en semánticos `texture.N.kind/spacing/stroke-width/angle/dot-radius` (mismos valores); `chart.texture.N.*` apunta a ellos. Un tema ya puede cambiar sus texturas.
+- Nueva salida `@dashces/tokens/runtime` (21 KB): tokens de componente numéricos, de dimensión o texto con su variable CSS y el valor del tema por defecto. `ui` la usa en vez de `tokens.js` (155 KB y crece con cada tema).
+- `internal/chart.ts`: lectura de tokens del tema activo (`getComputedStyle`), un solo MutationObserver de `data-theme` compartido, `useElementSize` (ResizeObserver) y formatos es-MX.
+- Fundamentos usa `TextureSwatch` (una sola fuente para las texturas); los tamaños grandes se muestran como barra.
+
+**Decisiones**
+- La geometría de un `<pattern>` (width, height, patternTransform) son atributos SVG, no CSS: se lee de las variables CSS del tema activo y, si no existen (SSR, pruebas sin CSS), del tema por defecto. Los colores van con clases de tokens (`fill-chart-texture-N-base`); una prueba verifica que el mapa de clases cubre todas las texturas.
+- FunnelChart: misma geometría que la referencia (tramo recto `plateau` 0.6 + curva), pero la banda de la forma se mide de los textos reales en lugar del 112 fijo, para que otra tipografía no la rompa. Crece con la tarjeta (`min-height`, como `flex:1; min-height:300px` de la referencia). `highlight`: `'largest-drop'` (por defecto) | índice | `'none'`. El scroll horizontal solo se vuelve región enfocable cuando de verdad hay scroll.
+- Accesibilidad: área dibujada con `role="img"` + `aria-label`, y tabla `sr-only` (etapa/categoría, cantidad, conversión o porcentaje); la etapa resaltada se anuncia "(mayor caída)". PieChart acepta `dataTable={false}` cuando ChartLegend ya da las cifras.
+- PieChart resuelve casos que la referencia no: una sola categoría (círculo completo) y total en cero (círculo `pie-chart.empty`).
+- Pequeños ajustes a la escala: padding de pill 9 → 8 (`space.2`), filas de leyenda 7 → 8; encabezados de leyenda en `text-muted` (no `text-faint`, por contraste AA, como en FilterTabs).
+- Ids de stories en ASCII (`id: 'graficas-…'`): Storybook conserva el acento de "Gráficas". `meta.test.ts` respeta `id`.
+- Se consultó la guía de visualización de datos: sus reglas de textura opcional y paleta de color no aplican porque la dirección visual del sistema las define; sí se siguió: máximo 7 categorías, tabla de datos y nombre junto a cada textura. Sin tooltips: la referencia rotula todos los valores.
+
+**Problemas**
+- `size-full` en TextureSwatch `fill` le ganaba al alto del `className` y la muestra empujaba la etiqueta fuera de la tarjeta (visto en captura). `fill` ahora solo da ancho.
+- El puerto 6006 ya tenía un Storybook corriendo; se usó ese para las capturas.
+- `apps/storybook/.tsbuild/` y `packages/tokens/.tsbuild/` seguían versionados: se sacan del índice.
+
+**Pruebas:** `npm test` → 401 en verde (59 archivos), sin violaciones de a11y. Cobertura `packages/ui`: 99.42 % sentencias, 98.75 % ramas, 99.51 % funciones, 99.82 % líneas. Lint, typecheck, docs:check y build en verde.

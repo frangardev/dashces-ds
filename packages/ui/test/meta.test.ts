@@ -15,8 +15,8 @@ const toId = (s: string) =>
 
 const storyIds = new Set<string>();
 for (const mod of Object.values(storyModules)) {
-  const title = (mod.default as { title: string }).title;
-  const base = title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const { title, id } = mod.default as { title: string; id?: string };
+  const base = id ?? title.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   for (const key of Object.keys(mod)) if (key !== 'default') storyIds.add(`${base}--${toId(key)}`);
 }
 

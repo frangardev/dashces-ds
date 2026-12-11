@@ -200,6 +200,12 @@
           "value": 0,
           "unit": "px"
         }
+      },
+      "xs": {
+        "$value": {
+          "value": 3,
+          "unit": "px"
+        }
       }
     },
     "size": {
@@ -239,6 +245,12 @@
           "unit": "px"
         }
       },
+      "24": {
+        "$value": {
+          "value": 24,
+          "unit": "px"
+        }
+      },
       "26": {
         "$value": {
           "value": 26,
@@ -269,15 +281,33 @@
           "unit": "px"
         }
       },
+      "200": {
+        "$value": {
+          "value": 200,
+          "unit": "px"
+        }
+      },
       "288": {
         "$value": {
           "value": 288,
           "unit": "px"
         }
       },
+      "300": {
+        "$value": {
+          "value": 300,
+          "unit": "px"
+        }
+      },
       "480": {
         "$value": {
           "value": 480,
+          "unit": "px"
+        }
+      },
+      "680": {
+        "$value": {
+          "value": 680,
           "unit": "px"
         }
       },

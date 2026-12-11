@@ -1,0 +1,61 @@
+{
+  "chart-legend": {
+    "$description": "Leyenda en tabla de una gráfica: textura, nombre y valores.",
+    "header": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}",
+        "$description": "Encabezados. text-muted y no text-faint: text-faint sobre surface no da contraste AA."
+      },
+      "padding-bottom": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      }
+    },
+    "cell": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{space.2}"
+      },
+      "column-gap": {
+        "$type": "dimension",
+        "$value": "{space.3}"
+      }
+    },
+    "divider": {
+      "$type": "color",
+      "$value": "{color.border}"
+    },
+    "divider-width": {
+      "$type": "dimension",
+      "$value": "{border.width.default}"
+    },
+    "swatch-gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "highlight": {
+      "text": {
+        "$type": "color",
+        "$value": "{color.accent}",
+        "$description": "Celda del dato clave (la mejor tasa de cierre). Máximo una por leyenda."
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm-strong}"
+      }
+    }
+  }
+}
