@@ -136,6 +136,10 @@
     "accent-border": {
       "$value": "{primitive.color.amber.400-a40}",
       "$description": "Borde de elementos accent (SignalBadge). Mismas reglas que accent."
+    },
+    "scrim": {
+      "$value": "{primitive.color.black.a50}",
+      "$description": "Velo detrás de capas modales (Drawer)."
     }
   },
   "font": {
@@ -278,6 +282,19 @@
         }
       },
       "$description": "Texto dentro de pills y badges."
+    },
+    "body-strong": {
+      "$value": {
+        "fontFamily": "{font.family.base}",
+        "fontSize": "{primitive.font.size.base}",
+        "fontWeight": "{primitive.font.weight.semibold}",
+        "lineHeight": 1.333,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        }
+      },
+      "$description": "Título de fila de tarea, nombre de oportunidad: body en semibold."
     }
   },
   "space": {
@@ -335,6 +352,10 @@
     "control-padding-x-sm": {
       "$value": "{primitive.space.4}",
       "$description": "Padding horizontal de controles pequeños."
+    },
+    "panel-padding": {
+      "$value": "{primitive.space.5-5}",
+      "$description": "Padding interno de bloques destacados (HeroPanel)."
     }
   },
   "radius": {
@@ -416,6 +437,10 @@
     "track": {
       "$value": "{primitive.size.6}",
       "$description": "Grosor de barras de progreso."
+    },
+    "column": {
+      "$value": "{primitive.size.288}",
+      "$description": "Ancho de columna de tablero (Kanban)."
     }
   },
   "border": {

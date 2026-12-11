@@ -65,3 +65,32 @@
 - Sin CSS, el nombre accesible de FilterTabs juntaba texto y conteo; se agregó un espacio real.
 
 **Pruebas:** `npm test` → 163 en verde (30 archivos), sin violaciones de a11y. Cobertura `packages/ui`: 99.49 % sentencias, 98.93 % ramas, 100 % funciones, 100 % líneas. Lint, typecheck, docs:check y build en verde.
+
+## Paso 3: componentes compuestos — inicio (2026-12-11 13:49)
+- Componentes: Card (+ CardHeader, CardFooter), HeroPanel, StatCard, TaskRow (+ TaskGroup), RecordTable, StageStepper, Timeline, KanbanBoard (+ DealCard), Drawer, Toast, EmptyState.
+- Decisiones del usuario: el punto del grupo "Hoy" va en gris claro (`task-group.marker.today` → `color.text`) para que la barra de progreso sea el único accent del widget; tokens nuevos aprobados: `typography.body-strong`, `space.panel-padding` (22), `color.scrim`, `size.column` (288).
+- Arreglo: `.gitignore` tenía `referencias.tsbuild` en una sola línea; se colaron `packages/ui/.tsbuild` y `.vitest/` al repo. Se sacan del índice. `referencias/` sigue versionada porque la prueba de tokens lee `crm.tokens.json`.
+
+## Paso 3: componentes compuestos — fin (2026-12-11 14:42)
+
+**Hecho**
+- 11 carpetas con sus 6 archivos, exportadas desde `@dashces/ui`: Card (+ CardHeader, CardFooter), HeroPanel, StatCard, TaskRow (+ TaskGroup), RecordTable, StageStepper, Timeline, KanbanBoard (+ DealCard, `formatAmount`), Drawer, Toast (+ ToastProvider, `useToast`), EmptyState.
+- Tokens de componente: `card`, `hero-panel`, `stat-card`, `task-row`, `task-group`, `record-table`, `stage-stepper`, `timeline`, `kanban-board`, `deal-card`, `drawer`, `toast`, `empty-state`. Semánticos nuevos (aprobados): `typography.body-strong`, `space.panel-padding` (22, primitivo `space.5-5`), `color.scrim`, `size.column` (288, primitivo `size.288`).
+- Story "Widget de próximos pasos" (TaskRow) que reproduce `widget-proximos-pasos.jpg` con estado real: completar tareas actualiza la frase, el "ya vencieron" y la barra.
+
+**Decisiones**
+- Card: el título de CardHeader nombra la tarjeta (aria-labelledby automático, salvo `as="div"`). `inset` (`default` 20 / `compact` 14) alinea encabezado y pie con el contenido: 20 en tarjetas de gráficas y tablas (direccion-visual.html), 14 en filas de tareas (widget). `card.header.content-basis` hace que las acciones bajen de línea solo cuando el texto ya no cabe.
+- TaskRow: la fecha de una vencida va en gris, como en la referencia; lo vencido lo marca el grupo. Tarea hecha: título tachado en `text-muted` (no `text-faint`, que no da AA). El título truncado lleva `title` nativo.
+- RecordTable: genérica y controlable; "Seleccionar todas" actúa solo sobre las filas visibles y conserva la selección oculta por un filtro. Scroll horizontal en una región enfocable con nombre.
+- KanbanBoard: arrastrar y soltar nativo + alternativa de teclado (Alt + flechas) con anuncio en región `status` y el foco siguiendo a la tarjeta. Datos controlados (`deals` + `onMoveDeal`).
+- Drawer: `<dialog>` nativo con `showModal` (foco atrapado, resto inerte, foco de vuelta al cerrar). Escape también por `keydown` para que se comporte igual con eventos sintéticos.
+- Toast: rol `status` (o `alert` en danger) dentro de una región `aria-live`; se pausa con mouse o foco; los de error no se cierran solos.
+- Ajustes tras revisar en Storybook: Toast pasó a `surface` + borde `border-strong` (en dashces-dark `surface-raised` es igual a `canvas` y el aviso se perdía); DealCard pasó a `surface-raised` (sobre `surface-sunken` el Avatar no se veía).
+
+**Problemas**
+- `packages/ui/test/meta.test.ts` (del paso 2) no lo recogía ningún proyecto de Vitest: se agregó `packages/ui/test/**` al proyecto `ui`. Ahora corre y pasa para los 25 componentes.
+- `.gitignore` arreglado (ver inicio del paso).
+- user-event no dispara el `cancel` nativo del diálogo ni `blur`/`mouseleave` al quitar un elemento enfocado o bajo el mouse: Drawer maneja Escape en `keydown`, y Toast revisa el foco y `:hover` reales después de cerrar un aviso.
+- Pendiente visual menor: en el widget, "Ver todas" se ve en `text-muted` (Button ghost) y en la referencia es blanco. Se resuelve al armar el patrón en el paso 5.
+
+**Pruebas:** `npm test` → 346 en verde (53 archivos; `Introduccion.mdx` se omite porque no tiene stories), sin violaciones de a11y. Cobertura `packages/ui`: 99.57 % sentencias, 98.99 % ramas, 100 % funciones, 100 % líneas. Lint, typecheck, docs:check y build en verde.

@@ -1,0 +1,61 @@
+{
+  "empty-state": {
+    "$description": "Mensaje para una lista, tabla o vista sin datos.",
+    "padding-y": {
+      "$type": "dimension",
+      "$value": "{space.10}"
+    },
+    "padding-y-compact": {
+      "$type": "dimension",
+      "$value": "{space.6}"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.5}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "icon-circle-size": {
+      "$type": "dimension",
+      "$value": "{size.control}"
+    },
+    "icon-background": {
+      "$type": "color",
+      "$value": "{color.surface-sunken}"
+    },
+    "icon-color": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.body-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "description": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "record-table": {
+    "$description": "Tabla de registros (empresas, contactos, oportunidades).",
+    "edge-padding-start": {
+      "$type": "dimension",
+      "$value": "{space.5}",
+      "$description": "Padding de la primera columna (alinea con el encabezado de la tarjeta)."
+    },
+    "edge-padding-end": {
+      "$type": "dimension",
+      "$value": "{space.4}"
+    },
+    "cell-padding-x": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "cell-padding-y": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "header-padding-y": {
+      "$type": "dimension",
+      "$value": "{space.2-5}"
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border}"
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{border.width.default}"
+    },
+    "header": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}",
+        "$description": "text-muted y no text-faint: text-faint no cumple AA sobre surface."
+      }
+    },
+    "cell": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "row-background-hover": {
+      "$type": "color",
+      "$value": "{color.surface-hover}"
+    },
+    "row-background-selected": {
+      "$type": "color",
+      "$value": "{color.surface-hover}"
+    },
+    "empty-padding-y": {
+      "$type": "dimension",
+      "$value": "{space.10}"
+    }
+  }
+}

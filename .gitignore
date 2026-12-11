@@ -4,6 +4,6 @@ coverage
 storybook-static
 *.log
 .DS_Store
-referencias.tsbuild
+.tsbuild
 *.tsbuildinfo
-storybook-static
+.vitest

@@ -154,6 +154,13 @@
           "value": 14,
           "unit": "px"
         }
+      },
+      "5-5": {
+        "$value": {
+          "value": 22,
+          "unit": "px"
+        },
+        "$description": "Padding de bloques destacados (referencia)."
       }
     },
     "radius": {
@@ -259,6 +266,12 @@
       "44": {
         "$value": {
           "value": 44,
+          "unit": "px"
+        }
+      },
+      "288": {
+        "$value": {
+          "value": 288,
           "unit": "px"
         }
       },

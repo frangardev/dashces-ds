@@ -1,0 +1,81 @@
+{
+  "timeline": {
+    "$description": "Historial de actividad (llamadas, correos, cambios de etapa).",
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "item-gap": {
+      "$type": "dimension",
+      "$value": "{space.4}",
+      "$description": "Separación entre eventos."
+    },
+    "marker-size": {
+      "$type": "dimension",
+      "$value": "{size.icon-circle}"
+    },
+    "marker-radius": {
+      "$type": "dimension",
+      "$value": "{radius.pill}"
+    },
+    "marker-background": {
+      "$type": "color",
+      "$value": "{color.surface-sunken}"
+    },
+    "marker-icon": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "marker-icon-danger": {
+      "$type": "color",
+      "$value": "{color.danger}",
+      "$description": "Ícono de un evento negativo (seguimiento vencido, oportunidad perdida)."
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "{color.border}"
+    },
+    "line-width": {
+      "$type": "dimension",
+      "$value": "{border.width.default}"
+    },
+    "title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "description": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "time": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    }
+  }
+}

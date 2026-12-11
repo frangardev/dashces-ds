@@ -1,0 +1,123 @@
+{
+  "task-row": {
+    "$description": "Fila de tarea del widget de próximos pasos.",
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.3-5}"
+    },
+    "padding-y": {
+      "$type": "dimension",
+      "$value": "{space.2-5}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.row}"
+    },
+    "background-hover": {
+      "$type": "color",
+      "$value": "{color.surface-hover}"
+    },
+    "title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.body-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "done-text": {
+        "$type": "color",
+        "$value": "{color.text-muted}",
+        "$description": "Título tachado de tareas hechas (text-muted para cumplir contraste AA)."
+      }
+    },
+    "meta": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "due": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "emphasis-text": {
+        "$type": "color",
+        "$value": "{color.text}",
+        "$description": "Fecha u hora de hoy (\"11:30\", \"Hoy\")."
+      }
+    },
+    "transition-duration": {
+      "$type": "duration",
+      "$value": "{duration.fast}"
+    }
+  },
+  "task-group": {
+    "$description": "Grupo de tareas con encabezado y marcador (Vencidas, Hoy, Lunes 18).",
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.3-5}"
+    },
+    "padding-top": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "padding-bottom": {
+      "$type": "dimension",
+      "$value": "{space.1}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "label": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-sm-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "marker": {
+      "size": {
+        "$type": "dimension",
+        "$value": "{size.dot-sm}"
+      },
+      "ring-width": {
+        "$type": "dimension",
+        "$value": "{border.width.control}"
+      },
+      "overdue": {
+        "$type": "color",
+        "$value": "{color.danger}",
+        "$description": "Grupo de vencidas: el único lugar del widget con danger."
+      },
+      "today": {
+        "$type": "color",
+        "$value": "{color.text}",
+        "$description": "Grupo de hoy: punto relleno. No es accent: el accent del widget es la barra de progreso."
+      },
+      "upcoming": {
+        "$type": "color",
+        "$value": "{color.text-muted}",
+        "$description": "Días futuros: anillo hueco."
+      }
+    }
+  }
+}

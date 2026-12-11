@@ -1,0 +1,47 @@
+{
+  "stat-card": {
+    "$description": "KPI en tarjeta. Usa los tokens de card para la caja.",
+    "trend-gap": {
+      "$type": "dimension",
+      "$value": "{space.1}"
+    },
+    "padding-bottom": {
+      "$type": "dimension",
+      "$value": "{space.4-5}"
+    },
+    "trend": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "positive": {
+        "$type": "color",
+        "$value": "{color.text}",
+        "$description": "Tendencia buena: contraste alto, nunca verde ni accent."
+      },
+      "negative": {
+        "$type": "color",
+        "$value": "{color.danger}",
+        "$description": "Tendencia mala (caída de ventas, más vencidas)."
+      },
+      "flat": {
+        "$type": "color",
+        "$value": "{color.text-muted}",
+        "$description": "Sin cambio relevante."
+      },
+      "icon-size": {
+        "$type": "dimension",
+        "$value": "{size.icon-sm}"
+      },
+      "icon-stroke-width": {
+        "$type": "number",
+        "$value": "{icon.stroke-width}"
+      }
+    },
+    "value-accent": {
+      "$type": "color",
+      "$value": "{color.accent}",
+      "$description": "Valor marcado como el dato clave de la vista (highlight). Máximo uno por vista."
+    }
+  }
+}

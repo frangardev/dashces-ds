@@ -1,0 +1,145 @@
+{
+  "kanban-board": {
+    "$description": "Tablero de oportunidades por etapa.",
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "column-width": {
+      "$type": "dimension",
+      "$value": "{size.column}"
+    },
+    "column-background": {
+      "$type": "color",
+      "$value": "{color.surface}"
+    },
+    "column-radius": {
+      "$type": "dimension",
+      "$value": "{radius.card}"
+    },
+    "column-padding": {
+      "$type": "dimension",
+      "$value": "{space.card-padding}"
+    },
+    "column-gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "header-padding-x": {
+      "$type": "dimension",
+      "$value": "{space.3-5}"
+    },
+    "header-padding-y": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "header-title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "header-meta": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "drop-background": {
+      "$type": "color",
+      "$value": "{color.surface-hover}",
+      "$description": "Columna bajo una tarjeta que se arrastra."
+    },
+    "empty": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "padding-y": {
+        "$type": "dimension",
+        "$value": "{space.6}"
+      }
+    }
+  },
+  "deal-card": {
+    "$description": "Tarjeta de oportunidad dentro del tablero.",
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface-raised}",
+      "$description": "Contrasta con la columna (surface) y deja ver el Avatar (surface-sunken)."
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.row}"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.3-5}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.body-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "company": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "amount": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "due": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      },
+      "overdue-text": {
+        "$type": "color",
+        "$value": "{color.danger}",
+        "$description": "Próximo paso vencido."
+      }
+    },
+    "dragging-opacity": {
+      "$type": "number",
+      "$value": "{opacity.disabled}"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{/* GENERADO por scripts/generate-docs.mjs desde Toast.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './Toast.stories';
+
+<Meta of={ComponentStories} />
+
+# Toast
+
+**Categoría:** compuesto · **Estado:** beta
+
+Aviso breve y temporal del resultado de una acción ("Tarea completada"), con acción opcional ("Deshacer"). Se muestra con `useToast()` dentro de `ToastProvider`.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Confirmar una acción que no tiene otro reflejo visible: "Propuesta enviada".
+- Ofrecer deshacer: "Tarea completada · Deshacer".
+- Informar un error al guardar (`tone="danger"`).
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Un error de un campo del formulario. | La prop `error` del campo (Input, Select) |
+| Una lista o vista sin datos. | EmptyState |
+| Información que la persona necesita para decidir. | Texto en la vista o un Drawer |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Ícono | Info (default), check (success) en `text-muted`; alerta en `danger` (danger). |
+| Título | 14 semibold en `text`. |
+| Descripción | Opcional, caption en `text`. |
+| Acción | Opcional, Button ghost sm. |
+| Cerrar | IconButton ghost sm "Cerrar aviso". |
+| Pila (ToastProvider) | Esquina inferior derecha, separada 24; máximo 3 avisos. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `default` | Ícono de información. | Avisos neutros: "Recordatorio creado". |
+| `success` | Ícono de check, sin verde. | Una acción salió bien. |
+| `danger` | Ícono `danger`, rol `alert`, no se cierra solo. | Algo falló. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| entrando | Aparece desde abajo con opacidad (duración `base`). |
+| pausado | Con el mouse o el foco encima, el tiempo se detiene. |
+| cerrándose solo | A los 5 s (prop `duration`); los `danger` esperan a que se cierren. |
+
+## Comportamiento
+
+### Mouse
+
+- La acción ejecuta `onClick` y cierra el aviso.
+- El botón de cerrar lo quita.
+- Pasar el mouse sobre la pila pausa el cierre automático.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| Tab | Llega a la acción y al botón de cerrar. |
+| Escape | Con el foco dentro de un aviso, lo cierra. |
+
+## Contenido
+
+- Título en pasado y corto: "Tarea completada", "No se pudo guardar".
+- Descripción con el objeto: "Llamada de diagnóstico · Pago Claro".
+- Errores con el siguiente paso: "Revisa tu conexión e inténtalo de nuevo."
+- Acción con un verbo: "Deshacer", "Ver tarea".
+
+## Accesibilidad
+
+- Rol: `status` (default y success) o `alert` (danger), dentro de una región "Notificaciones" con `aria-live="polite"`.
+- Nombre accesible: La región se llama "Notificaciones" (prop `label`).
+- Teclado: Escape cierra el aviso enfocado. No roba el foco al aparecer.
+- Anuncios: Los avisos normales se anuncian sin interrumpir; los de error, de inmediato.
+- El tiempo se pausa con foco o mouse (WCAG 2.2.1). Los errores no se cierran solos.
+
+## Reglas de color
+
+- accent: Nunca.
+- danger: Solo en el ícono de un aviso `danger`.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `toast.background / border / border-width / radius / padding-x / padding-y / gap / shadow / max-width` | La caja: `surface` con borde `border-strong` para verse sobre canvas y sobre tarjetas. |
+| `toast.offset / stack-gap` | Posición de la pila. |
+| `toast.title.* / description.*` | Tipografía y color. |
+| `toast.icon / icon-danger / icon-size / icon-stroke-width` | Ícono. |
+| `toast.transition-duration / transition-easing` | Entrada. |
+
+## Composición
+
+- `ToastProvider` una vez cerca de la raíz; `useToast().toast({...})` en los manejadores.
+- Tras completar una TaskRow: "Tarea completada" con "Deshacer".
+- Tras guardar en un Drawer: cerrar el Drawer y mostrar el aviso.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| Un aviso por acción. | Un aviso por cada fila de una acción en lote: usa uno con el conteo. |
+| Dejar abiertos los errores hasta que se cierren. | Errores que desaparecen antes de leerlos. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `compuestos-toast--success` | Éxito. |
+| `compuestos-toast--info` | Informativo. |
+| `compuestos-toast--danger` | Error. |
+| `compuestos-toast--with-undo` | Con "Deshacer". |
+| `compuestos-toast--long-text` | Textos largos. |
+| `compuestos-toast--with-provider` | Provider: aparecer, deshacer, Escape y cierre automático. |
+
+## Relacionados
+
+- `Drawer`
+- `Button`
+- `IconButton`
+- `TaskRow`
+
+## Todas las stories
+
+<Stories />

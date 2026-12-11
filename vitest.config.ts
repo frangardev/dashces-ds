@@ -28,7 +28,7 @@ export default defineConfig({
         plugins: [react()],
         test: {
           name: 'ui',
-          include: ['packages/ui/src/**/*.test.{ts,tsx}'],
+          include: ['packages/ui/src/**/*.test.{ts,tsx}', 'packages/ui/test/**/*.test.{ts,tsx}'],
           setupFiles: ['packages/ui/test/setup.ts'],
           browser: browser(),
         },

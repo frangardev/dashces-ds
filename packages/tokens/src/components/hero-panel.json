@@ -1,0 +1,52 @@
+{
+  "hero-panel": {
+    "$description": "Bloque destacado dentro de una tarjeta: frase principal del widget.",
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface-raised}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.panel}"
+    },
+    "padding": {
+      "$type": "dimension",
+      "$value": "{space.panel-padding}"
+    },
+    "header-gap": {
+      "$type": "dimension",
+      "$value": "{space.5}",
+      "$description": "Entre la etiqueta y la frase principal."
+    },
+    "content-gap": {
+      "$type": "dimension",
+      "$value": "{space.4-5}",
+      "$description": "Entre la frase principal y el contenido (barra de progreso)."
+    },
+    "label": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    },
+    "headline": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.headline}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      },
+      "secondary-text": {
+        "$type": "color",
+        "$value": "{color.text-muted}",
+        "$description": "Segunda línea de la frase (\"2 ya vencieron.\")."
+      }
+    }
+  }
+}

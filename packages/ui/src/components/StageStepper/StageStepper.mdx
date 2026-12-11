@@ -1,0 +1,122 @@
+{/* GENERADO por scripts/generate-docs.mjs desde StageStepper.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './StageStepper.stories';
+
+<Meta of={ComponentStories} />
+
+# StageStepper
+
+**Categoría:** compuesto · **Estado:** beta
+
+Muestra en qué etapa de venta va una oportunidad: un segmento por etapa, con la actual resaltada.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- En el detalle de una oportunidad (Drawer) para ver dónde está y cuánto falta.
+- En versión compacta dentro de una tarjeta angosta o una fila.
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Comparar cuántas empresas hay en cada etapa. | FunnelChart (paso 4) |
+| Mover oportunidades entre etapas. | KanbanBoard |
+| Avance numérico hacia una meta. | ProgressBar |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Segmento | Barra de 6 por etapa: completada en `text-muted`, actual en `surface-inverse`, pendiente en `surface-raised`. |
+| Etiqueta | Bajo cada segmento: caption en `text-muted`; la actual en 13 semibold `text`. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `default` | Todas las etiquetas visibles. | Espacios de 480 o más. |
+| `compact` | Solo la etiqueta actual visible; las demás quedan para lectores. | Tarjetas angostas, columnas de Kanban. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| en curso | Completadas, actual y pendientes. |
+| primera etapa | Solo la primera resaltada. |
+| ganada | La última es la actual y todas las anteriores están completadas. |
+| sin etapa | Si `current` no coincide, todas se ven pendientes. |
+
+## Comportamiento
+
+### Mouse
+
+- No es interactivo.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| — | No recibe foco; los lectores la recorren como lista. |
+
+## Contenido
+
+- Nombres de etapa cortos y en orden del proceso: "Identificada", "Conversación", "Diagnóstico", "Propuesta", "Ganada".
+- Usa los mismos nombres que el embudo y el Kanban.
+
+## Accesibilidad
+
+- Rol: `list` ordenada; la etapa actual lleva `aria-current="step"`.
+- Nombre accesible: `label` (por defecto "Etapas de venta").
+- Teclado: Sin paradas.
+- Anuncios: Cada etapa se lee con su estado: "Diagnóstico, etapa actual", "Identificada, completada".
+
+## Reglas de color
+
+- accent: Nunca: la etapa actual se distingue por contraste.
+- danger: Nunca. Una oportunidad perdida se indica con texto junto al stepper.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `stage-stepper.segment-height / segment-radius / gap / label-gap` | Forma y espaciado. |
+| `stage-stepper.segment.complete / current / upcoming` | Colores de los segmentos. |
+| `stage-stepper.label.*` | Tipografía y color de las etiquetas (normal y actual). |
+
+## Composición
+
+- En el Drawer de una oportunidad, bajo su estado (StatusLabel).
+- Compacto dentro de una tarjeta angosta.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| Pasar todas las etapas del proceso, aunque falten muchas. | Mostrar solo las etapas ya recorridas. |
+| Usar `compact` cuando las etiquetas no caben. | Dejar que las etiquetas se encimen. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `compuestos-stagestepper--in-progress` | En Diagnóstico. |
+| `compuestos-stagestepper--first-stage` | Primera etapa. |
+| `compuestos-stagestepper--won` | Ganada. |
+| `compuestos-stagestepper--compact` | Compacto. |
+| `compuestos-stagestepper--three-stages` | Proceso corto. |
+| `compuestos-stagestepper--no-current` | Sin etapa actual. |
+
+## Relacionados
+
+- `KanbanBoard`
+- `Drawer`
+- `StatusLabel`
+- `ProgressBar`
+
+## Todas las stories
+
+<Stories />

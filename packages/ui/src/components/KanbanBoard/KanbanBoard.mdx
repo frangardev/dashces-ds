@@ -1,0 +1,136 @@
+{/* GENERADO por scripts/generate-docs.mjs desde KanbanBoard.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './KanbanBoard.stories';
+
+<Meta of={ComponentStories} />
+
+# KanbanBoard
+
+**Categoría:** compuesto · **Estado:** beta
+
+Tablero de oportunidades por etapa (`KanbanBoard`) con tarjetas de oportunidad (`DealCard`) que se mueven arrastrando o con Alt + flechas.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Seguir el pipeline de ventas: cuántas oportunidades y cuánto dinero hay en cada etapa.
+- Mover una oportunidad a la siguiente etapa después de una llamada o una propuesta.
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Comparar muchas oportunidades por columnas (monto, fecha, responsable). | RecordTable |
+| Ver la conversión entre etapas. | FunnelChart (paso 4) |
+| Ver la etapa de una sola oportunidad. | StageStepper |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Región con scroll | Contenedor con nombre; se desplaza en horizontal. |
+| Columna | Caja `surface` de 288 de ancho con radio de tarjeta: título de etapa y meta ("3 · $245,000"). |
+| DealCard | Fondo `surface-raised`, radio 16: nombre, empresa, señal, próximo paso, monto y responsable. |
+| Columna vacía | "Sin oportunidades" en `text-muted`. |
+| Avisos | Región `status` oculta que anuncia los movimientos. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `solo lectura` | Sin `onMoveDeal` ni `onOpenDeal`: tarjetas sin botones. | Reportes. |
+| `con apertura` | `onOpenDeal`: el nombre de cada tarjeta es un botón que la cubre. | Abrir el detalle en un Drawer. |
+| `movible` | `onMoveDeal`: arrastrar y soltar o Alt + flechas. | Gestión diaria del pipeline. |
+| `DealCard suelta` | La tarjeta sin tablero. | Destacar una oportunidad en otra vista. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| hover / foco | Con `onOpen`, el cursor es de enlace en toda la tarjeta; con teclado aparece el anillo `focus-ring` alrededor de la tarjeta. |
+| arrastrando | La tarjeta baja a opacidad 0.4 y la columna de destino toma `surface-hover`. |
+| próximo paso vencido | La fecha dice "Vencido: Ayer" en `danger`. |
+| columna vacía | Texto "Sin oportunidades". |
+
+## Comportamiento
+
+### Mouse
+
+- Arrastrar una tarjeta a otra columna llama a `onMoveDeal(id, etapa)`. El padre actualiza `deals`.
+- Clic en la tarjeta (en cualquier parte) llama a `onOpenDeal(id)`.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| Tab | Enfoca la región y luego cada tarjeta. |
+| Enter / Espacio | Abre la oportunidad. |
+| Alt + →  /  Alt + ← | Mueve la tarjeta a la etapa siguiente o anterior; el foco la sigue y se anuncia "Pago Claro pasó a Propuesta." |
+
+## Contenido
+
+- Nombre de la oportunidad = qué se vende ("Portal de clientes"); la empresa va abajo.
+- Montos sin decimales en pesos: "$120,000". La meta de la columna suma los montos: "3 · $245,000".
+- Próximo paso en infinitivo con fecha corta: "Enviar propuesta · Ayer".
+
+## Accesibilidad
+
+- Rol: Región con nombre; cada columna es una `region` con encabezado h3; las tarjetas son `article` en una lista.
+- Nombre accesible: `label` para el tablero; el título de etapa para cada columna; el nombre de la oportunidad para su botón.
+- Teclado: Mover no depende del mouse: Alt + flechas en el botón de la tarjeta.
+- Anuncios: Cada movimiento se anuncia en una región `status`. Las instrucciones se leen como descripción del botón.
+
+## Reglas de color
+
+- accent: Solo en la señal de compra (SignalBadge) de una tarjeta, máximo una por tarjeta.
+- danger: Solo en la fecha de un próximo paso vencido.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `kanban-board.gap / column-width / column-background / column-radius / column-padding / column-gap` | Columnas. |
+| `kanban-board.header-* / empty.*` | Encabezado y vacío de columna. |
+| `kanban-board.drop-background` | Columna de destino al arrastrar. |
+| `deal-card.background / radius / padding / gap` | Caja de la tarjeta. |
+| `deal-card.title.* / company.* / amount.* / due.*` | Tipografía y color (incluye `due.overdue-text`). |
+| `deal-card.dragging-opacity` | Opacidad mientras se arrastra. |
+
+## Composición
+
+- A pantalla completa en la vista de pipeline, debajo de un PageHeader con SegmentedControl de periodo.
+- `onOpenDeal` abre un Drawer con StageStepper y Timeline.
+- Avatar del responsable y SignalBadge dentro de la tarjeta.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| Actualizar `deals` en `onMoveDeal` para que la tarjeta cambie de columna. | Mover la tarjeta en el DOM a mano. |
+| Usar las mismas etapas que el embudo. | Columnas con nombres distintos a los del resto del CRM. |
+| Una señal por tarjeta. | Varias SignalBadge o un fondo ámbar en la tarjeta. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `compuestos-kanbanboard--read-only` | Solo lectura, con columna vacía y vencido. |
+| `compuestos-kanbanboard--keyboard-move` | Mover con Alt + flechas y abrir con Enter. |
+| `compuestos-kanbanboard--open-with-mouse` | Abrir con clic en la tarjeta. |
+| `compuestos-kanbanboard--many-deals` | Muchas tarjetas. |
+| `compuestos-kanbanboard--single-deal-card` | DealCard suelta con textos largos. |
+
+## Relacionados
+
+- `StageStepper`
+- `Avatar`
+- `SignalBadge`
+- `Drawer`
+- `RecordTable`
+
+## Todas las stories
+
+<Stories />

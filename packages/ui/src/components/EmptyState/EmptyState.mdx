@@ -1,0 +1,122 @@
+{/* GENERADO por scripts/generate-docs.mjs desde EmptyState.meta.ts. No se edita a mano: cambia la metadata y corre npm run docs:generate. */}
+import { Meta, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ComponentStories from './EmptyState.stories';
+
+<Meta of={ComponentStories} />
+
+# EmptyState
+
+**Categoría:** compuesto · **Estado:** beta
+
+Mensaje para una lista, tabla o vista sin datos: dice qué pasa, por qué y qué hacer.
+
+<Primary />
+
+<Controls />
+
+## Cuándo usarlo
+
+- Una tabla filtrada sin resultados: "Ninguna empresa coincide".
+- Una lista de tareas vacía: "Sin tareas para hoy".
+- Una vista nueva sin registros, con la acción para crear el primero.
+
+## Cuándo no usarlo
+
+| Situación | Usa en su lugar |
+| --- | --- |
+| Un error al cargar o guardar. | Toast tone="danger" |
+| Datos que todavía se están cargando. | El estado loading del componente que carga |
+| Una celda sin dato dentro de una fila. | Una raya "—" en `text-muted` |
+
+## Anatomía
+
+| Parte | Qué hace |
+| --- | --- |
+| Ícono | Opcional, en un círculo `surface-sunken` de 44. Decorativo. |
+| Título | Encabezado (`h3` por defecto) en body-strong. |
+| Descripción | Opcional, en `text-muted`. |
+| Acción | Opcional: Button para salir del vacío. |
+
+## Variantes
+
+| Variante | Cómo se ve | Cuándo elegirla |
+| --- | --- | --- |
+| `md` | Padding vertical de 40. | Vistas y tarjetas completas. |
+| `compact` | Padding vertical de 24. | Dentro de tablas, columnas de Kanban o listas. |
+
+## Estados
+
+| Estado | Cómo se ve |
+| --- | --- |
+| sin filtro | Invita a crear: "Agregar empresa". |
+| con filtro | Invita a cambiar el filtro: "Quitar filtros". |
+
+## Comportamiento
+
+### Mouse
+
+- Solo la acción es interactiva.
+
+### Teclado
+
+| Teclas | Acción |
+| --- | --- |
+| Tab | Llega a la acción. |
+
+## Contenido
+
+- Título breve y concreto, sin culpas: "Ninguna empresa coincide", no "Error: 0 resultados".
+- La descripción sugiere el siguiente paso: "Prueba con otro filtro o agrega una empresa nueva."
+- Botón con verbo: "Agregar empresa", "Quitar filtros".
+
+## Accesibilidad
+
+- Rol: Sin rol; el título es un encabezado.
+- Nombre accesible: No aplica.
+- Teclado: Sin paradas propias.
+- Anuncios: Si aparece al filtrar, el cambio lo anuncia el conteo de resultados de la vista ("Mostrando 0 de 40") en una región `status`.
+
+## Reglas de color
+
+- accent: Nunca.
+- danger: Nunca: un vacío no es un error.
+
+## Tokens
+
+| Token | Para qué |
+| --- | --- |
+| `empty-state.padding-y / padding-y-compact / padding-x / gap` | Espaciado. |
+| `empty-state.icon-*` | Círculo, color, tamaño y trazo del ícono. |
+| `empty-state.title.* / description.*` | Tipografía y color. |
+
+## Composición
+
+- En `RecordTable` con la prop `empty` y `size="compact"`.
+- Dentro de una Card cuando la vista no tiene datos todavía.
+
+## Sí y no
+
+| Sí | No |
+| --- | --- |
+| Explicar por qué está vacío y qué hacer. | Dejar una tabla en blanco sin mensaje. |
+| Una sola acción. | Tres botones que compiten. |
+
+## Ejemplos
+
+| Story | Qué muestra |
+| --- | --- |
+| `compuestos-emptystate--with-action` | Con ícono, descripción y acción. |
+| `compuestos-emptystate--no-tasks` | Lista de tareas vacía. |
+| `compuestos-emptystate--compact` | Compacto. |
+| `compuestos-emptystate--title-only` | Solo título. |
+
+## Relacionados
+
+- `RecordTable`
+- `KanbanBoard`
+- `Timeline`
+- `Button`
+
+## Todas las stories
+
+<Stories />

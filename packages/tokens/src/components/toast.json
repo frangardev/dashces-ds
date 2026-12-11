@@ -1,0 +1,97 @@
+{
+  "toast": {
+    "$description": "Aviso breve y temporal del resultado de una acción.",
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface}",
+      "$description": "Igual que las tarjetas: contrasta con canvas."
+    },
+    "border": {
+      "$type": "color",
+      "$value": "{color.border-strong}",
+      "$description": "Separa el aviso cuando flota sobre una tarjeta."
+    },
+    "border-width": {
+      "$type": "dimension",
+      "$value": "{border.width.default}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.row}"
+    },
+    "padding-x": {
+      "$type": "dimension",
+      "$value": "{space.3-5}"
+    },
+    "padding-y": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "gap": {
+      "$type": "dimension",
+      "$value": "{space.3}"
+    },
+    "max-width": {
+      "$type": "dimension",
+      "$value": "{size.widget}"
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": "{space.6}",
+      "$description": "Separación de la esquina de la ventana."
+    },
+    "stack-gap": {
+      "$type": "dimension",
+      "$value": "{space.2}"
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": "{shadow.overlay}"
+    },
+    "title": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label-strong}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "description": {
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.caption}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text}"
+      }
+    },
+    "icon": {
+      "$type": "color",
+      "$value": "{color.text-muted}"
+    },
+    "icon-danger": {
+      "$type": "color",
+      "$value": "{color.danger}",
+      "$description": "Ícono de un aviso de error. El texto sigue en gris."
+    },
+    "icon-size": {
+      "$type": "dimension",
+      "$value": "{size.icon}"
+    },
+    "icon-stroke-width": {
+      "$type": "number",
+      "$value": "{icon.stroke-width}"
+    },
+    "transition-duration": {
+      "$type": "duration",
+      "$value": "{duration.base}"
+    },
+    "transition-easing": {
+      "$type": "cubicBezier",
+      "$value": "{easing.standard}"
+    }
+  }
+}

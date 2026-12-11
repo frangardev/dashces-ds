@@ -1,0 +1,144 @@
+{
+  "card": {
+    "$description": "Tarjeta: contenedor de widgets. Su encabezado y pie comparten la sangría horizontal.",
+    "background": {
+      "$type": "color",
+      "$value": "{color.surface}"
+    },
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radius.card}"
+    },
+    "inner-padding": {
+      "$type": "dimension",
+      "$value": "{space.card-padding}",
+      "$description": "Padding interno de la tarjeta (8 en dashces-dark)."
+    },
+    "shadow": {
+      "$type": "shadow",
+      "$value": "{shadow.card}"
+    },
+    "inset": {
+      "default": {
+        "$type": "dimension",
+        "$value": "{space.5}",
+        "$description": "Sangría de encabezado y pie (tarjetas con gráficas o tablas)."
+      },
+      "compact": {
+        "$type": "dimension",
+        "$value": "{space.3-5}",
+        "$description": "Sangría en tarjetas de listas de filas (TaskRow)."
+      }
+    },
+    "header": {
+      "padding-top": {
+        "$type": "dimension",
+        "$value": "{space.4-5}"
+      },
+      "padding-bottom": {
+        "$type": "dimension",
+        "$value": "{space.1-5}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.3}",
+        "$description": "Entre el bloque de texto y las acciones."
+      },
+      "content-basis": {
+        "$type": "dimension",
+        "$value": "{size.column}",
+        "$description": "Ancho base del bloque de texto: por debajo, las acciones bajan de línea."
+      },
+      "value-gap": {
+        "$type": "dimension",
+        "$value": "{space.2}",
+        "$description": "Entre la etiqueta y el valor grande."
+      },
+      "subtitle-gap": {
+        "$type": "dimension",
+        "$value": "{space.3}",
+        "$description": "Entre el valor grande y su subtítulo."
+      },
+      "label": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.label}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text-muted}"
+        }
+      },
+      "title": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.title}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text}"
+        }
+      },
+      "meta": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.label}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text-muted}"
+        }
+      },
+      "value": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.display}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text}"
+        }
+      },
+      "subtitle": {
+        "typography": {
+          "$type": "typography",
+          "$value": "{typography.label}"
+        },
+        "text": {
+          "$type": "color",
+          "$value": "{color.text-muted}"
+        }
+      }
+    },
+    "footer": {
+      "padding-top": {
+        "$type": "dimension",
+        "$value": "{space.3-5}"
+      },
+      "padding-bottom": {
+        "$type": "dimension",
+        "$value": "{space.3}"
+      },
+      "gap": {
+        "$type": "dimension",
+        "$value": "{space.4}"
+      },
+      "border": {
+        "$type": "color",
+        "$value": "{color.border}"
+      },
+      "border-width": {
+        "$type": "dimension",
+        "$value": "{border.width.default}"
+      },
+      "typography": {
+        "$type": "typography",
+        "$value": "{typography.label}"
+      },
+      "text": {
+        "$type": "color",
+        "$value": "{color.text-muted}"
+      }
+    }
+  }
+}
