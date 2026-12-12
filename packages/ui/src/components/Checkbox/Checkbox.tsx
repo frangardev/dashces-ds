@@ -1,4 +1,4 @@
-import { useEffect, useRef, type InputHTMLAttributes, type Ref } from 'react';
+import { useLayoutEffect, useRef, type InputHTMLAttributes, type Ref } from 'react';
 import { Check, Minus } from 'lucide-react';
 import { cx } from '../../utils/cx';
 import { focusRing } from '../../utils/styles';
@@ -35,7 +35,9 @@ export interface CheckboxProps extends Omit<InputHTMLAttributes<HTMLInputElement
  */
 export function Checkbox({ label, hideLabel = false, indeterminate = false, onCheckedChange, className, ref, ...rest }: CheckboxProps) {
   const inputRef = useRef<HTMLInputElement | null>(null);
-  useEffect(() => {
+  // indeterminate solo existe como propiedad del DOM. Se aplica antes del primer pintado para que
+  // la casilla nunca se vea (ni se lea) vacía un instante.
+  useLayoutEffect(() => {
     if (inputRef.current) inputRef.current.indeterminate = indeterminate;
   }, [indeterminate]);
   const setRefs = (node: HTMLInputElement | null) => {

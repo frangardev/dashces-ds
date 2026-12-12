@@ -46,6 +46,7 @@ jobs:
         with:
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
           storybookBuildDir: apps/storybook/storybook-static
+          storybookConfigDir: apps/storybook/.storybook
           onlyChanged: true
           # Un cambio visual no rompe CI: el check "UI Tests" de Chromatic pide aprobarlo en el PR.
           exitZeroOnChanges: true

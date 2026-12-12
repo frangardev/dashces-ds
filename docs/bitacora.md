@@ -240,3 +240,9 @@ Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % func
   - `CHANGELOG.md`.
   - `STORYBOOK_URL` en `scripts/config.mjs`: cuando tenga valor, la skill enlaza cada story.
 - Validación: `npm test` → 692 en verde, cobertura 99 / 97.72 / 99.59 / 99.73. `release:check`, lint, typecheck, prettier, docs:check, ai:check y build en verde.
+- Primer build de Chromatic (2026-12-12): Storybook publicado, 34 componentes, 165 stories y 330 capturas (dos temas).
+  - Falló la play function de `Checkbox › Indeterminate`. `indeterminate` se aplicaba en un `useEffect`. En Vitest las pruebas esperan a que corran los efectos (`act`); en el navegador, la play function revisaba la casilla antes. Lo reproduje 5 de 5 veces con el build estático, escuchando los eventos de Storybook.
+  - Arreglo: `useLayoutEffect`, que aplica el estado antes del primer pintado. Revisé las 165 stories en el build estático y todas pasan (Indeterminate, 8 de 8).
+  - El paso de Chromatic recibe `storybookConfigDir`, que TurboSnap 2.0 no encontraba. TurboSnap se habilita hasta tener 10 builds desde CI.
+  - `npm test` → 692 en verde.
+- npm: el token es "stage only" (sin omitir 2FA). `release.yml` usa `npm stage publish --provenance` dentro de cada paquete, porque `npm stage` no entiende de workspaces. Las versiones se aprueban con 2FA en npmjs.com. La prueba en seco en local funcionó.
