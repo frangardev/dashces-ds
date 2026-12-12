@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "Tokens de diseño de ds-dashces (DTCG, tres capas): CSS por tema, @theme de Tailwind v4 y tokens en TypeScript.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frangardev/dashces-ds.git",
+    "directory": "packages/tokens"
+  },
+  "bugs": {
+    "url": "https://github.com/frangardev/dashces-ds/issues"
+  },
   "keywords": [
     "design-tokens",
     "design-system",

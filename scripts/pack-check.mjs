@@ -57,6 +57,9 @@ for (const [key, m] of Object.entries(manifests)) {
   if (m.version !== version) fail(`${m.name} está en ${m.version}; los paquetes se publican juntos en ${version}`);
   if (m.license !== 'MIT') fail(`${m.name}: falta license`);
   if (m.publishConfig?.access !== 'public') fail(`${m.name}: falta publishConfig.access = public`);
+  // Provenance exige que el repositorio declarado sea el que publica.
+  if (!m.repository?.url || m.repository.directory !== WORKSPACES[key])
+    fail(`${m.name}: falta repository con directory = ${WORKSPACES[key]}`);
 }
 if (tag && tag !== `v${version}`) fail(`el tag ${tag} no coincide con la versión ${version}`);
 const tokensRange = manifests.ui.dependencies?.[packages.tokens];

@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "Componentes React de ds-dashces para interfaces de gestión: dashboards, CRM y herramientas internas.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/frangardev/dashces-ds.git",
+    "directory": "packages/ui"
+  },
+  "bugs": {
+    "url": "https://github.com/frangardev/dashces-ds/issues"
+  },
   "keywords": [
     "react",
     "components",
