@@ -254,3 +254,27 @@ Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % func
   - El servidor MCP responde en `/mcp` del Storybook publicado. `docs-list` y `docs-show` entregan la metadata completa; hubo un 502 aislado y los siguientes 3 intentos funcionaron.
   - La URL quedó en `STORYBOOK_URL`, en `homepage` de los paquetes, en sus READMEs, en la guía "Uso con IA" y en la skill. Las 155 ligas a stories de la skill existen en el `index.json` publicado.
   - `release:check v1.0.0` en verde.
+
+## Paso 7: publicación — fin (2026-12-12 12:37)
+- Tag `v1.0.0` sobre `f9e7981`. El workflow Release pasó: CI completo, `release:check v1.0.0` y `npm stage publish --provenance` de los tres paquetes. El usuario los aprobó con 2FA en npmjs.com.
+- npm:
+  - `@dashces/tokens`, `@dashces/ui` y `@dashces/eslint-plugin` en 1.0.0 (`latest`), con attestation de provenance (SLSA v1) y `repository` apuntando a su carpeta.
+  - La ficha del paquete tardó ~1 min en aparecer después de aprobar.
+  - Queda pública la versión `0.0.0-stage` que npm crea para los paquetes nuevos en staging.
+- Instalación real desde npm: la misma app Vite + React + Tailwind v4 de `release:check`, con los paquetes del registro. `tsc` y `vite build` en verde; el CSS trae tokens, temas y las clases internas de Card (el `@source` funciona); el plugin reporta sus reglas.
+- Storybook público con regresión visual: https://main--6b1d6a55b8c116bd1e6df473.chromatic.com, con su servidor MCP en `/mcp`.
+
+**Decisiones**
+- Publicación por etapas con un token "stage only": CI nunca publica solo y cada versión pasa por la 2FA de un maintainer. npm quitará en enero de 2027 la publicación directa con tokens que omiten 2FA.
+- Versión común para los tres paquetes. `release:check` lo exige y además pide que el tag coincida con la versión.
+
+**Problemas**
+- La play function de `Checkbox › Indeterminate` fallaba solo en el navegador (Chromatic). Se corrigió con `useLayoutEffect`.
+- Los tokens se compartieron por chat. El de npm se revocó y se reemplazó. El de Chromatic se recomienda regenerar en Manage → Configure y actualizar el secreto.
+- `npm stage publish` no entiende de workspaces: corre dentro de cada paquete.
+
+**Pendiente recomendado (fuera de este paso)**
+- Pasar a trusted publishing (OIDC) para no depender de un token que caduca. El actual vence el 2026-12-19.
+- Deprecar `0.0.0-stage`.
+
+**Pruebas:** `npm test` → 692 en verde, 103 archivos, las stories en los dos temas, sin violaciones de a11y. Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % funciones, 99.73 % líneas. CI, Chromatic (330 capturas) y Release en verde.
