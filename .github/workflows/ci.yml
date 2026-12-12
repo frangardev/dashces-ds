@@ -2,7 +2,10 @@ name: CI
 
 on:
   push:
+    branches: ['**']
   pull_request:
+  # release.yml lo reutiliza antes de publicar.
+  workflow_call:
 
 jobs:
   ci:
@@ -22,3 +25,29 @@ jobs:
       - run: npm run ai:check
       - run: npm test
       - run: npm run build
+
+  # Storybook público y regresión visual: una captura por story y por tema.
+  chromatic:
+    needs: ci
+    if: github.ref_type != 'tag'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # TurboSnap compara contra el historial
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npm run tokens:build
+      - run: npm run build -w @dashces/storybook -- --stats-json
+      - uses: chromaui/action@latest
+        with:
+          projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
+          storybookBuildDir: apps/storybook/storybook-static
+          onlyChanged: true
+          # Un cambio visual no rompe CI: el check "UI Tests" de Chromatic pide aprobarlo en el PR.
+          exitZeroOnChanges: true
+          # Lo que llega a main es la nueva línea base.
+          autoAcceptChanges: main

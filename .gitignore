@@ -7,3 +7,4 @@ storybook-static
 .tsbuild
 *.tsbuildinfo
 .vitest
+packages/*/LICENSE

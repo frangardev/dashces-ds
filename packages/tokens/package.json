@@ -1,6 +1,15 @@
 {
   "name": "@dashces/tokens",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Tokens de diseño de ds-dashces (DTCG, tres capas): CSS por tema, @theme de Tailwind v4 y tokens en TypeScript.",
+  "license": "MIT",
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "tailwindcss",
+    "theme",
+    "css-variables"
+  ],
   "type": "module",
   "files": [
     "dist"
@@ -18,9 +27,14 @@
     }
   },
   "scripts": {
-    "build": "node ../../scripts/build-tokens.mjs"
+    "build": "node ../../scripts/build-tokens.mjs",
+    "prepack": "node ../../scripts/copy-license.mjs"
   },
   "devDependencies": {
     "style-dictionary": "^5.8.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
   }
 }

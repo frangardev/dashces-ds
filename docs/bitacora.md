@@ -221,3 +221,22 @@ Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % func
   - Los componentes apuntan al tema por defecto, así que todo `dashces-light` queda sin referencia.
 - No se agrega a CI: sería una dependencia externa nueva; la prueba propia cubre la estructura.
 - **Pruebas:** `ai` → 8 en verde; prettier, lint y ai:check en verde.
+
+## Paso 7: publicación — inicio (2026-12-11 18:53)
+- Decisiones del usuario: scope `@dashces` (crea la org en npm), repositorio público en GitHub, licencia MIT, publicación desde GitHub Actions al subir el tag (con provenance), `referencias/` visible, correo de los commits cambiado al noreply de GitHub antes del primer push.
+- Plan: manifiestos listos para publicar (1.0.0, licencia, repositorio, acceso público); `release:check` que empaqueta los tarballs y los instala en una app Vite + Tailwind de prueba; modos de Chromatic por tema y job de Chromatic en CI; workflow de release por tag; CHANGELOG.
+- Preparación local hecha:
+  - Paquetes en 1.0.0 con licencia MIT y `publishConfig` público con provenance. `ui` depende de `tokens` con `^1.0.0` y declara `sideEffects: false`. El `LICENSE` de la raíz se copia a cada paquete en `prepack`.
+  - `ui` sale con `'use client'` (banner de tsup): sin eso, importarlo desde un Server Component de Next.js falla por el contexto y los hooks.
+  - `npm run release:check` (`scripts/pack-check.mjs`):
+    - empaqueta los tres paquetes y revisa que cada tarball solo traiga lo que debe;
+    - los instala en una app Vite + React + Tailwind v4 nueva;
+    - corre `tsc` (con un `@ts-expect-error` que prueba que los tipos son reales) y `vite build`;
+    - comprueba que el CSS trae los tokens, los temas y `.rounded-card-radius`, que solo existe dentro de Card. Eso prueba que `@source` encuentra las clases en `dist`;
+    - carga el plugin con la configuración recomendada;
+    - con un tag como argumento, exige que coincida con la versión.
+  - Chromatic: un modo por tema, sacado de los tokens, y `pauseAnimationAtEnd`. Nuevo job `chromatic` en CI con TurboSnap (el build lleva `--stats-json`). Los cambios visuales se aprueban en el PR y `main` acepta su línea base.
+  - `release.yml`: con un tag `v*`, corre CI completo (reutilizable con `workflow_call`), luego `release:check` con el tag, y publica los tres paquetes.
+  - `CHANGELOG.md`.
+  - `STORYBOOK_URL` en `scripts/config.mjs`: cuando tenga valor, la skill enlaza cada story.
+- Validación: `npm test` → 692 en verde, cobertura 99 / 97.72 / 99.59 / 99.73. `release:check`, lint, typecheck, prettier, docs:check, ai:check y build en verde.

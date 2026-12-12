@@ -44,6 +44,12 @@ const preview: Preview = {
     a11y: { test: 'error' },
     controls: { expanded: true },
     backgrounds: { disable: true },
+    // Chromatic toma una captura por tema (un modo por cada tema que construyen los tokens) y
+    // detiene las animaciones de entrada (Drawer, Toast) en su estado final.
+    chromatic: {
+      modes: Object.fromEntries(themes.map((t) => [t, { theme: t }])),
+      pauseAnimationAtEnd: true,
+    },
     options: {
       storySort: { order: ['Introducción', 'Guías', 'Fundamentos', 'Temas', 'Base', 'Compuestos', 'Gráficas', 'Estructura', 'Patrones'] },
     },

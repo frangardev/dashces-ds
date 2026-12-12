@@ -1,6 +1,16 @@
 {
   "name": "@dashces/ui",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Componentes React de ds-dashces para interfaces de gestión: dashboards, CRM y herramientas internas.",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "components",
+    "design-system",
+    "tailwindcss",
+    "dashboard",
+    "crm"
+  ],
   "type": "module",
   "files": [
     "dist"
@@ -14,14 +24,15 @@
     }
   },
   "scripts": {
-    "build": "tsup"
+    "build": "tsup",
+    "prepack": "node ../../scripts/copy-license.mjs"
   },
   "peerDependencies": {
     "react": "^19",
     "react-dom": "^19"
   },
   "dependencies": {
-    "@dashces/tokens": "*",
+    "@dashces/tokens": "^1.0.0",
     "clsx": "^2.1.1",
     "lucide-react": "^1.90.0"
   },
@@ -30,5 +41,10 @@
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.15",
     "tsup": "^9.0.0"
-  }
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "sideEffects": false
 }

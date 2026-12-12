@@ -16,7 +16,7 @@ import path from 'node:path';
 import { defaultTheme, themes, tokens } from '@dashces/tokens';
 import { loadComponents, ROOT } from './lib/components.mjs';
 import { readApi } from './lib/api.mjs';
-import { packages } from './config.mjs';
+import { packages, STORYBOOK_URL } from './config.mjs';
 import lintPlugin from '../packages/eslint-plugin/src/index.js';
 
 const check = process.argv.includes('--check');
@@ -222,7 +222,10 @@ La app carga la fuente del tema (${themes.map((t) => `${code(t)}: ${firstFamily(
 // eslint.config.js
 import dashces from '${packages.eslintPlugin}';
 export default [dashces.configs.recommended];
-\`\`\``;
+\`\`\`${STORYBOOK_URL ? `\n\nStorybook público, con cada componente, sus stories y su documentación: ${STORYBOOK_URL}` : ''}`;
+
+/** Id de una story; enlazado al Storybook público cuando existe. */
+const storyLink = (id) => (STORYBOOK_URL ? `[${code(id)}](${STORYBOOK_URL}/?path=/story/${id})` : code(id));
 
 // ---------- DESIGN.md ----------
 
@@ -525,7 +528,7 @@ function componentRef(c) {
     '',
     table(
       ['Story', 'Qué muestra'],
-      m.examples.map((e) => [code(e.storyId), e.description]),
+      m.examples.map((e) => [storyLink(e.storyId), e.description]),
     ),
     '',
   );
