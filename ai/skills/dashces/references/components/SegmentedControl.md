@@ -121,9 +121,9 @@ Además acepta los atributos de `Omit< HTMLAttributes<HTMLDivElement>, 'onChange
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-segmentedcontrol--default` | Periodos. |
-| `base-segmentedcontrol--keyboard` | Flechas, Inicio y Fin. |
-| `base-segmentedcontrol--with-disabled` | Con un segmento deshabilitado. |
+| [`base-segmentedcontrol--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-segmentedcontrol--default) | Periodos. |
+| [`base-segmentedcontrol--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-segmentedcontrol--keyboard) | Flechas, Inicio y Fin. |
+| [`base-segmentedcontrol--with-disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-segmentedcontrol--with-disabled) | Con un segmento deshabilitado. |
 
 ## Relacionados
 

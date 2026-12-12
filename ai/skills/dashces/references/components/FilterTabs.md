@@ -121,9 +121,9 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'onChange'
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-filtertabs--default` | Estados con conteo. |
-| `base-filtertabs--large-counts` | Conteos grandes y en cero. |
-| `base-filtertabs--keyboard` | Teclado. |
+| [`base-filtertabs--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-filtertabs--default) | Estados con conteo. |
+| [`base-filtertabs--large-counts`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-filtertabs--large-counts) | Conteos grandes y en cero. |
+| [`base-filtertabs--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-filtertabs--keyboard) | Teclado. |
 
 ## Relacionados
 

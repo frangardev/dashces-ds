@@ -170,11 +170,11 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'children'
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-kanbanboard--read-only` | Solo lectura, con columna vacía y vencido. |
-| `compuestos-kanbanboard--keyboard-move` | Mover con Alt + flechas y abrir con Enter. |
-| `compuestos-kanbanboard--open-with-mouse` | Abrir con clic en la tarjeta. |
-| `compuestos-kanbanboard--many-deals` | Muchas tarjetas. |
-| `compuestos-kanbanboard--single-deal-card` | DealCard suelta con textos largos. |
+| [`compuestos-kanbanboard--read-only`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-kanbanboard--read-only) | Solo lectura, con columna vacía y vencido. |
+| [`compuestos-kanbanboard--keyboard-move`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-kanbanboard--keyboard-move) | Mover con Alt + flechas y abrir con Enter. |
+| [`compuestos-kanbanboard--open-with-mouse`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-kanbanboard--open-with-mouse) | Abrir con clic en la tarjeta. |
+| [`compuestos-kanbanboard--many-deals`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-kanbanboard--many-deals) | Muchas tarjetas. |
+| [`compuestos-kanbanboard--single-deal-card`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-kanbanboard--single-deal-card) | DealCard suelta con textos largos. |
 
 ## Relacionados
 

@@ -114,10 +114,10 @@ Además acepta los atributos de `FieldBaseProps`, `TextareaHTMLAttributes<HTMLTe
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-textarea--default` | Con ayuda. |
-| `base-textarea--error` | Con error. |
-| `base-textarea--disabled` | Deshabilitado. |
-| `base-textarea--typing` | Escritura con varias líneas. |
+| [`base-textarea--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-textarea--default) | Con ayuda. |
+| [`base-textarea--error`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-textarea--error) | Con error. |
+| [`base-textarea--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-textarea--disabled) | Deshabilitado. |
+| [`base-textarea--typing`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-textarea--typing) | Escritura con varias líneas. |
 
 ## Relacionados
 

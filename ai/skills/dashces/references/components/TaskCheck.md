@@ -125,11 +125,11 @@ Además acepta los atributos de `Omit< InputHTMLAttributes<HTMLInputElement>, 't
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-taskcheck--pending` | Pendiente. |
-| `base-taskcheck--overdue` | Vencida. |
-| `base-taskcheck--done` | Completada. |
-| `base-taskcheck--toggle` | Completar y reabrir con mouse y teclado. |
-| `base-taskcheck--disabled` | Deshabilitado. |
+| [`base-taskcheck--pending`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-taskcheck--pending) | Pendiente. |
+| [`base-taskcheck--overdue`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-taskcheck--overdue) | Vencida. |
+| [`base-taskcheck--done`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-taskcheck--done) | Completada. |
+| [`base-taskcheck--toggle`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-taskcheck--toggle) | Completar y reabrir con mouse y teclado. |
+| [`base-taskcheck--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-taskcheck--disabled) | Deshabilitado. |
 
 ## Relacionados
 

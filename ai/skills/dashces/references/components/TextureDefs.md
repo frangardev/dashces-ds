@@ -159,9 +159,9 @@ Además acepta los atributos de `Omit<SVGAttributes<SVGSVGElement>, 'children'>`
 
 | Story | Qué muestra |
 | --- | --- |
-| `graficas-texturedefs--todas` | Las siete texturas del tema activo. |
-| `graficas-texturedefs--muestras-en-lista` | TextureSwatch sm junto a nombres. |
-| `graficas-texturedefs--defs-en-svg` | TextureDefs dentro de un SVG propio. |
+| [`graficas-texturedefs--todas`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-texturedefs--todas) | Las siete texturas del tema activo. |
+| [`graficas-texturedefs--muestras-en-lista`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-texturedefs--muestras-en-lista) | TextureSwatch sm junto a nombres. |
+| [`graficas-texturedefs--defs-en-svg`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-texturedefs--defs-en-svg) | TextureDefs dentro de un SVG propio. |
 
 ## Relacionados
 

@@ -119,10 +119,10 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLSpanElement>, 'children
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-avatar--default` | Persona. |
-| `base-avatar--company` | Empresa. |
-| `base-avatar--sizes` | Tamaños. |
-| `base-avatar--with-name` | Decorativo junto al nombre. |
+| [`base-avatar--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-avatar--default) | Persona. |
+| [`base-avatar--company`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-avatar--company) | Empresa. |
+| [`base-avatar--sizes`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-avatar--sizes) | Tamaños. |
+| [`base-avatar--with-name`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-avatar--with-name) | Decorativo junto al nombre. |
 
 ## Relacionados
 

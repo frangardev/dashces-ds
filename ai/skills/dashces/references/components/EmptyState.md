@@ -123,10 +123,10 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'title'>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-emptystate--with-action` | Con ícono, descripción y acción. |
-| `compuestos-emptystate--no-tasks` | Lista de tareas vacía. |
-| `compuestos-emptystate--compact` | Compacto. |
-| `compuestos-emptystate--title-only` | Solo título. |
+| [`compuestos-emptystate--with-action`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-emptystate--with-action) | Con ícono, descripción y acción. |
+| [`compuestos-emptystate--no-tasks`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-emptystate--no-tasks) | Lista de tareas vacía. |
+| [`compuestos-emptystate--compact`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-emptystate--compact) | Compacto. |
+| [`compuestos-emptystate--title-only`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-emptystate--title-only) | Solo título. |
 
 ## Relacionados
 

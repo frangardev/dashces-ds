@@ -136,11 +136,11 @@ formulario de oportunidad). Atrapa el foco, cierra con Escape y devuelve el foco
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-drawer--default` | Abrir, Escape y foco de vuelta. |
-| `compuestos-drawer--with-form` | Formulario con pie y foco atrapado. |
-| `compuestos-drawer--close-button` | Cerrar con el botón. |
-| `compuestos-drawer--open-by-default` | Abierto, con título largo. |
-| `compuestos-drawer--from-start` | Desde la izquierda. |
+| [`compuestos-drawer--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-drawer--default) | Abrir, Escape y foco de vuelta. |
+| [`compuestos-drawer--with-form`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-drawer--with-form) | Formulario con pie y foco atrapado. |
+| [`compuestos-drawer--close-button`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-drawer--close-button) | Cerrar con el botón. |
+| [`compuestos-drawer--open-by-default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-drawer--open-by-default) | Abierto, con título largo. |
+| [`compuestos-drawer--from-start`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-drawer--from-start) | Desde la izquierda. |
 
 ## Relacionados
 

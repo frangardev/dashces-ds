@@ -191,11 +191,11 @@ Además acepta los atributos de `HTMLAttributes<HTMLDivElement>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-card--kpi-header` | Etiqueta, valor grande, subtítulo, acción y pie. |
-| `compuestos-card--title-header` | Título de tabla con conteo y botón. |
-| `compuestos-card--with-footer-action` | Sangría compacta y acción en el pie. |
-| `compuestos-card--without-header` | Tarjeta que solo agrupa. |
-| `compuestos-card--long-texts` | Textos largos. |
+| [`compuestos-card--kpi-header`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--kpi-header) | Etiqueta, valor grande, subtítulo, acción y pie. |
+| [`compuestos-card--title-header`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--title-header) | Título de tabla con conteo y botón. |
+| [`compuestos-card--with-footer-action`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--with-footer-action) | Sangría compacta y acción en el pie. |
+| [`compuestos-card--without-header`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--without-header) | Tarjeta que solo agrupa. |
+| [`compuestos-card--long-texts`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--long-texts) | Textos largos. |
 
 ## Relacionados
 

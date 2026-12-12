@@ -120,11 +120,11 @@ Además acepta los atributos de `FieldBaseProps`, `Omit<SelectHTMLAttributes<HTM
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-select--default` | Con placeholder. |
-| `base-select--with-value` | Con valor inicial. |
-| `base-select--error` | Con error. |
-| `base-select--disabled` | Deshabilitado. |
-| `base-select--keyboard` | Selección con teclado. |
+| [`base-select--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-select--default) | Con placeholder. |
+| [`base-select--with-value`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-select--with-value) | Con valor inicial. |
+| [`base-select--error`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-select--error) | Con error. |
+| [`base-select--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-select--disabled) | Deshabilitado. |
+| [`base-select--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-select--keyboard) | Selección con teclado. |
 
 ## Relacionados
 

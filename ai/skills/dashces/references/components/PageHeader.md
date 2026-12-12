@@ -124,11 +124,11 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLElement>, 'title'>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `estructura-pageheader--default` | Título y descripción. |
-| `estructura-pageheader--with-period` | Con periodo. |
-| `estructura-pageheader--with-primary-action` | Con acción primaria. |
-| `estructura-pageheader--title-only` | Solo título. |
-| `estructura-pageheader--long-title` | Título largo. |
+| [`estructura-pageheader--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-pageheader--default) | Título y descripción. |
+| [`estructura-pageheader--with-period`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-pageheader--with-period) | Con periodo. |
+| [`estructura-pageheader--with-primary-action`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-pageheader--with-primary-action) | Con acción primaria. |
+| [`estructura-pageheader--title-only`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-pageheader--title-only) | Solo título. |
+| [`estructura-pageheader--long-title`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-pageheader--long-title) | Título largo. |
 
 ## Relacionados
 

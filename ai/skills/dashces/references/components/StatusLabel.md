@@ -124,9 +124,9 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLSpanElement>, 'children
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-statuslabel--all-statuses` | Los cinco estados. |
-| `base-statuslabel--client` | Cliente. |
-| `base-statuslabel--custom-label` | Texto en plural. |
+| [`base-statuslabel--all-statuses`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-statuslabel--all-statuses) | Los cinco estados. |
+| [`base-statuslabel--client`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-statuslabel--client) | Cliente. |
+| [`base-statuslabel--custom-label`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-statuslabel--custom-label) | Texto en plural. |
 
 ## Relacionados
 

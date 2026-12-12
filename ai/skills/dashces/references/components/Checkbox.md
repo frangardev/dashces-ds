@@ -127,11 +127,11 @@ Además acepta los atributos de `Omit<InputHTMLAttributes<HTMLInputElement>, 'ty
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-checkbox--default` | Con texto. |
-| `base-checkbox--checked` | Marcado. |
-| `base-checkbox--indeterminate` | Mixto. |
-| `base-checkbox--hidden-label` | Solo casilla (tabla). |
-| `base-checkbox--disabled` | Deshabilitado. |
+| [`base-checkbox--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-checkbox--default) | Con texto. |
+| [`base-checkbox--checked`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-checkbox--checked) | Marcado. |
+| [`base-checkbox--indeterminate`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-checkbox--indeterminate) | Mixto. |
+| [`base-checkbox--hidden-label`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-checkbox--hidden-label) | Solo casilla (tabla). |
+| [`base-checkbox--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-checkbox--disabled) | Deshabilitado. |
 
 ## Relacionados
 

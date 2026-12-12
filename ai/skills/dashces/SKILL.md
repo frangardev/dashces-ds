@@ -35,6 +35,8 @@ import dashces from '@dashces/eslint-plugin';
 export default [dashces.configs.recommended];
 ```
 
+Storybook público, con cada componente, sus stories y su documentación: https://main--6b1d6a55b8c116bd1e6df473.chromatic.com
+
 ## Reglas
 
 - **`accent` es escaso.** Solo para lo más importante y puntual de una vista: la barra de progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca en estados normales ni en botones.

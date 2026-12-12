@@ -174,16 +174,16 @@ Además acepta los atributos de `Omit<ButtonHTMLAttributes<HTMLButtonElement>, '
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-button--primary` | Acción principal. |
-| `base-button--secondary` | Acción de apoyo. |
-| `base-button--ghost` | Acción terciaria con flecha al final. |
-| `base-button--small` | Tamaño sm. |
-| `base-button--with-icon` | Con ícono al inicio. |
-| `base-button--disabled` | Deshabilitado. |
-| `base-button--loading` | Cargando. |
-| `base-button--keyboard` | Activación con teclado y foco visible. |
-| `base-button--form-footer` | Pie de formulario: secondary + primary. |
-| `base-button--long-text` | Texto largo: el botón crece sin partir la línea. |
+| [`base-button--primary`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--primary) | Acción principal. |
+| [`base-button--secondary`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--secondary) | Acción de apoyo. |
+| [`base-button--ghost`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--ghost) | Acción terciaria con flecha al final. |
+| [`base-button--small`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--small) | Tamaño sm. |
+| [`base-button--with-icon`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--with-icon) | Con ícono al inicio. |
+| [`base-button--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--disabled) | Deshabilitado. |
+| [`base-button--loading`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--loading) | Cargando. |
+| [`base-button--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--keyboard) | Activación con teclado y foco visible. |
+| [`base-button--form-footer`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--form-footer) | Pie de formulario: secondary + primary. |
+| [`base-button--long-text`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--long-text) | Texto largo: el botón crece sin partir la línea. |
 
 ## Relacionados
 

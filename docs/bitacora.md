@@ -246,3 +246,11 @@ Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % func
   - El paso de Chromatic recibe `storybookConfigDir`, que TurboSnap 2.0 no encontraba. TurboSnap se habilita hasta tener 10 builds desde CI.
   - `npm test` → 692 en verde.
 - npm: el token es "stage only" (sin omitir 2FA). `release.yml` usa `npm stage publish --provenance` dentro de cada paquete, porque `npm stage` no entiende de workspaces. Las versiones se aprueban con 2FA en npmjs.com. La prueba en seco en local funcionó.
+- Historial (2026-12-12), a pedido del usuario:
+  - Se cambió el correo de autor y committer de los 14 commits a la dirección pública de GitHub, con `git filter-branch`, que conserva fechas y mensajes. El árbol final es idéntico al anterior.
+  - Se subió con `--force-with-lease`. El repositorio era nuevo y nadie más lo había clonado.
+  - Se descartó la dependencia `chromatic` instalada a mano: CI usa `chromaui/action`.
+- Storybook público: https://main--6b1d6a55b8c116bd1e6df473.chromatic.com. CI y Chromatic pasaron en `main` y Chromatic tomó la línea base.
+  - El servidor MCP responde en `/mcp` del Storybook publicado. `docs-list` y `docs-show` entregan la metadata completa; hubo un 502 aislado y los siguientes 3 intentos funcionaron.
+  - La URL quedó en `STORYBOOK_URL`, en `homepage` de los paquetes, en sus READMEs, en la guía "Uso con IA" y en la skill. Las 155 ligas a stories de la skill existen en el `index.json` publicado.
+  - `release:check v1.0.0` en verde.

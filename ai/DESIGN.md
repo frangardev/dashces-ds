@@ -647,6 +647,8 @@ import dashces from '@dashces/eslint-plugin';
 export default [dashces.configs.recommended];
 ```
 
+Storybook público, con cada componente, sus stories y su documentación: https://main--6b1d6a55b8c116bd1e6df473.chromatic.com
+
 La guía completa para construir pantallas con el sistema es la skill `@skills/dashces/SKILL.md`.
 
 ## Colors

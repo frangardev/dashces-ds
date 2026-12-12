@@ -13,9 +13,14 @@ Storybook expone un servidor MCP en `/mcp` con la documentación de cada compone
 (cuándo usarlo y cuándo no, variantes, estados, accesibilidad, reglas de color), sus props y el código de
 cada story. También estas guías, la de temas y los patrones.
 
+El Storybook público lo sirve sin instalar nada:
+
 ```bash
-# Claude Code, con Storybook corriendo (npm run storybook)
-claude mcp add --transport http dashces-storybook http://localhost:6006/mcp
+# Claude Code
+claude mcp add --transport http dashces-storybook https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/mcp
+
+# Mientras desarrollas el sistema, con Storybook local (npm run storybook)
+claude mcp add --transport http dashces-storybook-local http://localhost:6006/mcp
 ```
 
 Herramientas principales: `docs-list` (todos los componentes y guías), `docs-show` (un componente o guía

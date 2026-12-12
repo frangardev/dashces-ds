@@ -133,9 +133,9 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'children'
 
 | Story | Qué muestra |
 | --- | --- |
-| `estructura-appshell--default` | Vista con barra, encabezado y tarjetas. |
-| `estructura-appshell--mobile-menu` | Menú en pantallas angostas. |
-| `estructura-appshell--skip-link` | Saltar al contenido con teclado. |
+| [`estructura-appshell--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-appshell--default) | Vista con barra, encabezado y tarjetas. |
+| [`estructura-appshell--mobile-menu`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-appshell--mobile-menu) | Menú en pantallas angostas. |
+| [`estructura-appshell--skip-link`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-appshell--skip-link) | Saltar al contenido con teclado. |
 
 ## Relacionados
 

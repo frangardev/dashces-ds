@@ -112,8 +112,8 @@ Además acepta los atributos de `HTMLAttributes<HTMLSpanElement>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-signalbadge--default` | Señal. |
-| `base-signalbadge--in-row` | Junto a una empresa. |
+| [`base-signalbadge--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-signalbadge--default) | Señal. |
+| [`base-signalbadge--in-row`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-signalbadge--in-row) | Junto a una empresa. |
 
 ## Relacionados
 

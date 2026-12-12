@@ -172,14 +172,14 @@ Además acepta los atributos de `HTMLAttributes<HTMLElement>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-taskrow--next-steps-widget` | Widget completo, como la referencia, con estado. |
-| `compuestos-taskrow--pending` | Pendiente de hoy. |
-| `compuestos-taskrow--overdue` | Vencida. |
-| `compuestos-taskrow--done` | Hecha. |
-| `compuestos-taskrow--upcoming` | Día futuro. |
-| `compuestos-taskrow--action-keyboard` | Teclado: completar y llamar. |
-| `compuestos-taskrow--long-texts` | Textos largos. |
-| `compuestos-taskrow--minimal-row` | Solo título. |
+| [`compuestos-taskrow--next-steps-widget`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--next-steps-widget) | Widget completo, como la referencia, con estado. |
+| [`compuestos-taskrow--pending`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--pending) | Pendiente de hoy. |
+| [`compuestos-taskrow--overdue`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--overdue) | Vencida. |
+| [`compuestos-taskrow--done`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--done) | Hecha. |
+| [`compuestos-taskrow--upcoming`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--upcoming) | Día futuro. |
+| [`compuestos-taskrow--action-keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--action-keyboard) | Teclado: completar y llamar. |
+| [`compuestos-taskrow--long-texts`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--long-texts) | Textos largos. |
+| [`compuestos-taskrow--minimal-row`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-taskrow--minimal-row) | Solo título. |
 
 ## Relacionados
 

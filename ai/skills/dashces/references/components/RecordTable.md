@@ -151,14 +151,14 @@ En pantallas angostas se desplaza en horizontal dentro de su propio contenedor.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-recordtable--default` | Tabla de empresas. |
-| `compuestos-recordtable--selectable` | Selección y "Seleccionar todas". |
-| `compuestos-recordtable--row-action` | Acción por fila. |
-| `compuestos-recordtable--keyboard` | Teclado. |
-| `compuestos-recordtable--empty` | Vacía. |
-| `compuestos-recordtable--empty-with-empty-state` | Vacía con EmptyState. |
-| `compuestos-recordtable--single-row` | Una fila. |
-| `compuestos-recordtable--controlled-with-filter` | Controlada con buscador. |
+| [`compuestos-recordtable--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--default) | Tabla de empresas. |
+| [`compuestos-recordtable--selectable`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--selectable) | Selección y "Seleccionar todas". |
+| [`compuestos-recordtable--row-action`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--row-action) | Acción por fila. |
+| [`compuestos-recordtable--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--keyboard) | Teclado. |
+| [`compuestos-recordtable--empty`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--empty) | Vacía. |
+| [`compuestos-recordtable--empty-with-empty-state`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--empty-with-empty-state) | Vacía con EmptyState. |
+| [`compuestos-recordtable--single-row`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--single-row) | Una fila. |
+| [`compuestos-recordtable--controlled-with-filter`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-recordtable--controlled-with-filter) | Controlada con buscador. |
 
 ## Relacionados
 

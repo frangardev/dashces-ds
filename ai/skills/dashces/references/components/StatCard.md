@@ -140,13 +140,13 @@ Además acepta los atributos de `Omit<CardProps, 'children' | 'title' | 'inset'>
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-statcard--trend-up` | Tendencia al alza. |
-| `compuestos-statcard--trend-down` | Tendencia a la baja (negativa). |
-| `compuestos-statcard--down-is-good` | Baja que es buena. |
-| `compuestos-statcard--flat` | Sin cambio. |
-| `compuestos-statcard--highlighted` | Dato clave en accent. |
-| `compuestos-statcard--with-action-and-footer` | Con acción y pie. |
-| `compuestos-statcard--zero-value` | Valor en cero. |
+| [`compuestos-statcard--trend-up`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--trend-up) | Tendencia al alza. |
+| [`compuestos-statcard--trend-down`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--trend-down) | Tendencia a la baja (negativa). |
+| [`compuestos-statcard--down-is-good`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--down-is-good) | Baja que es buena. |
+| [`compuestos-statcard--flat`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--flat) | Sin cambio. |
+| [`compuestos-statcard--highlighted`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--highlighted) | Dato clave en accent. |
+| [`compuestos-statcard--with-action-and-footer`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--with-action-and-footer) | Con acción y pie. |
+| [`compuestos-statcard--zero-value`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-statcard--zero-value) | Valor en cero. |
 
 ## Relacionados
 

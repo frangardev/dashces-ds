@@ -169,12 +169,12 @@ Además acepta los atributos de `Omit<TableHTMLAttributes<HTMLTableElement>, 'ch
 
 | Story | Qué muestra |
 | --- | --- |
-| `graficas-piechart--leads-por-fuente` | Pastel con leyenda en una Card, como la referencia. |
-| `graficas-piechart--sin-leyenda` | Solo el pastel, con tabla oculta. |
-| `graficas-piechart--una-categoria` | Una sola categoría: círculo completo. |
-| `graficas-piechart--sin-datos` | Total en cero. |
-| `graficas-piechart--angosto` | Se encoge con el contenedor. |
-| `graficas-piechart--leyenda-sola` | ChartLegend con una celda resaltada. |
+| [`graficas-piechart--leads-por-fuente`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-piechart--leads-por-fuente) | Pastel con leyenda en una Card, como la referencia. |
+| [`graficas-piechart--sin-leyenda`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-piechart--sin-leyenda) | Solo el pastel, con tabla oculta. |
+| [`graficas-piechart--una-categoria`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-piechart--una-categoria) | Una sola categoría: círculo completo. |
+| [`graficas-piechart--sin-datos`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-piechart--sin-datos) | Total en cero. |
+| [`graficas-piechart--angosto`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-piechart--angosto) | Se encoge con el contenedor. |
+| [`graficas-piechart--leyenda-sola`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-piechart--leyenda-sola) | ChartLegend con una celda resaltada. |
 
 ## Relacionados
 

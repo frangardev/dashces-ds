@@ -123,10 +123,10 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLElement>, 'children'>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-timeline--default` | Historial de una empresa. |
-| `compuestos-timeline--single-event` | Un evento. |
-| `compuestos-timeline--empty` | Vacío. |
-| `compuestos-timeline--long-texts` | Textos largos. |
+| [`compuestos-timeline--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-timeline--default) | Historial de una empresa. |
+| [`compuestos-timeline--single-event`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-timeline--single-event) | Un evento. |
+| [`compuestos-timeline--empty`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-timeline--empty) | Vacío. |
+| [`compuestos-timeline--long-texts`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-timeline--long-texts) | Textos largos. |
 
 ## Relacionados
 

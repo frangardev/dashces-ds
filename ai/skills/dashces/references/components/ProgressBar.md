@@ -117,10 +117,10 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'children'
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-progressbar--default` | 1 de 6. |
-| `base-progressbar--empty` | En cero. |
-| `base-progressbar--complete` | Completa. |
-| `base-progressbar--without-text` | Sin texto. |
+| [`base-progressbar--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-progressbar--default) | 1 de 6. |
+| [`base-progressbar--empty`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-progressbar--empty) | En cero. |
+| [`base-progressbar--complete`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-progressbar--complete) | Completa. |
+| [`base-progressbar--without-text`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-progressbar--without-text) | Sin texto. |
 
 ## Relacionados
 

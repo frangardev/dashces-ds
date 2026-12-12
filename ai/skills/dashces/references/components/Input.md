@@ -132,11 +132,11 @@ Además acepta los atributos de `FieldBaseProps`, `Omit<InputHTMLAttributes<HTML
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-input--default` | Campo con etiqueta. |
-| `base-input--with-icon-and-hint` | Con ícono y ayuda. |
-| `base-input--error` | Con error. |
-| `base-input--disabled` | Deshabilitado. |
-| `base-input--typing` | Escritura y foco con teclado. |
+| [`base-input--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-input--default) | Campo con etiqueta. |
+| [`base-input--with-icon-and-hint`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-input--with-icon-and-hint) | Con ícono y ayuda. |
+| [`base-input--error`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-input--error) | Con error. |
+| [`base-input--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-input--disabled) | Deshabilitado. |
+| [`base-input--typing`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-input--typing) | Escritura y foco con teclado. |
 
 ## Relacionados
 

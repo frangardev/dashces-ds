@@ -163,12 +163,12 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'title'>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-toast--success` | Éxito. |
-| `compuestos-toast--info` | Informativo. |
-| `compuestos-toast--danger` | Error. |
-| `compuestos-toast--with-undo` | Con "Deshacer". |
-| `compuestos-toast--long-text` | Textos largos. |
-| `compuestos-toast--with-provider` | Provider: aparecer, deshacer, Escape y cierre automático. |
+| [`compuestos-toast--success`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-toast--success) | Éxito. |
+| [`compuestos-toast--info`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-toast--info) | Informativo. |
+| [`compuestos-toast--danger`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-toast--danger) | Error. |
+| [`compuestos-toast--with-undo`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-toast--with-undo) | Con "Deshacer". |
+| [`compuestos-toast--long-text`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-toast--long-text) | Textos largos. |
+| [`compuestos-toast--with-provider`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-toast--with-provider) | Provider: aparecer, deshacer, Escape y cierre automático. |
 
 ## Relacionados
 

@@ -127,12 +127,12 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLOListElement>, 'childre
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-stagestepper--in-progress` | En Diagnóstico. |
-| `compuestos-stagestepper--first-stage` | Primera etapa. |
-| `compuestos-stagestepper--won` | Ganada. |
-| `compuestos-stagestepper--compact` | Compacto. |
-| `compuestos-stagestepper--three-stages` | Proceso corto. |
-| `compuestos-stagestepper--no-current` | Sin etapa actual. |
+| [`compuestos-stagestepper--in-progress`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-stagestepper--in-progress) | En Diagnóstico. |
+| [`compuestos-stagestepper--first-stage`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-stagestepper--first-stage) | Primera etapa. |
+| [`compuestos-stagestepper--won`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-stagestepper--won) | Ganada. |
+| [`compuestos-stagestepper--compact`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-stagestepper--compact) | Compacto. |
+| [`compuestos-stagestepper--three-stages`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-stagestepper--three-stages) | Proceso corto. |
+| [`compuestos-stagestepper--no-current`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-stagestepper--no-current) | Sin etapa actual. |
 
 ## Relacionados
 

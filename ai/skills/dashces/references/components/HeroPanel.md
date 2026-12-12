@@ -130,10 +130,10 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'title'>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `compuestos-heropanel--with-progress` | Frase, acción y progreso. |
-| `compuestos-heropanel--headline-only` | Solo frase. |
-| `compuestos-heropanel--all-done` | Todo hecho. |
-| `compuestos-heropanel--long-headline` | Textos largos. |
+| [`compuestos-heropanel--with-progress`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-heropanel--with-progress) | Frase, acción y progreso. |
+| [`compuestos-heropanel--headline-only`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-heropanel--headline-only) | Solo frase. |
+| [`compuestos-heropanel--all-done`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-heropanel--all-done) | Todo hecho. |
+| [`compuestos-heropanel--long-headline`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-heropanel--long-headline) | Textos largos. |
 
 ## Relacionados
 

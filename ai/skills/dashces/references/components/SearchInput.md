@@ -122,10 +122,10 @@ Además acepta los atributos de `Omit<FieldBaseProps, 'label'>`, `Omit<InputHTML
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-searchinput--default` | Vacío. |
-| `base-searchinput--with-value` | Con texto y botón limpiar. |
-| `base-searchinput--clear-with-escape` | Escape y botón limpiar. |
-| `base-searchinput--disabled` | Deshabilitado. |
+| [`base-searchinput--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-searchinput--default) | Vacío. |
+| [`base-searchinput--with-value`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-searchinput--with-value) | Con texto y botón limpiar. |
+| [`base-searchinput--clear-with-escape`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-searchinput--clear-with-escape) | Escape y botón limpiar. |
+| [`base-searchinput--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-searchinput--disabled) | Deshabilitado. |
 
 ## Relacionados
 

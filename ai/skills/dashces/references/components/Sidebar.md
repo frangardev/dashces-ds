@@ -151,11 +151,11 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLElement>, 'children'>`.
 
 | Story | Qué muestra |
 | --- | --- |
-| `estructura-sidebar--default` | Barra con marca, secciones y pie. |
-| `estructura-sidebar--navigate` | Cambiar de destino con mouse y teclado. |
-| `estructura-sidebar--collapsible` | Colapsar y expandir. |
-| `estructura-sidebar--collapsed` | Colapsada desde el inicio. |
-| `estructura-sidebar--with-links` | Ítems con enlaces. |
+| [`estructura-sidebar--default`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-sidebar--default) | Barra con marca, secciones y pie. |
+| [`estructura-sidebar--navigate`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-sidebar--navigate) | Cambiar de destino con mouse y teclado. |
+| [`estructura-sidebar--collapsible`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-sidebar--collapsible) | Colapsar y expandir. |
+| [`estructura-sidebar--collapsed`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-sidebar--collapsed) | Colapsada desde el inicio. |
+| [`estructura-sidebar--with-links`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/estructura-sidebar--with-links) | Ítems con enlaces. |
 
 ## Relacionados
 

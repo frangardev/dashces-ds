@@ -149,13 +149,13 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'children'
 
 | Story | Qué muestra |
 | --- | --- |
-| `graficas-funnelchart--ventas` | Embudo de 7 etapas en una Card, como la referencia. |
-| `graficas-funnelchart--por-periodo` | Cambiar el periodo con SegmentedControl. |
-| `graficas-funnelchart--etapa-resaltada` | Resaltar una etapa por índice. |
-| `graficas-funnelchart--sin-resaltado` | Sin accent. |
-| `graficas-funnelchart--etapas-en-cero` | Etapas en cero y conversión sin dato. |
-| `graficas-funnelchart--pocas-etapas` | Tres etapas. |
-| `graficas-funnelchart--angosto` | Scroll horizontal en pantallas angostas. |
+| [`graficas-funnelchart--ventas`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--ventas) | Embudo de 7 etapas en una Card, como la referencia. |
+| [`graficas-funnelchart--por-periodo`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--por-periodo) | Cambiar el periodo con SegmentedControl. |
+| [`graficas-funnelchart--etapa-resaltada`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--etapa-resaltada) | Resaltar una etapa por índice. |
+| [`graficas-funnelchart--sin-resaltado`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--sin-resaltado) | Sin accent. |
+| [`graficas-funnelchart--etapas-en-cero`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--etapas-en-cero) | Etapas en cero y conversión sin dato. |
+| [`graficas-funnelchart--pocas-etapas`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--pocas-etapas) | Tres etapas. |
+| [`graficas-funnelchart--angosto`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/graficas-funnelchart--angosto) | Scroll horizontal en pantallas angostas. |
 
 ## Relacionados
 

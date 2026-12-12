@@ -149,13 +149,13 @@ Además acepta los atributos de `Omit<ButtonHTMLAttributes<HTMLButtonElement>, '
 
 | Story | Qué muestra |
 | --- | --- |
-| `base-iconbutton--primary` | El "+" de un widget. |
-| `base-iconbutton--secondary` | Acción de fila. |
-| `base-iconbutton--ghost` | Cerrar. |
-| `base-iconbutton--sizes` | Los tres tamaños. |
-| `base-iconbutton--disabled` | Deshabilitado. |
-| `base-iconbutton--loading` | Cargando. |
-| `base-iconbutton--keyboard` | Teclado y foco. |
+| [`base-iconbutton--primary`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--primary) | El "+" de un widget. |
+| [`base-iconbutton--secondary`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--secondary) | Acción de fila. |
+| [`base-iconbutton--ghost`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--ghost) | Cerrar. |
+| [`base-iconbutton--sizes`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--sizes) | Los tres tamaños. |
+| [`base-iconbutton--disabled`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--disabled) | Deshabilitado. |
+| [`base-iconbutton--loading`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--loading) | Cargando. |
+| [`base-iconbutton--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-iconbutton--keyboard) | Teclado y foco. |
 
 ## Relacionados
 
