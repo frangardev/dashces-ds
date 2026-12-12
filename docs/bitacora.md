@@ -278,3 +278,8 @@ Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % func
 - Deprecar `0.0.0-stage`.
 
 **Pruebas:** `npm test` → 692 en verde, 103 archivos, las stories en los dos temas, sin violaciones de a11y. Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % funciones, 99.73 % líneas. CI, Chromatic (330 capturas) y Release en verde.
+
+## README del proyecto (2026-12-12 12:42)
+- `README.md` en la raíz, a pedido del usuario. Cubre los paquetes, la instalación (CSS con `@source`, tema y fuente, ESLint), un ejemplo de uso, el uso con IA (MCP del Storybook público, skill, DESIGN.md), los temas propios, el desarrollo y cómo publicar.
+- En Next.js, los íconos y callbacks no pueden pasar de un Server Component a uno de cliente. El README declara la navegación en un archivo con `'use client'`.
+- Los dos ejemplos de código se compilaron (`tsc` y `vite build`) contra los paquetes publicados en npm, y el de uso pasa `@dashces/eslint-plugin`. Las clases que usan existen en el CSS final.
