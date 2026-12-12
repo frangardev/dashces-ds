@@ -1,7 +1,7 @@
 name: Release
 
-# Al subir un tag vX.Y.Z: corre CI completo, prueba los tarballs en una app nueva y publica
-# los tres paquetes en npm con provenance.
+# Al subir un tag vX.Y.Z: corre CI completo, prueba los tarballs en una app nueva y deja los
+# tres paquetes en npm en espera de aprobación (staged publishing), con provenance.
 on:
   push:
     tags: ['v*']
@@ -28,7 +28,14 @@ jobs:
       # Construye tokens y ui, exige que el tag coincida con la versión de los paquetes y los
       # instala en una app Vite + Tailwind de prueba.
       - run: npm run release:check -- ${{ github.ref_name }}
-      # Orden: tokens antes que ui, que depende de él.
-      - run: npm publish -w packages/tokens -w packages/ui -w packages/eslint-plugin
+      # Publicación por etapas: el token de npm es "stage only", así que CI solo deja cada versión
+      # en espera. Un maintainer la aprueba con 2FA en npmjs.com (Staged Packages) o con
+      # `npm stage approve <id>`; primero tokens, porque ui depende de él.
+      # `npm stage` no entiende de workspaces: corre dentro de cada paquete.
+      - name: Dejar las versiones en espera de aprobación en npm
+        run: |
+          for dir in packages/tokens packages/ui packages/eslint-plugin; do
+            (cd "$dir" && npm stage publish --provenance)
+          done
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
