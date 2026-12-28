@@ -31,7 +31,7 @@ export function FieldShell({ id, label, hideLabel = false, hint, error, classNam
   const errorId = error ? `${fieldId}-error` : undefined;
   const describedBy = [hintId, errorId].filter(Boolean).join(' ') || undefined;
   return (
-    <div className={cx('flex flex-col gap-field-label-gap', className)}>
+    <div className={cx('flex min-w-0 flex-col gap-field-label-gap', className)}>
       <label htmlFor={fieldId} className={cx('text-field-label-typography text-field-label-text', hideLabel && 'sr-only')}>
         {label}
       </label>

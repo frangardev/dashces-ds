@@ -27,7 +27,7 @@
     },
     "text": {
       "$type": "color",
-      "$value": "{color.accent}"
+      "$value": "{color.accent-text}"
     },
     "typography": {
       "$type": "typography",

@@ -160,7 +160,7 @@ export function Textures({ theme }: { theme: ThemeName }) {
   return (
     <Section
       title="Texturas"
-      description="Las gráficas distinguen categorías y etapas con texturas, no con colores. De la más clara a la más oscura."
+      description="Las gráficas distinguen categorías y etapas con texturas, no con colores. De la de mayor contraste a la de menor."
     >
       <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">
         {indexes.map((i) => {

@@ -73,10 +73,10 @@ export function Timeline({ items, label, emptyMessage = 'Sin actividad registrad
               </span>
               {!last && <span aria-hidden="true" data-testid="timeline-line" className="w-timeline-line-width flex-1 bg-timeline-line" />}
             </div>
-            <div className={cx('min-w-0 flex-1 pt-2-5', !last && 'pb-timeline-item-gap')}>
+            <div className={cx('min-w-0 flex-1 wrap-break-word pt-2-5', !last && 'pb-timeline-item-gap')}>
               <div className="flex flex-wrap items-baseline justify-between gap-x-3">
                 <p className="min-w-0 text-timeline-title-typography text-timeline-title-text">{item.title}</p>
-                <time dateTime={item.dateTime} className="shrink-0 whitespace-nowrap text-timeline-time-typography text-timeline-time-text">
+                <time dateTime={item.dateTime} className="max-w-full shrink-0 text-timeline-time-typography text-timeline-time-text">
                   {item.time}
                 </time>
               </div>

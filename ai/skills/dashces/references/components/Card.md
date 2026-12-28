@@ -76,10 +76,10 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'title'>`.
 | Prop | Tipo | Por defecto | Descripción |
 | --- | --- | --- | --- |
 | `title` | `ReactNode` | **obligatoria** | Título de la tarjeta ("Embudo de ventas", "Empresas"). Es un encabezado y el nombre accesible de la tarjeta. Obligatorio. |
-| `variant?` | `'label' \| 'title'` | `'label'` | Estilo del título. - `label`: etiqueta pequeña en gris sobre un valor grande (KPI, gráficas). - `title`: título de 20 en semibold (tablas, listas). |
+| `variant?` | `'label' \| 'title'` | `'label'` | Estilo del título. - `label`: etiqueta pequeña en `text` sobre un valor grande (KPI, gráficas). - `title`: título de 20 en semibold (tablas, listas). |
 | `headingLevel?` | `CardHeadingLevel` | `2` | Nivel del encabezado (`h2`, `h3`, `h4`) según la jerarquía de la página. |
 | `meta?` | `ReactNode` | — | Dato junto al título en gris ("40 empresas"). Pensado para `variant="title"`. |
-| `value?` | `ReactNode` | — | Valor grande bajo el título ("7.5%", "$1,240,000"). Usa cifras tabulares. |
+| `value?` | `ReactNode` | — | Valor grande bajo el título ("7.5%", "$1,240,000"). Usa cifras tabulares y baja a `headline` si la tarjeta es angosta. |
 | `subtitle?` | `ReactNode` | — | Texto junto al valor que lo explica ("de las empresas identificadas terminan en venta · 3 de 40"). |
 | `actions?` | `ReactNode` | — | Acciones a la derecha: `IconButton`, `Button`, `SegmentedControl`, `SearchInput`. |
 | `ref?` | `Ref<HTMLDivElement>` | — | Referencia al elemento raíz. |
@@ -105,9 +105,9 @@ Además acepta los atributos de `HTMLAttributes<HTMLDivElement>`.
 | Parte | Qué hace |
 | --- | --- |
 | Card | Caja `surface` con radio de tarjeta (28) y padding interno de 8. Es `section` por defecto; su título la nombra. |
-| CardHeader · título | Encabezado (`h2` por defecto). `label`: 14 en `text-muted`; `title`: 20 semibold en `text`. |
+| CardHeader · título | Encabezado (`h2` por defecto). `label`: 14 en `text`; `title`: 20 semibold en `text`. |
 | CardHeader · meta | Dato junto al título en gris: "40 empresas". |
-| CardHeader · valor | Número protagonista en `display` (44 bold) con cifras tabulares. |
+| CardHeader · valor | Número protagonista en `display` (44 bold) con cifras tabulares; baja a `headline` (32) en tarjetas angostas. |
 | CardHeader · subtítulo | Explica el valor, alineado a su línea base: "leads nuevos". |
 | CardHeader · acciones | A la derecha: IconButton, Button, SegmentedControl o SearchInput. |
 | Cuerpo | Lo que va entre encabezado y pie: HeroPanel, TaskGroup, gráfica, RecordTable. |
@@ -117,7 +117,7 @@ Además acepta los atributos de `HTMLAttributes<HTMLDivElement>`.
 
 | Variante | Cómo se ve | Cuándo elegirla |
 | --- | --- | --- |
-| `CardHeader variant="label"` | Etiqueta pequeña en gris sobre un valor grande. | Widgets de indicadores y gráficas. |
+| `CardHeader variant="label"` | Etiqueta pequeña en `text` sobre un valor grande. | Widgets de indicadores y gráficas. |
 | `CardHeader variant="title"` | Título de 20 semibold con meta al lado. | Tablas y listas largas ("Empresas"). |
 | `inset="default"` | Sangría de 20 en encabezado y pie. | Tarjetas con gráficas o tablas. |
 | `inset="compact"` | Sangría de 14, la misma que el padding de TaskRow. | Tarjetas cuyo contenido son filas, como el widget de próximos pasos. |
@@ -130,6 +130,7 @@ Además acepta los atributos de `HTMLAttributes<HTMLDivElement>`.
 | default | Fondo `surface` sobre `canvas`, sin borde ni sombra en dashces-dark. |
 | sin encabezado | La tarjeta no tiene nombre accesible; usa `as="div"` o pasa `aria-label`. |
 | textos largos | El título y el subtítulo se ajustan en varias líneas; las acciones bajan si no caben. |
+| tarjeta angosta | Si el bloque de texto mide menos de 288, el valor pasa de `display` a `headline` para no salirse. Depende del ancho de la tarjeta, no de la pantalla. |
 
 ## Comportamiento
 
@@ -148,6 +149,7 @@ Además acepta los atributos de `HTMLAttributes<HTMLDivElement>`.
 - Título en mayúscula inicial y sin punto: "Embudo de ventas", "Leads por fuente".
 - El valor va ya formateado para México: "$1,240,000", "7.5%".
 - El subtítulo explica el valor con la base: "de las empresas identificadas terminan en venta · 3 de 40".
+- Título de hasta 4 o 5 palabras y subtítulo de una idea. Si necesitas más contexto, ponlo en la nota del pie.
 - La nota del pie es una conclusión, no una repetición del valor: "La mayor caída está en Conversación".
 
 ## Accesibilidad
@@ -196,6 +198,7 @@ Además acepta los atributos de `HTMLAttributes<HTMLDivElement>`.
 | [`compuestos-card--with-footer-action`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--with-footer-action) | Sangría compacta y acción en el pie. |
 | [`compuestos-card--without-header`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--without-header) | Tarjeta que solo agrupa. |
 | [`compuestos-card--long-texts`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--long-texts) | Textos largos. |
+| [`compuestos-card--narrow`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/compuestos-card--narrow) | Tarjeta angosta con un monto largo y un botón de texto largo. |
 
 ## Relacionados
 

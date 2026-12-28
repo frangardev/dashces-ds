@@ -18,6 +18,8 @@ colors:
     text-faint: "#6e6e6e"
     text-inverse: "#111111"
     accent: "#f5b24a"
+    accent-text: "#f5b24a"
+    text-on-accent: "#111111"
     danger: "#ff8271"
     surface-inverse-hover: "#ffffff"
     transparent: "rgb(0 0 0 / 0)"
@@ -41,195 +43,119 @@ colors:
     accent-border: "rgb(245 178 74 / 0.4)"
     scrim: "rgb(0 0 0 / 0.5)"
   dashces-light:
-    canvas: "#f2f1ee"
+    canvas: "#f0f0f0"
     surface: "#ffffff"
-    surface-raised: "#f2f1ee"
-    surface-sunken: "#f7f6f3"
-    surface-hover: "#fafaf8"
-    surface-inverse: "#161616"
-    border: "#e7e5e0"
-    border-strong: "#8a867e"
-    text: "#161616"
-    text-muted: "#545454"
-    text-faint: "#6b6b6b"
+    surface-raised: "#f0f0f0"
+    surface-sunken: "#f5f5f5"
+    surface-hover: "#fafafa"
+    surface-inverse: "#111111"
+    border: "#e4e4e4"
+    border-strong: "#808080"
+    text: "#111111"
+    text-muted: "#6b6b6b"
+    text-faint: "#707070"
     text-inverse: "#ffffff"
-    accent: "#2f5bea"
+    accent: "#f5b24a"
+    accent-text: "#966000"
+    text-on-accent: "#111111"
     danger: "#c8372d"
-    surface-inverse-hover: "#2b2926"
+    surface-inverse-hover: "#3a3a3a"
     transparent: "rgb(0 0 0 / 0)"
-    focus-ring: "#161616"
+    focus-ring: "#111111"
     shadow: "rgb(0 0 0 / 0.15)"
-    chart-1-ink: "#8a867e"
-    chart-1-base: "#eeede9"
-    chart-2-ink: "#77736b"
-    chart-2-base: "#e6e4df"
-    chart-3-ink: "#67635c"
-    chart-3-base: "#dedbd5"
-    chart-4-ink: "#57534d"
-    chart-4-base: "#d3d0c9"
-    chart-5-ink: "#47443f"
-    chart-5-base: "#c7c3bb"
-    chart-6-ink: "#3a3733"
-    chart-6-base: "#bab6ad"
-    chart-7-ink: "#2b2926"
-    chart-7-base: "#ada99f"
-    ring: "#d6d3cc"
-    accent-border: "rgb(47 91 234 / 0.4)"
+    chart-1-ink: "#2a2a2a"
+    chart-1-base: "#dedede"
+    chart-2-ink: "#3a3a3a"
+    chart-2-base: "#e4e4e4"
+    chart-3-ink: "#4a4a4a"
+    chart-3-base: "#ebebeb"
+    chart-4-ink: "#5c5c5c"
+    chart-4-base: "#f0f0f0"
+    chart-5-ink: "#6e6e6e"
+    chart-5-base: "#f0f0f0"
+    chart-6-ink: "#808080"
+    chart-6-base: "#f5f5f5"
+    chart-7-ink: "#8c8c8c"
+    chart-7-base: "#fafafa"
+    ring: "#d6d6d6"
+    accent-border: "#f5b24a"
     scrim: "rgb(0 0 0 / 0.4)"
 typography:
-  dashces-dark:
-    display:
-      fontFamily: "Inter Tight"
-      fontSize: "44px"
-      fontWeight: 700
-      lineHeight: 1.09
-      letterSpacing: "-1.32px"
-    headline:
-      fontFamily: "Inter Tight"
-      fontSize: "32px"
-      fontWeight: 700
-      lineHeight: 1.125
-      letterSpacing: "-0.96px"
-    title:
-      fontFamily: "Inter Tight"
-      fontSize: "20px"
-      fontWeight: 600
-      lineHeight: 1.2
-      letterSpacing: "-0.4px"
-    body:
-      fontFamily: "Inter Tight"
-      fontSize: "15px"
-      fontWeight: 500
-      lineHeight: 1.333
-      letterSpacing: "0px"
-    label:
-      fontFamily: "Inter Tight"
-      fontSize: "14px"
-      fontWeight: 500
-      lineHeight: 1.286
-      letterSpacing: "0px"
-    label-strong:
-      fontFamily: "Inter Tight"
-      fontSize: "14px"
-      fontWeight: 600
-      lineHeight: 1.286
-      letterSpacing: "0px"
-    label-sm:
-      fontFamily: "Inter Tight"
-      fontSize: "13px"
-      fontWeight: 500
-      lineHeight: 1.385
-      letterSpacing: "0px"
-    label-sm-strong:
-      fontFamily: "Inter Tight"
-      fontSize: "13px"
-      fontWeight: 600
-      lineHeight: 1.385
-      letterSpacing: "0px"
-    caption:
-      fontFamily: "Inter Tight"
-      fontSize: "13px"
-      fontWeight: 400
-      lineHeight: 1.385
-      letterSpacing: "0px"
-    micro:
-      fontFamily: "Inter Tight"
-      fontSize: "12px"
-      fontWeight: 600
-      lineHeight: 1.333
-      letterSpacing: "0px"
-    body-strong:
-      fontFamily: "Inter Tight"
-      fontSize: "15px"
-      fontWeight: 600
-      lineHeight: 1.333
-      letterSpacing: "0px"
-  dashces-light:
-    display:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "44px"
-      fontWeight: 700
-      lineHeight: 1.09
-      letterSpacing: "-1.32px"
-    headline:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "32px"
-      fontWeight: 700
-      lineHeight: 1.125
-      letterSpacing: "-0.96px"
-    title:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "20px"
-      fontWeight: 600
-      lineHeight: 1.2
-      letterSpacing: "-0.4px"
-    body:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "15px"
-      fontWeight: 500
-      lineHeight: 1.333
-      letterSpacing: "0px"
-    label:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "14px"
-      fontWeight: 500
-      lineHeight: 1.286
-      letterSpacing: "0px"
-    label-strong:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "14px"
-      fontWeight: 600
-      lineHeight: 1.286
-      letterSpacing: "0px"
-    label-sm:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "13px"
-      fontWeight: 500
-      lineHeight: 1.385
-      letterSpacing: "0px"
-    label-sm-strong:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "13px"
-      fontWeight: 600
-      lineHeight: 1.385
-      letterSpacing: "0px"
-    caption:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "13px"
-      fontWeight: 400
-      lineHeight: 1.385
-      letterSpacing: "0px"
-    micro:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "12px"
-      fontWeight: 600
-      lineHeight: 1.333
-      letterSpacing: "0px"
-    body-strong:
-      fontFamily: "IBM Plex Sans"
-      fontSize: "15px"
-      fontWeight: 600
-      lineHeight: 1.333
-      letterSpacing: "0px"
+  display:
+    fontFamily: "Inter Tight"
+    fontSize: "44px"
+    fontWeight: 700
+    lineHeight: 1.09
+    letterSpacing: "-1.32px"
+  headline:
+    fontFamily: "Inter Tight"
+    fontSize: "32px"
+    fontWeight: 700
+    lineHeight: 1.125
+    letterSpacing: "-0.96px"
+  title:
+    fontFamily: "Inter Tight"
+    fontSize: "20px"
+    fontWeight: 600
+    lineHeight: 1.2
+    letterSpacing: "-0.4px"
+  body:
+    fontFamily: "Inter Tight"
+    fontSize: "15px"
+    fontWeight: 500
+    lineHeight: 1.333
+    letterSpacing: "0px"
+  label:
+    fontFamily: "Inter Tight"
+    fontSize: "14px"
+    fontWeight: 500
+    lineHeight: 1.286
+    letterSpacing: "0px"
+  label-strong:
+    fontFamily: "Inter Tight"
+    fontSize: "14px"
+    fontWeight: 600
+    lineHeight: 1.286
+    letterSpacing: "0px"
+  label-sm:
+    fontFamily: "Inter Tight"
+    fontSize: "13px"
+    fontWeight: 500
+    lineHeight: 1.385
+    letterSpacing: "0px"
+  label-sm-strong:
+    fontFamily: "Inter Tight"
+    fontSize: "13px"
+    fontWeight: 600
+    lineHeight: 1.385
+    letterSpacing: "0px"
+  caption:
+    fontFamily: "Inter Tight"
+    fontSize: "13px"
+    fontWeight: 400
+    lineHeight: 1.385
+    letterSpacing: "0px"
+  micro:
+    fontFamily: "Inter Tight"
+    fontSize: "12px"
+    fontWeight: 600
+    lineHeight: 1.333
+    letterSpacing: "0px"
+  body-strong:
+    fontFamily: "Inter Tight"
+    fontSize: "15px"
+    fontWeight: 600
+    lineHeight: 1.333
+    letterSpacing: "0px"
 rounded:
-  dashces-dark:
-    none: "0px"
-    checkbox: "4px"
-    row: "16px"
-    panel: "22px"
-    card: "28px"
-    pill: "999px"
-    swatch: "3px"
-    control: "999px"
-  dashces-light:
-    none: "0px"
-    checkbox: "3px"
-    row: "8px"
-    panel: "8px"
-    card: "12px"
-    pill: "999px"
-    swatch: "2px"
-    control: "8px"
+  none: "0px"
+  checkbox: "4px"
+  row: "16px"
+  panel: "22px"
+  card: "28px"
+  pill: "999px"
+  swatch: "3px"
+  control: "999px"
 spacing:
   "0": "0px"
   "1": "4px"
@@ -295,23 +221,23 @@ components:
   app-shell-topbar:
     height: "{spacing.size.control}"
     padding: "{spacing.2}"
-    typography: "{typography.dashces-dark.body-strong}"
+    typography: "{typography.body-strong}"
   app-shell-skip-link:
     backgroundColor: "{colors.dashces-dark.surface-inverse}"
     textColor: "{colors.dashces-dark.text-inverse}"
-    rounded: "{rounded.dashces-dark.control}"
+    rounded: "{rounded.control}"
     padding: "{spacing.control-padding-x}"
     height: "{spacing.size.control}"
-    typography: "{typography.dashces-dark.label-strong}"
+    typography: "{typography.label-strong}"
   avatar-md:
     size: "{spacing.size.avatar}"
   avatar-lg:
     size: "{spacing.size.control}"
   avatar:
-    rounded: "{rounded.dashces-dark.pill}"
+    rounded: "{rounded.pill}"
     backgroundColor: "{colors.dashces-dark.surface-sunken}"
     textColor: "{colors.dashces-dark.text-muted}"
-    typography: "{typography.dashces-dark.micro}"
+    typography: "{typography.micro}"
   button-md:
     height: "{spacing.size.control}"
     padding: "{spacing.control-padding-x}"
@@ -319,8 +245,8 @@ components:
     height: "{spacing.size.control-sm}"
     padding: "{spacing.control-padding-x-sm}"
   button:
-    rounded: "{rounded.dashces-dark.control}"
-    typography: "{typography.dashces-dark.label-strong}"
+    rounded: "{rounded.control}"
+    typography: "{typography.label-strong}"
   button-primary:
     backgroundColor: "{colors.dashces-dark.surface-inverse}"
     textColor: "{colors.dashces-dark.text-inverse}"
@@ -332,110 +258,110 @@ components:
     textColor: "{colors.dashces-dark.text}"
   card:
     backgroundColor: "{colors.dashces-dark.surface}"
-    rounded: "{rounded.dashces-dark.card}"
+    rounded: "{rounded.card}"
   card-header-label:
-    typography: "{typography.dashces-dark.label}"
-    textColor: "{colors.dashces-dark.text-muted}"
+    typography: "{typography.label}"
+    textColor: "{colors.dashces-dark.text}"
   card-header-title:
-    typography: "{typography.dashces-dark.title}"
+    typography: "{typography.title}"
     textColor: "{colors.dashces-dark.text}"
   card-header-meta:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   card-header-value:
-    typography: "{typography.dashces-dark.display}"
+    typography: "{typography.display}"
     textColor: "{colors.dashces-dark.text}"
   card-header-subtitle:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   card-footer:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   chart-legend-header:
-    typography: "{typography.dashces-dark.label-sm}"
+    typography: "{typography.label-sm}"
     textColor: "{colors.dashces-dark.text-muted}"
   chart-legend-cell:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text}"
   chart-legend-highlight:
-    textColor: "{colors.dashces-dark.accent}"
-    typography: "{typography.dashces-dark.label-sm-strong}"
+    textColor: "{colors.dashces-dark.accent-text}"
+    typography: "{typography.label-sm-strong}"
   checkbox:
     size: "{spacing.size.checkbox}"
-    rounded: "{rounded.dashces-dark.checkbox}"
+    rounded: "{rounded.checkbox}"
     backgroundColor: "{colors.dashces-dark.transparent}"
   checkbox-label:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text}"
   drawer:
     width: "{spacing.size.widget}"
     backgroundColor: "{colors.dashces-dark.surface}"
-    rounded: "{rounded.dashces-dark.card}"
+    rounded: "{rounded.card}"
     padding: "{spacing.card-padding}"
   drawer-title:
-    typography: "{typography.dashces-dark.title}"
+    typography: "{typography.title}"
     textColor: "{colors.dashces-dark.text}"
   drawer-description:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   empty-state:
     padding: "{spacing.5}"
   empty-state-title:
-    typography: "{typography.dashces-dark.body-strong}"
+    typography: "{typography.body-strong}"
     textColor: "{colors.dashces-dark.text}"
   empty-state-description:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   field:
     height: "{spacing.size.control}"
     padding: "{spacing.4}"
-    rounded: "{rounded.dashces-dark.control}"
+    rounded: "{rounded.control}"
     backgroundColor: "{colors.dashces-dark.surface-sunken}"
     textColor: "{colors.dashces-dark.text}"
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
   field-label:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   field-hint:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   field-error:
     textColor: "{colors.dashces-dark.danger}"
   filter-tabs-tab:
     height: "{spacing.size.control-sm}"
     padding: "{spacing.3-5}"
-    rounded: "{rounded.dashces-dark.control}"
+    rounded: "{rounded.control}"
     backgroundColor: "{colors.dashces-dark.transparent}"
     textColor: "{colors.dashces-dark.text-muted}"
-    typography: "{typography.dashces-dark.label-sm}"
+    typography: "{typography.label-sm}"
   filter-tabs-active:
     backgroundColor: "{colors.dashces-dark.surface-raised}"
     textColor: "{colors.dashces-dark.text}"
   funnel-chart-value:
-    typography: "{typography.dashces-dark.title}"
+    typography: "{typography.title}"
     textColor: "{colors.dashces-dark.text}"
   funnel-chart-label:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   funnel-chart-pill:
     height: "{spacing.size.chip}"
     padding: "{spacing.2}"
-    rounded: "{rounded.dashces-dark.pill}"
-    typography: "{typography.dashces-dark.micro}"
+    rounded: "{rounded.pill}"
+    typography: "{typography.micro}"
     backgroundColor: "{colors.dashces-dark.surface-inverse}"
     textColor: "{colors.dashces-dark.text-inverse}"
   funnel-chart-pill-highlight:
     backgroundColor: "{colors.dashces-dark.accent}"
-    textColor: "{colors.dashces-dark.text-inverse}"
+    textColor: "{colors.dashces-dark.text-on-accent}"
   hero-panel:
     backgroundColor: "{colors.dashces-dark.surface-raised}"
-    rounded: "{rounded.dashces-dark.panel}"
+    rounded: "{rounded.panel}"
     padding: "{spacing.panel-padding}"
   hero-panel-label:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   hero-panel-headline:
-    typography: "{typography.dashces-dark.headline}"
+    typography: "{typography.headline}"
     textColor: "{colors.dashces-dark.text}"
   icon-button-sm:
     size: "{spacing.size.control-sm}"
@@ -444,7 +370,7 @@ components:
   icon-button-lg:
     size: "{spacing.size.control}"
   icon-button:
-    rounded: "{rounded.dashces-dark.control}"
+    rounded: "{rounded.control}"
   icon-button-primary:
     backgroundColor: "{colors.dashces-dark.surface-inverse}"
   icon-button-secondary:
@@ -452,153 +378,153 @@ components:
   icon-button-ghost:
     backgroundColor: "{colors.dashces-dark.transparent}"
   kanban-board-header-title:
-    typography: "{typography.dashces-dark.label-strong}"
+    typography: "{typography.label-strong}"
     textColor: "{colors.dashces-dark.text}"
   kanban-board-header-meta:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   kanban-board-empty:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   deal-card:
     backgroundColor: "{colors.dashces-dark.surface-raised}"
-    rounded: "{rounded.dashces-dark.row}"
+    rounded: "{rounded.row}"
     padding: "{spacing.3-5}"
   deal-card-title:
-    typography: "{typography.dashces-dark.body-strong}"
+    typography: "{typography.body-strong}"
     textColor: "{colors.dashces-dark.text}"
   deal-card-company:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   deal-card-amount:
-    typography: "{typography.dashces-dark.label-strong}"
+    typography: "{typography.label-strong}"
     textColor: "{colors.dashces-dark.text}"
   deal-card-due:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   page-header:
     padding: "{spacing.1-5}"
   page-header-title:
-    typography: "{typography.dashces-dark.headline}"
+    typography: "{typography.headline}"
     textColor: "{colors.dashces-dark.text}"
   page-header-description:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   pie-chart:
     size: "{spacing.size.pie}"
     padding: "{spacing.5}"
   progress-bar:
     height: "{spacing.size.track}"
-    rounded: "{rounded.dashces-dark.pill}"
+    rounded: "{rounded.pill}"
   progress-bar-label:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   record-table-header:
-    typography: "{typography.dashces-dark.label-sm}"
+    typography: "{typography.label-sm}"
     textColor: "{colors.dashces-dark.text-muted}"
   record-table-cell:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text}"
   segmented-control:
     backgroundColor: "{colors.dashces-dark.surface}"
     padding: "{spacing.1}"
-    rounded: "{rounded.dashces-dark.control}"
+    rounded: "{rounded.control}"
   segmented-control-item:
     height: "{spacing.size.control-sm}"
     padding: "{spacing.4}"
     textColor: "{colors.dashces-dark.text-muted}"
-    typography: "{typography.dashces-dark.label-sm}"
+    typography: "{typography.label-sm}"
   segmented-control-active:
     backgroundColor: "{colors.dashces-dark.surface-raised}"
     textColor: "{colors.dashces-dark.text}"
-    typography: "{typography.dashces-dark.label-sm-strong}"
+    typography: "{typography.label-sm-strong}"
   sidebar:
     width: "{spacing.size.sidebar}"
     backgroundColor: "{colors.dashces-dark.surface}"
-    rounded: "{rounded.dashces-dark.card}"
+    rounded: "{rounded.card}"
     padding: "{spacing.3}"
   sidebar-brand:
     height: "{spacing.size.control}"
     padding: "{spacing.0}"
-    typography: "{typography.dashces-dark.title}"
+    typography: "{typography.title}"
     textColor: "{colors.dashces-dark.text}"
   sidebar-section-label:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
     padding: "{spacing.1}"
   sidebar-item:
     height: "{spacing.size.control}"
-    rounded: "{rounded.dashces-dark.pill}"
-    typography: "{typography.dashces-dark.label}"
+    rounded: "{rounded.pill}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text-muted}"
   sidebar-item-count:
-    typography: "{typography.dashces-dark.micro}"
+    typography: "{typography.micro}"
     textColor: "{colors.dashces-dark.text-muted}"
   sidebar-item-active:
     textColor: "{colors.dashces-dark.text}"
-    typography: "{typography.dashces-dark.label-strong}"
+    typography: "{typography.label-strong}"
   sidebar-item-icon-box:
     size: "{spacing.size.control}"
-    rounded: "{rounded.dashces-dark.pill}"
+    rounded: "{rounded.pill}"
     backgroundColor: "{colors.dashces-dark.surface-sunken}"
   signal-badge:
     height: "{spacing.size.badge}"
     padding: "{spacing.2-5}"
-    rounded: "{rounded.dashces-dark.pill}"
-    textColor: "{colors.dashces-dark.accent}"
-    typography: "{typography.dashces-dark.micro}"
+    rounded: "{rounded.pill}"
+    textColor: "{colors.dashces-dark.accent-text}"
+    typography: "{typography.micro}"
   stage-stepper-label:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   stat-card-trend:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
   status-label:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text}"
   task-check:
     size: "{spacing.size.check}"
-    rounded: "{rounded.dashces-dark.pill}"
+    rounded: "{rounded.pill}"
     backgroundColor: "{colors.dashces-dark.transparent}"
   task-row:
     padding: "{spacing.3-5}"
-    rounded: "{rounded.dashces-dark.row}"
+    rounded: "{rounded.row}"
   task-row-title:
-    typography: "{typography.dashces-dark.body-strong}"
+    typography: "{typography.body-strong}"
     textColor: "{colors.dashces-dark.text}"
   task-row-meta:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   task-row-due:
-    typography: "{typography.dashces-dark.label-sm-strong}"
+    typography: "{typography.label-sm-strong}"
     textColor: "{colors.dashces-dark.text-muted}"
   task-group:
     padding: "{spacing.3-5}"
   task-group-label:
-    typography: "{typography.dashces-dark.label-sm-strong}"
+    typography: "{typography.label-sm-strong}"
     textColor: "{colors.dashces-dark.text-muted}"
   task-group-marker:
     size: "{spacing.size.dot-sm}"
   texture-swatch:
     size: "{spacing.size.icon-sm}"
-    rounded: "{rounded.dashces-dark.swatch}"
+    rounded: "{rounded.swatch}"
   timeline-title:
-    typography: "{typography.dashces-dark.label}"
+    typography: "{typography.label}"
     textColor: "{colors.dashces-dark.text}"
   timeline-description:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   timeline-time:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text-muted}"
   toast:
     backgroundColor: "{colors.dashces-dark.surface}"
-    rounded: "{rounded.dashces-dark.row}"
+    rounded: "{rounded.row}"
     padding: "{spacing.3-5}"
   toast-title:
-    typography: "{typography.dashces-dark.label-strong}"
+    typography: "{typography.label-strong}"
     textColor: "{colors.dashces-dark.text}"
   toast-description:
-    typography: "{typography.dashces-dark.caption}"
+    typography: "{typography.caption}"
     textColor: "{colors.dashces-dark.text}"
 ---
 
@@ -639,7 +565,7 @@ npm install -D @dashces/eslint-plugin
 <html lang="es-MX" data-theme="dashces-dark">
 ```
 
-La app carga la fuente del tema (`dashces-dark`: Inter Tight, `dashces-light`: IBM Plex Sans) con `next/font` o `@font-face`, con el mismo nombre de familia. Sin `data-theme`, se aplica `dashces-dark`.
+La app carga la fuente del tema (`dashces-dark`: Inter Tight, `dashces-light`: Inter Tight) con `next/font` o `@font-face`, con el mismo nombre de familia. Sin `data-theme`, se aplica `dashces-dark`.
 
 ```js
 // eslint.config.js
@@ -657,33 +583,35 @@ Escala de grises por función, un acento y un color de peligro. El nombre de cad
 
 | Token | Valor (dashces-dark / dashces-light) | Clases | Uso |
 | --- | --- | --- | --- |
-| `canvas` | `#262626` / `#f2f1ee` | `bg-canvas` `text-canvas` `border-canvas` | Fondo de la página. |
+| `canvas` | `#262626` / `#f0f0f0` | `bg-canvas` `text-canvas` `border-canvas` | Fondo de la página. |
 | `surface` | `#111111` / `#ffffff` | `bg-surface` `text-surface` `border-surface` | Tarjetas y widgets. |
-| `surface-raised` | `#262626` / `#f2f1ee` | `bg-surface-raised` `text-surface-raised` `border-surface-raised` | Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo. |
-| `surface-sunken` | `#1c1c1c` / `#f7f6f3` | `bg-surface-sunken` `text-surface-sunken` `border-surface-sunken` | Círculos de íconos, campos de búsqueda, chips. |
-| `surface-hover` | `#161616` / `#fafaf8` | `bg-surface-hover` `text-surface-hover` `border-surface-hover` | Fila o elemento bajo el cursor. |
-| `surface-inverse` | `#f5f5f5` / `#161616` | `bg-surface-inverse` `text-surface-inverse` `border-surface-inverse` | Botón primario, pills de valor, check completado. |
-| `border` | `#1f1f1f` / `#e7e5e0` | `bg-border` `text-border` `border-border` | Divisores dentro de tarjetas. |
-| `border-strong` | `#4a4a4a` / `#8a867e` | `bg-border-strong` `text-border-strong` `border-border-strong` | Bordes de controles: checks, inputs. |
-| `text` | `#f5f5f5` / `#161616` | `bg-text` `text-text` `border-text` | Texto principal. |
-| `text-muted` | `#8c8c8c` / `#545454` | `bg-text-muted` `text-text-muted` `border-text-muted` | Texto secundario, metadatos, etiquetas. |
-| `text-faint` | `#6e6e6e` / `#6b6b6b` | `bg-text-faint` `text-text-faint` `border-text-faint` | Texto deshabilitado, completado o sin dato. |
-| `text-inverse` | `#111111` / `#ffffff` | `bg-text-inverse` `text-text-inverse` `border-text-inverse` | Texto sobre surface-inverse o sobre accent. |
-| `accent` | `#f5b24a` / `#2f5bea` | `bg-accent` `text-accent` `border-accent` | Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales. |
+| `surface-raised` | `#262626` / `#f0f0f0` | `bg-surface-raised` `text-surface-raised` `border-surface-raised` | Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo. |
+| `surface-sunken` | `#1c1c1c` / `#f5f5f5` | `bg-surface-sunken` `text-surface-sunken` `border-surface-sunken` | Círculos de íconos, campos de búsqueda, chips. |
+| `surface-hover` | `#161616` / `#fafafa` | `bg-surface-hover` `text-surface-hover` `border-surface-hover` | Fila o elemento bajo el cursor. |
+| `surface-inverse` | `#f5f5f5` / `#111111` | `bg-surface-inverse` `text-surface-inverse` `border-surface-inverse` | Botón primario, pills de valor, check completado. |
+| `border` | `#1f1f1f` / `#e4e4e4` | `bg-border` `text-border` `border-border` | Divisores dentro de tarjetas. |
+| `border-strong` | `#4a4a4a` / `#808080` | `bg-border-strong` `text-border-strong` `border-border-strong` | Bordes de controles: checks, inputs. |
+| `text` | `#f5f5f5` / `#111111` | `bg-text` `text-text` `border-text` | Texto principal. |
+| `text-muted` | `#8c8c8c` / `#6b6b6b` | `bg-text-muted` `text-text-muted` `border-text-muted` | Texto secundario, metadatos, etiquetas. |
+| `text-faint` | `#6e6e6e` / `#707070` | `bg-text-faint` `text-text-faint` `border-text-faint` | Texto deshabilitado, completado o sin dato. |
+| `text-inverse` | `#111111` / `#ffffff` | `bg-text-inverse` `text-text-inverse` `border-text-inverse` | Texto sobre surface-inverse. |
+| `accent` | `#f5b24a` / `#f5b24a` | `bg-accent` `text-accent` `border-accent` | Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales. |
+| `accent-text` | `#f5b24a` / `#966000` | `bg-accent-text` `text-accent-text` `border-accent-text` | Accent como texto o cifra (señal de compra, dato clave). Mismas reglas que accent; cada tema le da contraste AA sobre surface y canvas. |
+| `text-on-accent` | `#111111` / `#111111` | `bg-text-on-accent` `text-text-on-accent` `border-text-on-accent` | Texto sobre un relleno accent (pill destacada del embudo). |
 | `danger` | `#ff8271` / `#c8372d` | `bg-danger` `text-danger` `border-danger` | Coral. SOLO para estados vencidos o negativos (tarea vencida, seguimiento atrasado). |
-| `surface-inverse-hover` | `#ffffff` / `#2b2926` | `bg-surface-inverse-hover` `text-surface-inverse-hover` `border-surface-inverse-hover` | Hover de elementos sobre surface-inverse (botón primario). |
+| `surface-inverse-hover` | `#ffffff` / `#3a3a3a` | `bg-surface-inverse-hover` `text-surface-inverse-hover` `border-surface-inverse-hover` | Hover de elementos sobre surface-inverse (botón primario). |
 | `transparent` | `rgb(0 0 0 / 0)` / `rgb(0 0 0 / 0)` | `bg-transparent` `text-transparent` `border-transparent` | Sin relleno (botón ghost). |
-| `focus-ring` | `#f5f5f5` / `#161616` | `bg-focus-ring` `text-focus-ring` `border-focus-ring` | Anillo de foco visible. Nunca accent. |
+| `focus-ring` | `#f5f5f5` / `#111111` | `bg-focus-ring` `text-focus-ring` `border-focus-ring` | Anillo de foco visible. Nunca accent. |
 | `shadow` | `rgb(0 0 0 / 0.5)` / `rgb(0 0 0 / 0.15)` | `bg-shadow` `text-shadow` `border-shadow` | Color de sombra de capas flotantes. |
-| `ring` | `#3a3a3a` / `#d6d3cc` | `bg-ring` `text-ring` `border-ring` | Halo alrededor de marcadores destacados (estado cliente). |
-| `accent-border` | `rgb(245 178 74 / 0.4)` / `rgb(47 91 234 / 0.4)` | `bg-accent-border` `text-accent-border` `border-accent-border` | Borde de elementos accent (SignalBadge). Mismas reglas que accent. |
+| `ring` | `#3a3a3a` / `#d6d6d6` | `bg-ring` `text-ring` `border-ring` | Halo alrededor de marcadores destacados (estado cliente). |
+| `accent-border` | `rgb(245 178 74 / 0.4)` / `#f5b24a` | `bg-accent-border` `text-accent-border` `border-accent-border` | Borde de elementos accent (SignalBadge). Mismas reglas que accent. |
 | `scrim` | `rgb(0 0 0 / 0.5)` / `rgb(0 0 0 / 0.4)` | `bg-scrim` `text-scrim` `border-scrim` | Velo detrás de capas modales (Drawer). |
 
 Las gráficas usan pares tinta/base por categoría (`chart-1-ink` … `chart-7-ink`, `chart-N-base`), en grises de claro a oscuro, y la forma de la textura sale de `texture.N.*` (líneas, cuadrícula o puntos, con separación, grosor y ángulo). No se pintan a mano: `TextureDefs`, `FunnelChart` y `PieChart` las arman desde los tokens.
 
 ## Typography
 
-Una sola familia por tema (`dashces-dark`: Inter Tight, `dashces-light`: IBM Plex Sans). La jerarquía sale de tamaño y peso. Cada estilo es una clase `text-<estilo>` que fija tamaño, interlineado, tracking y peso; el color va aparte (`text-text-muted`).
+Una sola familia por tema (`dashces-dark`: Inter Tight, `dashces-light`: Inter Tight). La jerarquía sale de tamaño y peso. Cada estilo es una clase `text-<estilo>` que fija tamaño, interlineado, tracking y peso; el color va aparte (`text-text-muted`).
 
 | Estilo | Clase | Tamaño / peso (dashces-dark) | Uso |
 | --- | --- | --- | --- |
@@ -754,13 +682,13 @@ Tarjetas con radio grande, controles y pills según el tema, avatares y puntos s
 | Radio | Valor (dashces-dark / dashces-light) | Uso |
 | --- | --- | --- |
 | `none` | `0` / `0` |  |
-| `checkbox` | `4px` / `3px` | Checkbox cuadrado. |
-| `row` | `16px` / `8px` | Filas con hover. |
-| `panel` | `22px` / `8px` | Bloque destacado dentro de una tarjeta. |
-| `card` | `28px` / `12px` | Tarjetas y widgets. |
+| `checkbox` | `4px` / `4px` | Checkbox cuadrado. |
+| `row` | `16px` / `16px` | Filas con hover. |
+| `panel` | `22px` / `22px` | Bloque destacado dentro de una tarjeta. |
+| `card` | `28px` / `28px` | Tarjetas y widgets. |
 | `pill` | `999px` / `999px` | Pills, botones, avatares, íconos circulares. |
-| `swatch` | `3px` / `2px` | Muestra de textura o color en leyendas. |
-| `control` | `999px` / `8px` | Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos. |
+| `swatch` | `3px` / `3px` | Muestra de textura o color en leyendas. |
+| `control` | `999px` / `999px` | Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos. |
 
 Íconos de lucide-react con trazo `1.5`.
 

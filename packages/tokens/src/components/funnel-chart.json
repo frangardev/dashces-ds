@@ -138,7 +138,7 @@
         },
         "text": {
           "$type": "color",
-          "$value": "{color.text-inverse}"
+          "$value": "{color.text-on-accent}"
         }
       }
     }

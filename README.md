@@ -42,10 +42,10 @@ En la hoja global de la app (en Next.js, `app/globals.css`):
 
 El tema se elige con `data-theme` en la raíz. Sin el atributo se aplica `dashces-dark`.
 
-| Tema            | Fuente        | Paquete de la fuente        |
-| --------------- | ------------- | --------------------------- |
-| `dashces-dark`  | Inter Tight   | `@fontsource/inter-tight`   |
-| `dashces-light` | IBM Plex Sans | `@fontsource/ibm-plex-sans` |
+| Tema            | Apariencia                                   | Fuente      | Paquete de la fuente      |
+| --------------- | -------------------------------------------- | ----------- | ------------------------- |
+| `dashces-dark`  | Oscura                                       | Inter Tight | `@fontsource/inter-tight` |
+| `dashces-light` | La misma, en claro: tarjetas blancas y ámbar | Inter Tight | `@fontsource/inter-tight` |
 
 La app carga la fuente del tema con el mismo nombre de familia. Con Fontsource:
 

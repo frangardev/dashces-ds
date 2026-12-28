@@ -1,14 +1,10 @@
 import type { Preview } from '@storybook/react-vite';
 import { defaultTheme, themes } from '@dashces/tokens';
+// Fuente de dashces-dark y dashces-light. Un tema con otra familia carga aquí la suya.
 import '@fontsource/inter-tight/400.css';
 import '@fontsource/inter-tight/500.css';
 import '@fontsource/inter-tight/600.css';
 import '@fontsource/inter-tight/700.css';
-// Fuente del tema dashces-light. Cada tema nuevo carga aquí la suya.
-import '@fontsource/ibm-plex-sans/400.css';
-import '@fontsource/ibm-plex-sans/500.css';
-import '@fontsource/ibm-plex-sans/600.css';
-import '@fontsource/ibm-plex-sans/700.css';
 import '../src/styles.css';
 
 // En las pruebas, cada proyecto de Vitest fija un tema (ver vitest.config.ts).

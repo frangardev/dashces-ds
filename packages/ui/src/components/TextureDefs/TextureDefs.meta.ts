@@ -42,7 +42,7 @@ export const textureDefsMeta: ComponentMeta = {
     },
   ],
   states: [
-    { name: 'default', description: 'Las texturas van de la más clara (1) a la más oscura (7).' },
+    { name: 'default', description: 'Las texturas van de la de mayor contraste (1) a la de menor (7).' },
     { name: 'cambio de tema', description: 'Al cambiar `data-theme`, colores y geometría se actualizan solos.' },
     {
       name: 'sin CSS del tema',
@@ -56,7 +56,7 @@ export const textureDefsMeta: ComponentMeta = {
   },
   content: [
     'La textura nunca es el único lugar donde se lee una categoría: siempre hay un nombre al lado (leyenda, etiqueta de etapa).',
-    'Usa las texturas en orden (`textureFor(i)`): la primera categoría o etapa lleva la más clara.',
+    'Usa las texturas en orden (`textureFor(i)`): la primera categoría o etapa lleva la de mayor contraste.',
     'Máximo `textureCount` (7) categorías por gráfica. Si hay más, agrupa las menores en "Otras".',
   ],
   accessibility: {

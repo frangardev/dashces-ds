@@ -86,7 +86,11 @@ export function StageStepper({
             key={stage.id}
             data-state={state}
             aria-current={isCurrent ? 'step' : undefined}
-            className="flex min-w-0 flex-1 flex-col gap-stage-stepper-label-gap"
+            // La etiqueta actual nunca se corta: su etapa crece para no encimarse con la siguiente ni salirse al final.
+            className={cx(
+              'flex flex-1 flex-col gap-stage-stepper-label-gap',
+              isCurrent && (!compact || i === stages.length - 1) ? 'min-w-fit' : 'min-w-0',
+            )}
           >
             <span
               aria-hidden="true"

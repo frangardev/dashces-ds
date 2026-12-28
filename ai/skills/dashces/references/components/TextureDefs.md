@@ -97,7 +97,7 @@ Además acepta los atributos de `Omit<SVGAttributes<SVGSVGElement>, 'children'>`
 
 | Estado | Cómo se ve |
 | --- | --- |
-| default | Las texturas van de la más clara (1) a la más oscura (7). |
+| default | Las texturas van de la de mayor contraste (1) a la de menor (7). |
 | cambio de tema | Al cambiar `data-theme`, colores y geometría se actualizan solos. |
 | sin CSS del tema | Si las variables aún no cargan (render en servidor, pruebas), usa la geometría del tema por defecto. |
 | textura fuera de rango | `TextureDefs` ignora números menores que 1 o mayores que `textureCount`. |
@@ -117,7 +117,7 @@ Además acepta los atributos de `Omit<SVGAttributes<SVGSVGElement>, 'children'>`
 ## Contenido
 
 - La textura nunca es el único lugar donde se lee una categoría: siempre hay un nombre al lado (leyenda, etiqueta de etapa).
-- Usa las texturas en orden (`textureFor(i)`): la primera categoría o etapa lleva la más clara.
+- Usa las texturas en orden (`textureFor(i)`): la primera categoría o etapa lleva la de mayor contraste.
 - Máximo `textureCount` (7) categorías por gráfica. Si hay más, agrupa las menores en "Otras".
 
 ## Accesibilidad

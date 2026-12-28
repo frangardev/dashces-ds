@@ -57,7 +57,7 @@ Además acepta los atributos de `Omit<HTMLAttributes<HTMLDivElement>, 'children'
 | Parte | Qué hace |
 | --- | --- |
 | Forma | Un tramo recto por etapa unido por curvas; su grosor es proporcional a la cantidad. Contorno en `funnel-chart.outline`. |
-| Textura por etapa | Etapa 1 con la textura más clara, la última con la más oscura (`textureFor(i)`). |
+| Textura por etapa | Etapa 1 con la textura de mayor contraste, la última con la de menor (`textureFor(i)`). |
 | Divisores | Línea entre etapas: fina por fuera de la forma, corte del color de la tarjeta por dentro. |
 | Cantidad | Arriba de cada etapa, estilo `title`, cifras tabulares. |
 | Pill de conversión | Al centro: % que pasa desde la anterior. Clara sobre la textura; en accent la resaltada. |

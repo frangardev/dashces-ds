@@ -110,7 +110,7 @@ export function Drawer({
     >
       <div className="flex h-full flex-col p-drawer-padding">
         <header className="flex items-start justify-between gap-drawer-gap px-drawer-header-padding-x py-drawer-header-padding-y">
-          <div className="min-w-0">
+          <div className="min-w-0 wrap-break-word">
             <h2 id={titleId} className="text-drawer-title-typography text-drawer-title-text">
               {title}
             </h2>

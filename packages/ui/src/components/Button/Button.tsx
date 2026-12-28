@@ -54,7 +54,7 @@ export interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement
 }
 
 const base =
-  'inline-flex items-center justify-center gap-button-gap shrink-0 whitespace-nowrap select-none rounded-button-radius font-base text-button-typography ' +
+  'inline-flex items-center justify-center gap-button-gap max-w-full shrink-0 whitespace-nowrap select-none rounded-button-radius font-base text-button-typography ' +
   'cursor-pointer transition-colors duration-(--ds-button-transition-duration) ease-button-transition-easing ' +
   'focus-visible:outline-solid focus-visible:outline-(length:--ds-border-width-focus) focus-visible:outline-offset-(--ds-border-focus-offset) focus-visible:outline-button-focus-ring ' +
   'disabled:cursor-not-allowed disabled:opacity-(--ds-button-disabled-opacity) aria-busy:cursor-progress';
@@ -120,7 +120,7 @@ export function Button({
       {...rest}
     >
       {leading}
-      <span>{children}</span>
+      <span className="min-w-0 truncate">{children}</span>
       {trailing}
     </button>
   );

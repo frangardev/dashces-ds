@@ -38,7 +38,7 @@ export function PageHeader({ title, description, actions, headingLevel = 1, clas
       )}
       {...rest}
     >
-      <div className="flex min-w-0 flex-col gap-page-header-description-gap">
+      <div className="flex min-w-0 flex-col wrap-break-word gap-page-header-description-gap">
         <Heading className="text-page-header-title-typography text-page-header-title-text">{title}</Heading>
         {description !== undefined && (
           <p className="text-page-header-description-typography text-page-header-description-text">{description}</p>

@@ -37,7 +37,11 @@ export interface HeroPanelProps extends Omit<HTMLAttributes<HTMLDivElement>, 'ti
 export function HeroPanel({ label, headline, secondary, action, children, headingLevel = 2, className, ref, ...rest }: HeroPanelProps) {
   const Heading = `h${headingLevel}` as 'h2';
   return (
-    <div ref={ref} className={cx('rounded-hero-panel-radius bg-hero-panel-background p-hero-panel-padding', className)} {...rest}>
+    <div
+      ref={ref}
+      className={cx('wrap-break-word rounded-hero-panel-radius bg-hero-panel-background p-hero-panel-padding', className)}
+      {...rest}
+    >
       <div className="flex items-center justify-between gap-3">
         <Heading className="min-w-0 text-hero-panel-label-typography text-hero-panel-label-text">{label}</Heading>
         {action}

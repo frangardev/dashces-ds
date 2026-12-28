@@ -105,3 +105,28 @@ export const LongTexts: Story = {
     </Card>
   ),
 };
+
+export const Narrow: Story = {
+  decorators: [(Story) => <div className="w-column">{Story()}</div>],
+  render: (args) => (
+    <Card {...args}>
+      <CardHeader title="Oportunidades abiertas" value="$12,480,000" subtitle="en 38 oportunidades" />
+      <CardFooter>
+        <span>14 con propuesta enviada.</span>
+        <Button variant="ghost" size="sm" icon={ArrowRight} iconPosition="end">
+          Ver las 38 oportunidades abiertas
+        </Button>
+      </CardFooter>
+    </Card>
+  ),
+  play: async ({ canvas }) => {
+    const card = canvas.getByRole('region', { name: 'Oportunidades abiertas' });
+    const { right } = card.getBoundingClientRect();
+    await expect(card.scrollWidth).toBeLessThanOrEqual(card.clientWidth);
+    await expect(canvas.getByText('$12,480,000').getBoundingClientRect().right).toBeLessThanOrEqual(right);
+    // El monto se lee en una sola línea.
+    const amount = canvas.getByText('$12,480,000');
+    await expect(amount.offsetHeight).toBeLessThan(2 * parseFloat(getComputedStyle(amount).fontSize));
+    await expect(canvas.getByRole('button').getBoundingClientRect().right).toBeLessThanOrEqual(right);
+  },
+};

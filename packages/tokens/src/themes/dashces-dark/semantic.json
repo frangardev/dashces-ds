@@ -47,11 +47,19 @@
     },
     "text-inverse": {
       "$value": "{primitive.color.neutral.950}",
-      "$description": "Texto sobre surface-inverse o sobre accent."
+      "$description": "Texto sobre surface-inverse."
     },
     "accent": {
       "$value": "{primitive.color.amber.400}",
       "$description": "Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales."
+    },
+    "accent-text": {
+      "$value": "{primitive.color.amber.400}",
+      "$description": "Accent como texto o cifra (señal de compra, dato clave). Mismas reglas que accent; cada tema le da contraste AA sobre surface y canvas."
+    },
+    "text-on-accent": {
+      "$value": "{primitive.color.neutral.950}",
+      "$description": "Texto sobre un relleno accent (pill destacada del embudo)."
     },
     "danger": {
       "$value": "{primitive.color.coral.400}",

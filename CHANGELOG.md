@@ -2,6 +2,18 @@
 
 Los tres paquetes se publican juntos con la misma versión.
 
+## 1.1.0
+
+### `@dashces/tokens`
+
+- `dashces-light` ahora es la versión clara de `dashces-dark`: Inter Tight, los mismos radios, grises neutros y el mismo ámbar. **Cambia su apariencia:** antes usaba IBM Plex Sans, accent cobalto y radios menores.
+- Tokens nuevos `color.accent-text` (accent como texto) y `color.text-on-accent` (texto sobre un relleno accent). En `dashces-dark` no cambia ningún valor. Para texto usa `text-accent-text` en vez de `text-accent`, que no se lee sobre blanco.
+
+### `@dashces/ui`
+
+- El título `label` de CardHeader (y de StatCard) usa `text` en vez de `text-muted`, para separarlo del subtítulo.
+- Los montos de CardHeader y StatCard, los botones, las señales y otros textos largos ya no se salen de su contenedor.
+
 ## 1.0.0
 
 Primera versión pública.

@@ -731,7 +731,7 @@ function skillMd() {
     '',
     list([
       `Fondos: ${['canvas', 'surface', 'surface-raised', 'surface-sunken', 'surface-inverse'].map((c) => code(`bg-${c}`)).join(' ')}`,
-      `Texto: ${['text', 'text-muted', 'text-faint', 'text-inverse', 'danger', 'accent'].map((c) => code(`text-${c}`)).join(' ')} (accent y danger con sus reglas)`,
+      `Texto: ${['text', 'text-muted', 'text-faint', 'text-inverse', 'text-on-accent', 'danger', 'accent-text'].map((c) => code(`text-${c}`)).join(' ')} (accent-text y danger con sus reglas; \`accent\` es solo de relleno: \`bg-accent\`)`,
       `Tipografía: ${byGroup('typography')
         .map(([n]) => code(`text-${leaf(n, 'typography')}`))
         .join(' ')}`,

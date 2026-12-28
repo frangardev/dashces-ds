@@ -44,9 +44,9 @@ Además acepta los atributos de `HTMLAttributes<HTMLSpanElement>`.
 
 | Parte | Qué hace |
 | --- | --- |
-| Contenedor | Pill de 26 con borde `accent-border` (accent al 40 %). |
+| Contenedor | Pill de 26 con borde `accent-border`. |
 | Punto | De 6 en `accent`. |
-| Texto | `typography.micro` (12, semibold) en `accent`. |
+| Texto | `typography.micro` (12, semibold) en `accent-text`. |
 
 ## Variantes
 

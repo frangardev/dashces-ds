@@ -66,7 +66,7 @@
         },
         "text": {
           "$type": "color",
-          "$value": "{color.text-muted}"
+          "$value": "{color.text}"
         }
       },
       "title": {
