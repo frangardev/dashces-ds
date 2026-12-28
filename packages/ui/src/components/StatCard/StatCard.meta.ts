@@ -15,8 +15,8 @@ export const statCardMeta: ComponentMeta = {
     { situation: 'Avance hacia una meta con barra.', use: 'ProgressBar dentro de Card o HeroPanel' },
   ],
   anatomy: [
-    { part: 'Etiqueta', description: 'Qué mide, en `text-muted`. Es el nombre de la tarjeta.' },
-    { part: 'Valor', description: '`display` (44 bold), cifras tabulares. En `accent` solo con `highlight`.' },
+    { part: 'Etiqueta', description: 'Qué mide, en `text`. Es el nombre de la tarjeta.' },
+    { part: 'Valor', description: '`display` (44 bold), cifras tabulares. En `accent-text` solo con `highlight`.' },
     { part: 'Subtítulo', description: 'Explica el valor: "de $1,500,000 de meta".' },
     { part: 'Tendencia', description: 'Flecha + texto del cambio. Color según el efecto en el negocio.' },
     { part: 'Acciones y pie', description: 'Opcionales: IconButton "Ver detalle" y una nota en CardFooter.' },
@@ -36,7 +36,7 @@ export const statCardMeta: ComponentMeta = {
     { name: 'trend flat', description: 'Raya en `text-muted`.', whenToChoose: 'Sin cambio relevante.' },
     {
       name: 'highlight',
-      description: 'Valor en `accent`.',
+      description: 'Valor en `accent-text`.',
       whenToChoose: 'El dato clave de la vista. Máximo una StatCard resaltada por vista.',
     },
   ],

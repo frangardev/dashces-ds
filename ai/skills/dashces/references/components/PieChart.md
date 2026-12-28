@@ -93,7 +93,7 @@ Además acepta los atributos de `Omit<TableHTMLAttributes<HTMLTableElement>, 'ch
 | --- | --- | --- |
 | `con leyenda` | `legend={<ChartLegend … />}` bajo el pastel. | Casi siempre: la leyenda nombra las texturas. |
 | `sin leyenda` | Solo el pastel. | Muy pocas categorías ya nombradas en el texto de al lado. |
-| `ChartLegend con highlight` | Una celda en accent y seminegrita. | El dato clave de la tarjeta: "Referido cierra 40% de sus leads". |
+| `ChartLegend con highlight` | Una celda en `accent-text` y seminegrita. | El dato clave de la tarjeta: "Referido cierra 40% de sus leads". |
 
 ## Estados
 

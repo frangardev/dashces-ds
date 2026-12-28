@@ -183,7 +183,7 @@ Además acepta los atributos de `Omit<ButtonHTMLAttributes<HTMLButtonElement>, '
 | [`base-button--loading`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--loading) | Cargando. |
 | [`base-button--keyboard`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--keyboard) | Activación con teclado y foco visible. |
 | [`base-button--form-footer`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--form-footer) | Pie de formulario: secondary + primary. |
-| [`base-button--long-text`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--long-text) | Texto largo: el botón crece sin partir la línea. |
+| [`base-button--long-text`](https://main--6b1d6a55b8c116bd1e6df473.chromatic.com/?path=/story/base-button--long-text) | Texto largo: el botón crece sin partir la línea y, si no cabe en su contenedor, corta el texto con "…". |
 
 ## Relacionados
 

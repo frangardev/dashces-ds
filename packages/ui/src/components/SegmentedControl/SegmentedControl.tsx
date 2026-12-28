@@ -88,7 +88,7 @@ export function SegmentedControl<T extends string = string>({
     <div
       role="radiogroup"
       className={cx(
-        'inline-flex items-center gap-segmented-control-gap rounded-segmented-control-radius bg-segmented-control-background p-segmented-control-padding',
+        'inline-flex max-w-full shrink-0 flex-wrap items-center gap-segmented-control-gap rounded-segmented-control-radius bg-segmented-control-background p-segmented-control-padding',
         className,
       )}
       {...rest}

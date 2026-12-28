@@ -134,7 +134,10 @@ export const buttonMeta: ComponentMeta = {
     { storyId: 'base-button--loading', description: 'Cargando.' },
     { storyId: 'base-button--keyboard', description: 'Activación con teclado y foco visible.' },
     { storyId: 'base-button--form-footer', description: 'Pie de formulario: secondary + primary.' },
-    { storyId: 'base-button--long-text', description: 'Texto largo: el botón crece sin partir la línea.' },
+    {
+      storyId: 'base-button--long-text',
+      description: 'Texto largo: el botón crece sin partir la línea y, si no cabe en su contenedor, corta el texto con "…".',
+    },
   ],
   relatedComponents: ['IconButton', 'SegmentedControl', 'FilterTabs', 'Toast'],
 };

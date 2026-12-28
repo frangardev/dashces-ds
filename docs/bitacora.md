@@ -283,3 +283,28 @@ Cobertura (`packages/ui` + plugin): 99 % sentencias, 97.72 % ramas, 99.59 % func
 - `README.md` en la raíz, a pedido del usuario. Cubre los paquetes, la instalación (CSS con `@source`, tema y fuente, ESLint), un ejemplo de uso, el uso con IA (MCP del Storybook público, skill, DESIGN.md), los temas propios, el desarrollo y cómo publicar.
 - En Next.js, los íconos y callbacks no pueden pasar de un Server Component a uno de cliente. El README declara la navegación en un archivo con `'use client'`.
 - Los dos ejemplos de código se compilaron (`tsc` y `vite build`) contra los paquetes publicados en npm, y el de uso pasa `@dashces/eslint-plugin`. Las clases que usan existen en el CSS final.
+
+## Corrección de desbordes en tarjetas (2026-12-27 18:05)
+- A pedido del usuario: tarjetas que se desbordaban, sobre todo `Card › LongTexts`, y su lectura difícil. Se midieron las stories en el navegador a 560, 320 y 240 de ancho.
+- `CardHeader`: el valor pasa de `display` a `headline` cuando su bloque mide menos de 288 (container query, sin tokens nuevos). Afecta también a `StatCard`. Más aire entre valor y subtítulo, y antes del divisor cuando el pie va justo después.
+- `Button` y `SignalBadge`: no pasan del ancho de su contenedor; el texto se corta con "…".
+- `SegmentedControl` baja de línea si no cabe; los campos se encogen; `Timeline` ajusta la hora; `StageStepper` ya no encima la etiqueta actual con la siguiente.
+- Las palabras muy largas se parten en Card, DealCard, HeroPanel, PageHeader, Drawer, Timeline y Toast.
+- Story nueva `Card › Narrow`, que comprueba que el monto y el botón no se salen.
+- `npm test` → 694 en verde; cobertura 99 % sentencias, 97.74 % ramas, 99.59 % funciones, 99.73 % líneas. Lint y typecheck en verde.
+
+## Tema claro con la marca de dashces-dark (2026-12-27 18:19)
+- A pedido del usuario: `dashces-light` deja de ser la prueba de rebranding (IBM Plex Sans, cobalto, radios menores) y pasa a ser la versión clara de `dashces-dark`: misma fuente, radios, grises neutros y ámbar #F5B24A.
+- Tokens nuevos: `color.accent-text`, aprobado por el usuario (en light, ámbar oscuro #966000, porque #F5B24A da ~1.8:1 sobre blanco), y `color.text-on-accent`, necesario para el texto de la pill ámbar del embudo. En dark no cambia ningún valor.
+- Texturas: el orden se define por contraste (de mayor a menor), no por claridad; en light la tinta es oscura.
+- Se quitaron los primitivos sin uso (stone, cobalt, plex, radius 2/8/12) y `@fontsource/ibm-plex-sans`.
+- Pruebas nuevas en tokens: light solo difiere de dark en colores, y contraste AA de los textos en cada tema.
+- `npm test` → 696 en verde en los dos temas, sin violaciones de a11y; cobertura 99 % sentencias, 97.74 % ramas. Lint, typecheck, docs:check y ai:check en verde.
+
+## Jerarquía de textos (2026-12-27 18:30)
+- A pedido del usuario: `card.header.label.text` pasa de `text-muted` a `text` en los dos temas.
+- `dashces-light`: `text-muted` de #525252 a #6B6B6B y `text-faint` de #666666 a #707070, para distinguir texto primario y secundario. #6B6B6B da 4.7:1 sobre `canvas`, casi en el límite AA (4.5:1).
+
+## Versión 1.1.0 preparada (2026-12-27 19:22)
+- Los tres paquetes en 1.1.0 y `CHANGELOG` al día, en la rama `release/1.1.0`. `release:check v1.1.0` en verde. Falta fusionar a `main`, subir el tag `v1.1.0` y aprobar en npm.
+- El token de npm vencía el 2026-12-19: hay que renovar el secreto `NPM_TOKEN` antes del tag.

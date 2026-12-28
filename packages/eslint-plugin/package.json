@@ -1,6 +1,6 @@
 {
   "name": "@dashces/eslint-plugin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Reglas de ESLint para apps que usan ds-dashces: tokens en vez de valores sueltos y componentes del sistema en vez de elementos sueltos.",
   "license": "MIT",
   "homepage": "https://main--6b1d6a55b8c116bd1e6df473.chromatic.com",

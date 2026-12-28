@@ -24,7 +24,7 @@ export const funnelChartMeta: ComponentMeta = {
       description:
         'Un tramo recto por etapa unido por curvas; su grosor es proporcional a la cantidad. Contorno en `funnel-chart.outline`.',
     },
-    { part: 'Textura por etapa', description: 'Etapa 1 con la textura más clara, la última con la más oscura (`textureFor(i)`).' },
+    { part: 'Textura por etapa', description: 'Etapa 1 con la textura de mayor contraste, la última con la de menor (`textureFor(i)`).' },
     { part: 'Divisores', description: 'Línea entre etapas: fina por fuera de la forma, corte del color de la tarjeta por dentro.' },
     { part: 'Cantidad', description: 'Arriba de cada etapa, estilo `title`, cifras tabulares.' },
     { part: 'Pill de conversión', description: 'Al centro: % que pasa desde la anterior. Clara sobre la textura; en accent la resaltada.' },

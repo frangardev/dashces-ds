@@ -4,7 +4,7 @@
 
 Un tema es **un conjunto de valores semánticos**: colores, familia tipográfica, escalas, radios, tamaños,
 geometría de texturas, duraciones. Los componentes nunca cambian: leen tokens de componente que apuntan
-a esos semánticos. `dashces-light` se creó así, sin tocar una línea de componente.
+a esos semánticos. `dashces-light` se creó así: es la versión clara de `dashces-dark`, con la misma fuente, formas y amarillo, y solo cambia colores.
 
 ## 1. Copia un tema existente
 
@@ -20,11 +20,11 @@ declara `color-scheme: light` (barras de scroll y controles nativos claros).
 ## 2. Agrega los primitivos que falten
 
 Los valores crudos viven en `packages/tokens/src/primitives/` (`color.json`, `scale.json`). Ahí los
-nombres pueden describir apariencia (`cobalt.500`, `stone.150`, `radius.8`). Un tema **no define
+nombres pueden describir apariencia (`amber.400`, `neutral.800`). Un tema **no define
 primitivos**: solo apunta a ellos.
 
 ```json
-"cobalt": { "500": { "$value": { "colorSpace": "srgb", "components": [0.1843, 0.3569, 0.9176], "hex": "#2F5BEA" } } }
+"teal": { "600": { "$value": { "colorSpace": "srgb", "components": [0.0588, 0.4627, 0.4314], "hex": "#0F766E" } } }
 ```
 
 ## 3. Cambia los semánticos
@@ -35,7 +35,7 @@ define tokens distintos a `dashces-dark`.
 | Qué cambiar | Tokens |
 | --- | --- |
 | Superficies y texto | `color.canvas`, `surface`, `surface-raised`, `surface-sunken`, `surface-hover`, `surface-inverse`, `border`, `border-strong`, `text`, `text-muted`, `text-faint`, `text-inverse` |
-| Acento y peligro | `color.accent`, `accent-border`, `danger` |
+| Acento y peligro | `color.accent` (rellenos), `accent-text` (accent como texto), `text-on-accent` (texto sobre un relleno accent), `accent-border`, `danger` |
 | Foco, sombras y velos | `color.focus-ring`, `ring`, `shadow`, `scrim` |
 | Tipografía | `font.family.base` y, si hace falta, tamaños y pesos de `typography.*` |
 | Formas | `radius.card`, `panel`, `row`, `control` (botones y campos), `checkbox`, `swatch`, `pill` (avatares y puntos) |
@@ -49,9 +49,10 @@ define tokens distintos a `dashces-dark`.
   Nunca decorativo ni en botones.
 - `danger` solo marca lo vencido o negativo.
 - Todo lo demás es escala de grises; la jerarquía se hace con tamaño, peso y contraste.
-- Las gráficas distinguen categorías con texturas, ordenadas de la más clara a la más oscura.
-- Contraste AA: `text`, `text-muted`, `text-faint`, `accent` y `danger` deben dar al menos 4.5:1 sobre
-  `surface` y `canvas`; `text-inverse` sobre `surface-inverse` y sobre `accent`.
+- Las gráficas distinguen categorías con texturas, ordenadas de la de mayor contraste a la de menor.
+- Contraste AA: `text`, `text-muted`, `text-faint`, `accent-text` y `danger` deben dar al menos 4.5:1 sobre
+  `surface` y `canvas`; `text-inverse` sobre `surface-inverse` y
+  `text-on-accent` sobre `accent`. `accent` es de relleno: si es claro, no lo uses como texto.
 
 ## 5. Construye y prueba
 
@@ -67,7 +68,7 @@ El tema aparece solo en el selector de tema de Storybook y en un proyecto de Vit
 ## 6. Carga la fuente
 
 Los tokens nombran la familia; la app la carga. En Storybook se importa en
-`apps/storybook/.storybook/preview.tsx` (por ejemplo `@fontsource/ibm-plex-sans`). En Next.js, con
+`apps/storybook/.storybook/preview.tsx` (por ejemplo `@fontsource/inter-tight`). En Next.js, con
 `next/font` o un `@font-face` propio, con el mismo nombre de familia que el token.
 
 ## 7. Úsalo en la app

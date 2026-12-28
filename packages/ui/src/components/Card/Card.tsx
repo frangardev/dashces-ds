@@ -65,7 +65,7 @@ export function Card({ as: Element = 'section', inset = 'default', className, ch
         ref={ref as Ref<HTMLDivElement>}
         aria-labelledby={hasTitle && Element !== 'div' && !rest['aria-label'] ? titleId : undefined}
         className={cx(
-          'flex min-w-0 flex-col rounded-card-radius bg-card-background p-card-inner-padding text-text shadow-card-shadow',
+          'group/card flex min-w-0 flex-col wrap-break-word rounded-card-radius bg-card-background p-card-inner-padding text-text shadow-card-shadow',
           className,
         )}
         {...rest}
@@ -81,7 +81,7 @@ export interface CardHeaderProps extends Omit<HTMLAttributes<HTMLDivElement>, 't
   title: ReactNode;
   /**
    * Estilo del título.
-   * - `label`: etiqueta pequeña en gris sobre un valor grande (KPI, gráficas).
+   * - `label`: etiqueta pequeña en `text` sobre un valor grande (KPI, gráficas).
    * - `title`: título de 20 en semibold (tablas, listas).
    * @default 'label'
    */
@@ -93,7 +93,7 @@ export interface CardHeaderProps extends Omit<HTMLAttributes<HTMLDivElement>, 't
   headingLevel?: CardHeadingLevel;
   /** Dato junto al título en gris ("40 empresas"). Pensado para `variant="title"`. */
   meta?: ReactNode;
-  /** Valor grande bajo el título ("7.5%", "$1,240,000"). Usa cifras tabulares. */
+  /** Valor grande bajo el título ("7.5%", "$1,240,000"). Usa cifras tabulares y baja a `headline` si la tarjeta es angosta. */
   value?: ReactNode;
   /** Texto junto al valor que lo explica ("de las empresas identificadas terminan en venta · 3 de 40"). */
   subtitle?: ReactNode;
@@ -137,32 +137,37 @@ export function CardHeader({
       ref={ref}
       className={cx(
         'flex flex-wrap items-start justify-between gap-card-header-gap pt-card-header-padding-top pb-card-header-padding-bottom',
+        // Si el pie va justo después, el texto se separa del divisor lo mismo que la nota del pie.
+        'group-has-data-card-footer/card:nth-last-2:pb-card-footer-padding-top',
         inset,
         className,
       )}
       {...rest}
     >
-      <div className="min-w-0 flex-1 basis-card-header-content-basis">
+      <div className="@container min-w-0 flex-1 basis-card-header-content-basis">
         <div className="flex flex-wrap items-baseline gap-x-2-5">
           <Heading
             id={ctx?.titleId ?? fallbackId}
-            className={
+            className={cx(
+              'min-w-0 text-pretty',
               variant === 'title'
                 ? 'text-card-header-title-typography text-card-header-title-text'
-                : 'text-card-header-label-typography text-card-header-label-text'
-            }
+                : 'text-card-header-label-typography text-card-header-label-text',
+            )}
           >
             {title}
           </Heading>
           {meta !== undefined && <span className="text-card-header-meta-typography text-card-header-meta-text">{meta}</span>}
         </div>
         {(value !== undefined || subtitle !== undefined) && (
-          <div className="mt-card-header-value-gap flex flex-wrap items-baseline gap-x-card-header-subtitle-gap gap-y-1">
+          <div className="mt-card-header-value-gap flex flex-wrap items-baseline gap-x-card-header-subtitle-gap gap-y-2">
             {value !== undefined && (
-              <span className="text-card-header-value-typography text-card-header-value-text tabular-nums">{value}</span>
+              <span className="min-w-0 text-card-header-value-typography text-card-header-value-text tabular-nums @max-2xs:text-headline">
+                {value}
+              </span>
             )}
             {subtitle !== undefined && (
-              <span className="text-card-header-subtitle-typography text-card-header-subtitle-text">{subtitle}</span>
+              <span className="min-w-0 text-pretty text-card-header-subtitle-typography text-card-header-subtitle-text">{subtitle}</span>
             )}
           </div>
         )}
@@ -191,6 +196,7 @@ export function CardFooter({ className, children, ref, ...rest }: CardFooterProp
   return (
     <div
       ref={ref}
+      data-card-footer=""
       className={cx(
         'mt-auto flex flex-wrap items-center justify-between gap-card-footer-gap border-t-(length:--ds-card-footer-border-width) border-solid border-card-footer-border',
         'pt-card-footer-padding-top pb-card-footer-padding-bottom text-card-footer-typography text-card-footer-text',

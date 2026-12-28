@@ -40,7 +40,7 @@
     },
     "value-accent": {
       "$type": "color",
-      "$value": "{color.accent}",
+      "$value": "{color.accent-text}",
       "$description": "Valor marcado como el dato clave de la vista (highlight). Máximo uno por vista."
     }
   }

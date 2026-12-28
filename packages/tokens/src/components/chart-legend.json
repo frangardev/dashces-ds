@@ -49,7 +49,7 @@
     "highlight": {
       "text": {
         "$type": "color",
-        "$value": "{color.accent}",
+        "$value": "{color.accent-text}",
         "$description": "Celda del dato clave (la mejor tasa de cierre). Máximo una por leyenda."
       },
       "typography": {

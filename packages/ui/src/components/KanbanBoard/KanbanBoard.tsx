@@ -80,7 +80,7 @@ export function DealCard({
     <article
       ref={ref}
       className={cx(
-        'relative flex flex-col gap-deal-card-gap rounded-deal-card-radius bg-deal-card-background p-deal-card-padding',
+        'relative flex flex-col wrap-break-word gap-deal-card-gap rounded-deal-card-radius bg-deal-card-background p-deal-card-padding',
         onOpen && 'cursor-pointer',
         className,
       )}
@@ -122,7 +122,7 @@ export function DealCard({
       {(amount !== undefined || owner !== undefined) && (
         <div className="flex items-center justify-between gap-2">
           {amount !== undefined ? (
-            <span className="text-deal-card-amount-typography text-deal-card-amount-text tabular-nums">
+            <span className="min-w-0 text-deal-card-amount-typography text-deal-card-amount-text tabular-nums">
               {formatAmount(amount, currency)}
             </span>
           ) : (

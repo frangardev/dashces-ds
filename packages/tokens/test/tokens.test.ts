@@ -69,6 +69,37 @@ describe('tokens', () => {
     expect(dark['size.control']?.value).toBe('44px');
   });
 
+  it('dashces-light es dashces-dark en claro: solo cambian colores, y el accent es el mismo', () => {
+    const light = tokens['dashces-light'] as typeof dark;
+    const changed = Object.keys(dark).filter((k) => JSON.stringify(dark[k]!.value) !== JSON.stringify(light[k]!.value));
+    expect(changed.filter((k) => dark[k]!.layer === 'semantic' && !/^(color|shadow)\./.test(k))).toEqual([]);
+    expect(light['color.accent']?.value).toBe(dark['color.accent']?.value);
+    expect(light['color.surface']?.value).toBe('#ffffff');
+  });
+
+  it('los textos dan contraste AA en todos los temas', () => {
+    const lum = (hex: string) => {
+      const [r, g, b] = [1, 3, 5].map((i) => {
+        const v = parseInt(hex.slice(i, i + 2), 16) / 255;
+        return v <= 0.04045 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4;
+      }) as [number, number, number];
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+    };
+    const contrast = (a: string, b: string) => (Math.max(lum(a), lum(b)) + 0.05) / (Math.min(lum(a), lum(b)) + 0.05);
+    for (const theme of themes) {
+      const color = (k: string) => (tokens[theme] as typeof dark)[`color.${k}`]!.value as string;
+      const pairs = [
+        ...['text', 'text-muted', 'accent-text', 'danger'].flatMap((t) => [
+          [t, 'surface'],
+          [t, 'canvas'],
+        ]),
+        ['text-inverse', 'surface-inverse'],
+        ['text-on-accent', 'accent'],
+      ] as [string, string][];
+      for (const [fg, bg] of pairs) expect(contrast(color(fg), color(bg)), `${theme}: ${fg} sobre ${bg}`).toBeGreaterThanOrEqual(4.5);
+    }
+  });
+
   it('no expone primitivos', () => {
     expect(Object.keys(dark).some((k) => k.startsWith('primitive.'))).toBe(false);
   });

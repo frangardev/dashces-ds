@@ -24,10 +24,13 @@ export const cardMeta: ComponentMeta = {
     },
     {
       part: 'CardHeader · título',
-      description: 'Encabezado (`h2` por defecto). `label`: 14 en `text-muted`; `title`: 20 semibold en `text`.',
+      description: 'Encabezado (`h2` por defecto). `label`: 14 en `text`; `title`: 20 semibold en `text`.',
     },
     { part: 'CardHeader · meta', description: 'Dato junto al título en gris: "40 empresas".' },
-    { part: 'CardHeader · valor', description: 'Número protagonista en `display` (44 bold) con cifras tabulares.' },
+    {
+      part: 'CardHeader · valor',
+      description: 'Número protagonista en `display` (44 bold) con cifras tabulares; baja a `headline` (32) en tarjetas angostas.',
+    },
     { part: 'CardHeader · subtítulo', description: 'Explica el valor, alineado a su línea base: "leads nuevos".' },
     { part: 'CardHeader · acciones', description: 'A la derecha: IconButton, Button, SegmentedControl o SearchInput.' },
     { part: 'Cuerpo', description: 'Lo que va entre encabezado y pie: HeroPanel, TaskGroup, gráfica, RecordTable.' },
@@ -36,7 +39,7 @@ export const cardMeta: ComponentMeta = {
   variants: [
     {
       name: 'CardHeader variant="label"',
-      description: 'Etiqueta pequeña en gris sobre un valor grande.',
+      description: 'Etiqueta pequeña en `text` sobre un valor grande.',
       whenToChoose: 'Widgets de indicadores y gráficas.',
     },
     {
@@ -60,6 +63,11 @@ export const cardMeta: ComponentMeta = {
     { name: 'default', description: 'Fondo `surface` sobre `canvas`, sin borde ni sombra en dashces-dark.' },
     { name: 'sin encabezado', description: 'La tarjeta no tiene nombre accesible; usa `as="div"` o pasa `aria-label`.' },
     { name: 'textos largos', description: 'El título y el subtítulo se ajustan en varias líneas; las acciones bajan si no caben.' },
+    {
+      name: 'tarjeta angosta',
+      description:
+        'Si el bloque de texto mide menos de 288, el valor pasa de `display` a `headline` para no salirse. Depende del ancho de la tarjeta, no de la pantalla.',
+    },
   ],
   behavior: {
     mouse: ['La tarjeta no es interactiva. Sus acciones (IconButton, Button) sí lo son.'],
@@ -69,6 +77,7 @@ export const cardMeta: ComponentMeta = {
     'Título en mayúscula inicial y sin punto: "Embudo de ventas", "Leads por fuente".',
     'El valor va ya formateado para México: "$1,240,000", "7.5%".',
     'El subtítulo explica el valor con la base: "de las empresas identificadas terminan en venta · 3 de 40".',
+    'Título de hasta 4 o 5 palabras y subtítulo de una idea. Si necesitas más contexto, ponlo en la nota del pie.',
     'La nota del pie es una conclusión, no una repetición del valor: "La mayor caída está en Conversación".',
   ],
   accessibility: {
@@ -114,6 +123,7 @@ export const cardMeta: ComponentMeta = {
     { storyId: 'compuestos-card--with-footer-action', description: 'Sangría compacta y acción en el pie.' },
     { storyId: 'compuestos-card--without-header', description: 'Tarjeta que solo agrupa.' },
     { storyId: 'compuestos-card--long-texts', description: 'Textos largos.' },
+    { storyId: 'compuestos-card--narrow', description: 'Tarjeta angosta con un monto largo y un botón de texto largo.' },
   ],
   relatedComponents: ['StatCard', 'HeroPanel', 'TaskGroup', 'RecordTable', 'Button', 'IconButton'],
 };

@@ -100,7 +100,7 @@ export function Toast({
           tone === 'danger' ? 'text-toast-icon-danger' : 'text-toast-icon',
         )}
       />
-      <div className="min-w-0 flex-1">
+      <div className="min-w-0 flex-1 wrap-break-word">
         <p className="text-toast-title-typography text-toast-title-text">{title}</p>
         {description !== undefined && <p className="text-toast-description-typography text-toast-description-text">{description}</p>}
       </div>

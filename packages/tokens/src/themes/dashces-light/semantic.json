@@ -2,63 +2,71 @@
   "color": {
     "$type": "color",
     "canvas": {
-      "$value": "{primitive.color.stone.150}",
+      "$value": "{primitive.color.neutral.60}",
       "$description": "Fondo de la página."
     },
     "surface": {
-      "$value": "{primitive.color.stone.0}",
+      "$value": "{primitive.color.neutral.0}",
       "$description": "Tarjetas y widgets."
     },
     "surface-raised": {
-      "$value": "{primitive.color.stone.150}",
+      "$value": "{primitive.color.neutral.60}",
       "$description": "Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo."
     },
     "surface-sunken": {
-      "$value": "{primitive.color.stone.100}",
+      "$value": "{primitive.color.neutral.50}",
       "$description": "Círculos de íconos, campos de búsqueda, chips."
     },
     "surface-hover": {
-      "$value": "{primitive.color.stone.50}",
+      "$value": "{primitive.color.neutral.25}",
       "$description": "Fila o elemento bajo el cursor."
     },
     "surface-inverse": {
-      "$value": "{primitive.color.stone.950}",
+      "$value": "{primitive.color.neutral.950}",
       "$description": "Botón primario, pills de valor, check completado."
     },
     "border": {
-      "$value": "{primitive.color.stone.200}",
+      "$value": "{primitive.color.neutral.80}",
       "$description": "Divisores dentro de tarjetas."
     },
     "border-strong": {
-      "$value": "{primitive.color.stone.500}",
+      "$value": "{primitive.color.neutral.450}",
       "$description": "Bordes de controles: checks, inputs."
     },
     "text": {
-      "$value": "{primitive.color.stone.950}",
+      "$value": "{primitive.color.neutral.950}",
       "$description": "Texto principal."
     },
     "text-muted": {
-      "$value": "{primitive.color.stone.900}",
+      "$value": "{primitive.color.neutral.510}",
       "$description": "Texto secundario, metadatos, etiquetas."
     },
     "text-faint": {
-      "$value": "{primitive.color.stone.850}",
+      "$value": "{primitive.color.neutral.480}",
       "$description": "Texto deshabilitado, completado o sin dato."
     },
     "text-inverse": {
-      "$value": "{primitive.color.stone.0}",
-      "$description": "Texto sobre surface-inverse o sobre accent."
+      "$value": "{primitive.color.neutral.0}",
+      "$description": "Texto sobre surface-inverse."
     },
     "accent": {
-      "$value": "{primitive.color.cobalt.500}",
-      "$description": "Azul cobalto. Mismas reglas que en todo tema: solo para lo más importante y puntual de una vista, máximo un uso por widget."
+      "$value": "{primitive.color.amber.400}",
+      "$description": "Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales."
+    },
+    "accent-text": {
+      "$value": "{primitive.color.amber.700}",
+      "$description": "Accent como texto o cifra (señal de compra, dato clave). Mismas reglas que accent; cada tema le da contraste AA sobre surface y canvas."
+    },
+    "text-on-accent": {
+      "$value": "{primitive.color.neutral.950}",
+      "$description": "Texto sobre un relleno accent (pill destacada del embudo)."
     },
     "danger": {
       "$value": "{primitive.color.red.600}",
-      "$description": "Rojo. SOLO para estados vencidos o negativos."
+      "$description": "Rojo coral oscurecido para leerse sobre blanco. SOLO para estados vencidos o negativos (tarea vencida, seguimiento atrasado)."
     },
     "surface-inverse-hover": {
-      "$value": "{primitive.color.stone.800}",
+      "$value": "{primitive.color.neutral.700}",
       "$description": "Hover de elementos sobre surface-inverse (botón primario)."
     },
     "transparent": {
@@ -66,7 +74,7 @@
       "$description": "Sin relleno (botón ghost)."
     },
     "focus-ring": {
-      "$value": "{primitive.color.stone.950}",
+      "$value": "{primitive.color.neutral.950}",
       "$description": "Anillo de foco visible. Nunca accent."
     },
     "shadow": {
@@ -74,67 +82,67 @@
       "$description": "Color de sombra de capas flotantes."
     },
     "chart-1-ink": {
-      "$value": "{primitive.color.stone.500}",
+      "$value": "{primitive.color.neutral.780}",
       "$description": "Trazo de la textura 1."
     },
     "chart-1-base": {
-      "$value": "{primitive.color.stone.250}",
+      "$value": "{primitive.color.neutral.90}",
       "$description": "Fondo de la textura 1."
     },
     "chart-2-ink": {
-      "$value": "{primitive.color.stone.550}",
+      "$value": "{primitive.color.neutral.700}",
       "$description": "Trazo de la textura 2."
     },
     "chart-2-base": {
-      "$value": "{primitive.color.stone.320}",
+      "$value": "{primitive.color.neutral.80}",
       "$description": "Fondo de la textura 2."
     },
     "chart-3-ink": {
-      "$value": "{primitive.color.stone.600}",
+      "$value": "{primitive.color.neutral.600}",
       "$description": "Trazo de la textura 3."
     },
     "chart-3-base": {
-      "$value": "{primitive.color.stone.340}",
+      "$value": "{primitive.color.neutral.70}",
       "$description": "Fondo de la textura 3."
     },
     "chart-4-ink": {
-      "$value": "{primitive.color.stone.650}",
+      "$value": "{primitive.color.neutral.550}",
       "$description": "Trazo de la textura 4."
     },
     "chart-4-base": {
-      "$value": "{primitive.color.stone.360}",
+      "$value": "{primitive.color.neutral.60}",
       "$description": "Fondo de la textura 4."
     },
     "chart-5-ink": {
-      "$value": "{primitive.color.stone.700}",
+      "$value": "{primitive.color.neutral.500}",
       "$description": "Trazo de la textura 5."
     },
     "chart-5-base": {
-      "$value": "{primitive.color.stone.380}",
+      "$value": "{primitive.color.neutral.60}",
       "$description": "Fondo de la textura 5."
     },
     "chart-6-ink": {
-      "$value": "{primitive.color.stone.750}",
+      "$value": "{primitive.color.neutral.450}",
       "$description": "Trazo de la textura 6."
     },
     "chart-6-base": {
-      "$value": "{primitive.color.stone.400}",
+      "$value": "{primitive.color.neutral.50}",
       "$description": "Fondo de la textura 6."
     },
     "chart-7-ink": {
-      "$value": "{primitive.color.stone.800}",
+      "$value": "{primitive.color.neutral.400}",
       "$description": "Trazo de la textura 7."
     },
     "chart-7-base": {
-      "$value": "{primitive.color.stone.420}",
+      "$value": "{primitive.color.neutral.25}",
       "$description": "Fondo de la textura 7."
     },
     "ring": {
-      "$value": "{primitive.color.stone.300}",
+      "$value": "{primitive.color.neutral.100}",
       "$description": "Halo alrededor de marcadores destacados (estado cliente)."
     },
     "accent-border": {
-      "$value": "{primitive.color.cobalt.500-a40}",
+      "$value": "{primitive.color.amber.400}",
       "$description": "Borde de elementos accent (SignalBadge). Mismas reglas que accent."
     },
     "scrim": {
@@ -146,7 +154,7 @@
     "family": {
       "$type": "fontFamily",
       "base": {
-        "$value": "{primitive.font.family.plex}",
+        "$value": "{primitive.font.family.sans}",
         "$description": "Familia de toda la interfaz."
       }
     }
@@ -364,19 +372,19 @@
       "$value": "{primitive.radius.none}"
     },
     "checkbox": {
-      "$value": "{primitive.radius.xs}",
+      "$value": "{primitive.radius.sm}",
       "$description": "Checkbox cuadrado."
     },
     "row": {
-      "$value": "{primitive.radius.8}",
+      "$value": "{primitive.radius.md}",
       "$description": "Filas con hover."
     },
     "panel": {
-      "$value": "{primitive.radius.8}",
+      "$value": "{primitive.radius.lg}",
       "$description": "Bloque destacado dentro de una tarjeta."
     },
     "card": {
-      "$value": "{primitive.radius.12}",
+      "$value": "{primitive.radius.xl}",
       "$description": "Tarjetas y widgets."
     },
     "pill": {
@@ -384,11 +392,11 @@
       "$description": "Pills, botones, avatares, íconos circulares."
     },
     "swatch": {
-      "$value": "{primitive.radius.2}",
+      "$value": "{primitive.radius.xs}",
       "$description": "Muestra de textura o color en leyendas."
     },
     "control": {
-      "$value": "{primitive.radius.8}",
+      "$value": "{primitive.radius.full}",
       "$description": "Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos."
     }
   },

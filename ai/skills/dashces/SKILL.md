@@ -27,7 +27,7 @@ npm install -D @dashces/eslint-plugin
 <html lang="es-MX" data-theme="dashces-dark">
 ```
 
-La app carga la fuente del tema (`dashces-dark`: Inter Tight, `dashces-light`: IBM Plex Sans) con `next/font` o `@font-face`, con el mismo nombre de familia. Sin `data-theme`, se aplica `dashces-dark`.
+La app carga la fuente del tema (`dashces-dark`: Inter Tight, `dashces-light`: Inter Tight) con `next/font` o `@font-face`, con el mismo nombre de familia. Sin `data-theme`, se aplica `dashces-dark`.
 
 ```js
 // eslint.config.js
@@ -94,7 +94,7 @@ Storybook público, con cada componente, sus stories y su documentación: https:
 ## Clases más usadas
 
 - Fondos: `bg-canvas` `bg-surface` `bg-surface-raised` `bg-surface-sunken` `bg-surface-inverse`
-- Texto: `text-text` `text-text-muted` `text-text-faint` `text-text-inverse` `text-danger` `text-accent` (accent y danger con sus reglas)
+- Texto: `text-text` `text-text-muted` `text-text-faint` `text-text-inverse` `text-text-on-accent` `text-danger` `text-accent-text` (accent-text y danger con sus reglas; `accent` es solo de relleno: `bg-accent`)
 - Tipografía: `text-display` `text-headline` `text-title` `text-body` `text-label` `text-label-strong` `text-label-sm` `text-label-sm-strong` `text-caption` `text-micro` `text-body-strong`
 - Radios: `rounded-none` `rounded-checkbox` `rounded-row` `rounded-panel` `rounded-card` `rounded-pill` `rounded-swatch` `rounded-control`
 - Espaciado: `gap-0` `gap-1` `gap-2` `gap-3` `gap-4` `gap-5` `gap-6` `gap-8` `gap-10` `gap-12` `gap-1-5` `gap-2-5` `gap-3-5` `gap-4-5` (y `p-*`, `m-*`)

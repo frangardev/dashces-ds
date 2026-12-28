@@ -35,7 +35,7 @@ export const pieChartMeta: ComponentMeta = {
     { name: 'sin leyenda', description: 'Solo el pastel.', whenToChoose: 'Muy pocas categorías ya nombradas en el texto de al lado.' },
     {
       name: 'ChartLegend con highlight',
-      description: 'Una celda en accent y seminegrita.',
+      description: 'Una celda en `accent-text` y seminegrita.',
       whenToChoose: 'El dato clave de la tarjeta: "Referido cierra 40% de sus leads".',
     },
   ],

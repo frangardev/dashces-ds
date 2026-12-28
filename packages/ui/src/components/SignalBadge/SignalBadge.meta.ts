@@ -15,9 +15,9 @@ export const signalBadgeMeta: ComponentMeta = {
     { situation: 'Etiquetas o categorías.', use: 'Texto en text-muted' },
   ],
   anatomy: [
-    { part: 'Contenedor', description: 'Pill de 26 con borde `accent-border` (accent al 40 %).' },
+    { part: 'Contenedor', description: 'Pill de 26 con borde `accent-border`.' },
     { part: 'Punto', description: 'De 6 en `accent`.' },
-    { part: 'Texto', description: '`typography.micro` (12, semibold) en `accent`.' },
+    { part: 'Texto', description: '`typography.micro` (12, semibold) en `accent-text`.' },
   ],
   variants: [{ name: 'única', description: 'Contorno, punto y texto accent.', whenToChoose: 'Siempre.' }],
   states: [{ name: 'default', description: 'No es interactivo.' }],

@@ -8,47 +8,49 @@ Tres capas: primitivos (valores crudos, nadie los usa), semánticos (el tema: lo
 
 | Token | Valor | Clases | Variable | Uso |
 | --- | --- | --- | --- | --- |
-| `color.canvas` | `#262626` / `#f2f1ee` | `bg-canvas` `text-canvas` `border-canvas` | `--ds-color-canvas` | Fondo de la página. |
+| `color.canvas` | `#262626` / `#f0f0f0` | `bg-canvas` `text-canvas` `border-canvas` | `--ds-color-canvas` | Fondo de la página. |
 | `color.surface` | `#111111` / `#ffffff` | `bg-surface` `text-surface` `border-surface` | `--ds-color-surface` | Tarjetas y widgets. |
-| `color.surface-raised` | `#262626` / `#f2f1ee` | `bg-surface-raised` `text-surface-raised` `border-surface-raised` | `--ds-color-surface-raised` | Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo. |
-| `color.surface-sunken` | `#1c1c1c` / `#f7f6f3` | `bg-surface-sunken` `text-surface-sunken` `border-surface-sunken` | `--ds-color-surface-sunken` | Círculos de íconos, campos de búsqueda, chips. |
-| `color.surface-hover` | `#161616` / `#fafaf8` | `bg-surface-hover` `text-surface-hover` `border-surface-hover` | `--ds-color-surface-hover` | Fila o elemento bajo el cursor. |
-| `color.surface-inverse` | `#f5f5f5` / `#161616` | `bg-surface-inverse` `text-surface-inverse` `border-surface-inverse` | `--ds-color-surface-inverse` | Botón primario, pills de valor, check completado. |
-| `color.border` | `#1f1f1f` / `#e7e5e0` | `bg-border` `text-border` `border-border` | `--ds-color-border` | Divisores dentro de tarjetas. |
-| `color.border-strong` | `#4a4a4a` / `#8a867e` | `bg-border-strong` `text-border-strong` `border-border-strong` | `--ds-color-border-strong` | Bordes de controles: checks, inputs. |
-| `color.text` | `#f5f5f5` / `#161616` | `bg-text` `text-text` `border-text` | `--ds-color-text` | Texto principal. |
-| `color.text-muted` | `#8c8c8c` / `#545454` | `bg-text-muted` `text-text-muted` `border-text-muted` | `--ds-color-text-muted` | Texto secundario, metadatos, etiquetas. |
-| `color.text-faint` | `#6e6e6e` / `#6b6b6b` | `bg-text-faint` `text-text-faint` `border-text-faint` | `--ds-color-text-faint` | Texto deshabilitado, completado o sin dato. |
-| `color.text-inverse` | `#111111` / `#ffffff` | `bg-text-inverse` `text-text-inverse` `border-text-inverse` | `--ds-color-text-inverse` | Texto sobre surface-inverse o sobre accent. |
-| `color.accent` | `#f5b24a` / `#2f5bea` | `bg-accent` `text-accent` `border-accent` | `--ds-color-accent` | Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales. |
+| `color.surface-raised` | `#262626` / `#f0f0f0` | `bg-surface-raised` `text-surface-raised` `border-surface-raised` | `--ds-color-surface-raised` | Bloque destacado dentro de una tarjeta: hero, pestaña o segmento activo. |
+| `color.surface-sunken` | `#1c1c1c` / `#f5f5f5` | `bg-surface-sunken` `text-surface-sunken` `border-surface-sunken` | `--ds-color-surface-sunken` | Círculos de íconos, campos de búsqueda, chips. |
+| `color.surface-hover` | `#161616` / `#fafafa` | `bg-surface-hover` `text-surface-hover` `border-surface-hover` | `--ds-color-surface-hover` | Fila o elemento bajo el cursor. |
+| `color.surface-inverse` | `#f5f5f5` / `#111111` | `bg-surface-inverse` `text-surface-inverse` `border-surface-inverse` | `--ds-color-surface-inverse` | Botón primario, pills de valor, check completado. |
+| `color.border` | `#1f1f1f` / `#e4e4e4` | `bg-border` `text-border` `border-border` | `--ds-color-border` | Divisores dentro de tarjetas. |
+| `color.border-strong` | `#4a4a4a` / `#808080` | `bg-border-strong` `text-border-strong` `border-border-strong` | `--ds-color-border-strong` | Bordes de controles: checks, inputs. |
+| `color.text` | `#f5f5f5` / `#111111` | `bg-text` `text-text` `border-text` | `--ds-color-text` | Texto principal. |
+| `color.text-muted` | `#8c8c8c` / `#6b6b6b` | `bg-text-muted` `text-text-muted` `border-text-muted` | `--ds-color-text-muted` | Texto secundario, metadatos, etiquetas. |
+| `color.text-faint` | `#6e6e6e` / `#707070` | `bg-text-faint` `text-text-faint` `border-text-faint` | `--ds-color-text-faint` | Texto deshabilitado, completado o sin dato. |
+| `color.text-inverse` | `#111111` / `#ffffff` | `bg-text-inverse` `text-text-inverse` `border-text-inverse` | `--ds-color-text-inverse` | Texto sobre surface-inverse. |
+| `color.accent` | `#f5b24a` / `#f5b24a` | `bg-accent` `text-accent` `border-accent` | `--ds-color-accent` | Ámbar. SOLO para lo más importante y puntual de una vista: el progreso, el insight clave de una gráfica, una señal de compra. Máximo un uso por widget. Nunca decorativo, nunca para estados normales. |
+| `color.accent-text` | `#f5b24a` / `#966000` | `bg-accent-text` `text-accent-text` `border-accent-text` | `--ds-color-accent-text` | Accent como texto o cifra (señal de compra, dato clave). Mismas reglas que accent; cada tema le da contraste AA sobre surface y canvas. |
+| `color.text-on-accent` | `#111111` / `#111111` | `bg-text-on-accent` `text-text-on-accent` `border-text-on-accent` | `--ds-color-text-on-accent` | Texto sobre un relleno accent (pill destacada del embudo). |
 | `color.danger` | `#ff8271` / `#c8372d` | `bg-danger` `text-danger` `border-danger` | `--ds-color-danger` | Coral. SOLO para estados vencidos o negativos (tarea vencida, seguimiento atrasado). |
-| `color.surface-inverse-hover` | `#ffffff` / `#2b2926` | `bg-surface-inverse-hover` `text-surface-inverse-hover` `border-surface-inverse-hover` | `--ds-color-surface-inverse-hover` | Hover de elementos sobre surface-inverse (botón primario). |
+| `color.surface-inverse-hover` | `#ffffff` / `#3a3a3a` | `bg-surface-inverse-hover` `text-surface-inverse-hover` `border-surface-inverse-hover` | `--ds-color-surface-inverse-hover` | Hover de elementos sobre surface-inverse (botón primario). |
 | `color.transparent` | `rgb(0 0 0 / 0)` / `rgb(0 0 0 / 0)` | `bg-transparent` `text-transparent` `border-transparent` | `--ds-color-transparent` | Sin relleno (botón ghost). |
-| `color.focus-ring` | `#f5f5f5` / `#161616` | `bg-focus-ring` `text-focus-ring` `border-focus-ring` | `--ds-color-focus-ring` | Anillo de foco visible. Nunca accent. |
+| `color.focus-ring` | `#f5f5f5` / `#111111` | `bg-focus-ring` `text-focus-ring` `border-focus-ring` | `--ds-color-focus-ring` | Anillo de foco visible. Nunca accent. |
 | `color.shadow` | `rgb(0 0 0 / 0.5)` / `rgb(0 0 0 / 0.15)` | `bg-shadow` `text-shadow` `border-shadow` | `--ds-color-shadow` | Color de sombra de capas flotantes. |
-| `color.chart-1-ink` | `#d6d6d6` / `#8a867e` | `bg-chart-1-ink` `text-chart-1-ink` `border-chart-1-ink` | `--ds-color-chart-1-ink` | Trazo de la textura 1. |
-| `color.chart-1-base` | `#2a2a2a` / `#eeede9` | `bg-chart-1-base` `text-chart-1-base` `border-chart-1-base` | `--ds-color-chart-1-base` | Fondo de la textura 1. |
-| `color.chart-2-ink` | `#bdbdbd` / `#77736b` | `bg-chart-2-ink` `text-chart-2-ink` `border-chart-2-ink` | `--ds-color-chart-2-ink` | Trazo de la textura 2. |
-| `color.chart-2-base` | `#262626` / `#e6e4df` | `bg-chart-2-base` `text-chart-2-base` `border-chart-2-base` | `--ds-color-chart-2-base` | Fondo de la textura 2. |
-| `color.chart-3-ink` | `#a6a6a6` / `#67635c` | `bg-chart-3-ink` `text-chart-3-ink` `border-chart-3-ink` | `--ds-color-chart-3-ink` | Trazo de la textura 3. |
-| `color.chart-3-base` | `#232323` / `#dedbd5` | `bg-chart-3-base` `text-chart-3-base` `border-chart-3-base` | `--ds-color-chart-3-base` | Fondo de la textura 3. |
-| `color.chart-4-ink` | `#929292` / `#57534d` | `bg-chart-4-ink` `text-chart-4-ink` `border-chart-4-ink` | `--ds-color-chart-4-ink` | Trazo de la textura 4. |
-| `color.chart-4-base` | `#212121` / `#d3d0c9` | `bg-chart-4-base` `text-chart-4-base` `border-chart-4-base` | `--ds-color-chart-4-base` | Fondo de la textura 4. |
-| `color.chart-5-ink` | `#808080` / `#47443f` | `bg-chart-5-ink` `text-chart-5-ink` `border-chart-5-ink` | `--ds-color-chart-5-ink` | Trazo de la textura 5. |
-| `color.chart-5-base` | `#1f1f1f` / `#c7c3bb` | `bg-chart-5-base` `text-chart-5-base` `border-chart-5-base` | `--ds-color-chart-5-base` | Fondo de la textura 5. |
-| `color.chart-6-ink` | `#707070` / `#3a3733` | `bg-chart-6-ink` `text-chart-6-ink` `border-chart-6-ink` | `--ds-color-chart-6-ink` | Trazo de la textura 6. |
-| `color.chart-6-base` | `#1e1e1e` / `#bab6ad` | `bg-chart-6-base` `text-chart-6-base` `border-chart-6-base` | `--ds-color-chart-6-base` | Fondo de la textura 6. |
-| `color.chart-7-ink` | `#666666` / `#2b2926` | `bg-chart-7-ink` `text-chart-7-ink` `border-chart-7-ink` | `--ds-color-chart-7-ink` | Trazo de la textura 7. |
-| `color.chart-7-base` | `#1c1c1c` / `#ada99f` | `bg-chart-7-base` `text-chart-7-base` `border-chart-7-base` | `--ds-color-chart-7-base` | Fondo de la textura 7. |
-| `color.ring` | `#3a3a3a` / `#d6d3cc` | `bg-ring` `text-ring` `border-ring` | `--ds-color-ring` | Halo alrededor de marcadores destacados (estado cliente). |
-| `color.accent-border` | `rgb(245 178 74 / 0.4)` / `rgb(47 91 234 / 0.4)` | `bg-accent-border` `text-accent-border` `border-accent-border` | `--ds-color-accent-border` | Borde de elementos accent (SignalBadge). Mismas reglas que accent. |
+| `color.chart-1-ink` | `#d6d6d6` / `#2a2a2a` | `bg-chart-1-ink` `text-chart-1-ink` `border-chart-1-ink` | `--ds-color-chart-1-ink` | Trazo de la textura 1. |
+| `color.chart-1-base` | `#2a2a2a` / `#dedede` | `bg-chart-1-base` `text-chart-1-base` `border-chart-1-base` | `--ds-color-chart-1-base` | Fondo de la textura 1. |
+| `color.chart-2-ink` | `#bdbdbd` / `#3a3a3a` | `bg-chart-2-ink` `text-chart-2-ink` `border-chart-2-ink` | `--ds-color-chart-2-ink` | Trazo de la textura 2. |
+| `color.chart-2-base` | `#262626` / `#e4e4e4` | `bg-chart-2-base` `text-chart-2-base` `border-chart-2-base` | `--ds-color-chart-2-base` | Fondo de la textura 2. |
+| `color.chart-3-ink` | `#a6a6a6` / `#4a4a4a` | `bg-chart-3-ink` `text-chart-3-ink` `border-chart-3-ink` | `--ds-color-chart-3-ink` | Trazo de la textura 3. |
+| `color.chart-3-base` | `#232323` / `#ebebeb` | `bg-chart-3-base` `text-chart-3-base` `border-chart-3-base` | `--ds-color-chart-3-base` | Fondo de la textura 3. |
+| `color.chart-4-ink` | `#929292` / `#5c5c5c` | `bg-chart-4-ink` `text-chart-4-ink` `border-chart-4-ink` | `--ds-color-chart-4-ink` | Trazo de la textura 4. |
+| `color.chart-4-base` | `#212121` / `#f0f0f0` | `bg-chart-4-base` `text-chart-4-base` `border-chart-4-base` | `--ds-color-chart-4-base` | Fondo de la textura 4. |
+| `color.chart-5-ink` | `#808080` / `#6e6e6e` | `bg-chart-5-ink` `text-chart-5-ink` `border-chart-5-ink` | `--ds-color-chart-5-ink` | Trazo de la textura 5. |
+| `color.chart-5-base` | `#1f1f1f` / `#f0f0f0` | `bg-chart-5-base` `text-chart-5-base` `border-chart-5-base` | `--ds-color-chart-5-base` | Fondo de la textura 5. |
+| `color.chart-6-ink` | `#707070` / `#808080` | `bg-chart-6-ink` `text-chart-6-ink` `border-chart-6-ink` | `--ds-color-chart-6-ink` | Trazo de la textura 6. |
+| `color.chart-6-base` | `#1e1e1e` / `#f5f5f5` | `bg-chart-6-base` `text-chart-6-base` `border-chart-6-base` | `--ds-color-chart-6-base` | Fondo de la textura 6. |
+| `color.chart-7-ink` | `#666666` / `#8c8c8c` | `bg-chart-7-ink` `text-chart-7-ink` `border-chart-7-ink` | `--ds-color-chart-7-ink` | Trazo de la textura 7. |
+| `color.chart-7-base` | `#1c1c1c` / `#fafafa` | `bg-chart-7-base` `text-chart-7-base` `border-chart-7-base` | `--ds-color-chart-7-base` | Fondo de la textura 7. |
+| `color.ring` | `#3a3a3a` / `#d6d6d6` | `bg-ring` `text-ring` `border-ring` | `--ds-color-ring` | Halo alrededor de marcadores destacados (estado cliente). |
+| `color.accent-border` | `rgb(245 178 74 / 0.4)` / `#f5b24a` | `bg-accent-border` `text-accent-border` `border-accent-border` | `--ds-color-accent-border` | Borde de elementos accent (SignalBadge). Mismas reglas que accent. |
 | `color.scrim` | `rgb(0 0 0 / 0.5)` / `rgb(0 0 0 / 0.4)` | `bg-scrim` `text-scrim` `border-scrim` | `--ds-color-scrim` | Velo detrás de capas modales (Drawer). |
 
 ## font
 
 | Token | Valor | Clases | Variable | Uso |
 | --- | --- | --- | --- | --- |
-| `font.family.base` | `"Inter Tight", system-ui, sans-serif` / `"IBM Plex Sans", system-ui, sans-serif` | `font-base` `font-sans` | `--ds-font-family-base` | Familia de toda la interfaz. |
+| `font.family.base` | `"Inter Tight", system-ui, sans-serif` / `"Inter Tight", system-ui, sans-serif` | `font-base` `font-sans` | `--ds-font-family-base` | Familia de toda la interfaz. |
 
 ## typography
 
@@ -94,13 +96,13 @@ Tres capas: primitivos (valores crudos, nadie los usa), semánticos (el tema: lo
 | Token | Valor | Clases | Variable | Uso |
 | --- | --- | --- | --- | --- |
 | `radius.none` | `0` / `0` | `rounded-none` | `--ds-radius-none` |  |
-| `radius.checkbox` | `4px` / `3px` | `rounded-checkbox` | `--ds-radius-checkbox` | Checkbox cuadrado. |
-| `radius.row` | `16px` / `8px` | `rounded-row` | `--ds-radius-row` | Filas con hover. |
-| `radius.panel` | `22px` / `8px` | `rounded-panel` | `--ds-radius-panel` | Bloque destacado dentro de una tarjeta. |
-| `radius.card` | `28px` / `12px` | `rounded-card` | `--ds-radius-card` | Tarjetas y widgets. |
+| `radius.checkbox` | `4px` / `4px` | `rounded-checkbox` | `--ds-radius-checkbox` | Checkbox cuadrado. |
+| `radius.row` | `16px` / `16px` | `rounded-row` | `--ds-radius-row` | Filas con hover. |
+| `radius.panel` | `22px` / `22px` | `rounded-panel` | `--ds-radius-panel` | Bloque destacado dentro de una tarjeta. |
+| `radius.card` | `28px` / `28px` | `rounded-card` | `--ds-radius-card` | Tarjetas y widgets. |
 | `radius.pill` | `999px` / `999px` | `rounded-pill` | `--ds-radius-pill` | Pills, botones, avatares, íconos circulares. |
-| `radius.swatch` | `3px` / `2px` | `rounded-swatch` | `--ds-radius-swatch` | Muestra de textura o color en leyendas. |
-| `radius.control` | `999px` / `8px` | `rounded-control` | `--ds-radius-control` | Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos. |
+| `radius.swatch` | `3px` / `3px` | `rounded-swatch` | `--ds-radius-swatch` | Muestra de textura o color en leyendas. |
+| `radius.control` | `999px` / `999px` | `rounded-control` | `--ds-radius-control` | Controles: botones, campos, segmentos y pestañas. Separado de pill para que un tema pueda dar esquinas a los controles sin cambiar avatares ni puntos. |
 
 ## size
 
